@@ -1,0 +1,30 @@
+2026-12-07 07:35:25,959 - hy3dgen.shapgen - INFO - Loading model from /project/.assets/weights/model.fp16.safetensors
+PointCrossAttentionEncoder INFO: pc_sharpedge_size is given, using pc_size=5120, pc_sharpedge_size=5120
+[
+  {
+    "operator": "aten::linear",
+    "calls": 1585,
+    "stream_range_ms": 2031.727
+  },
+  {
+    "operator": "aten::scaled_dot_product_attention",
+    "calls": 268,
+    "stream_range_ms": 492.784
+  },
+  {
+    "operator": "aten::layer_norm",
+    "calls": 847,
+    "stream_range_ms": 117.488
+  },
+  {
+    "operator": "aten::to",
+    "calls": 1272,
+    "stream_range_ms": 61.216
+  },
+  {
+    "operator": "aten::conv2d",
+    "calls": 1,
+    "stream_range_ms": 2.625
+  }
+]
+exit=0

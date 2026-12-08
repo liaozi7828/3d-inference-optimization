@@ -1,0 +1,216 @@
+{
+  "variant": "fp8",
+  "selected_operator_calls": 4357,
+  "stages": {
+    "preprocess": {
+      "ms": 34.78,
+      "allocated_mib": 3678.85,
+      "reserved_mib": 4400.0,
+      "peak_allocated_mib": 3678.85,
+      "peak_reserved_mib": 4400.0,
+      "inactive_split_mib": 295.15,
+      "inactive_split_peak_mib": 295.15,
+      "alloc_retries_total": 0,
+      "oom_total": 0
+    },
+    "image_encoder": {
+      "ms": 447.99,
+      "allocated_mib": 3686.88,
+      "reserved_mib": 4400.0,
+      "peak_allocated_mib": 3751.31,
+      "peak_reserved_mib": 4400.0,
+      "inactive_split_mib": 297.12,
+      "inactive_split_peak_mib": 297.12,
+      "alloc_retries_total": 0,
+      "oom_total": 0
+    },
+    "diffusion_transformer": {
+      "ms": 2737.17,
+      "allocated_mib": 3687.26,
+      "reserved_mib": 4400.0,
+      "peak_allocated_mib": 4040.14,
+      "peak_reserved_mib": 4400.0,
+      "inactive_split_mib": 298.74,
+      "inactive_split_peak_mib": 300.56,
+      "alloc_retries_total": 0,
+      "oom_total": 0
+    },
+    "vae_decoder": {
+      "ms": 37.53,
+      "allocated_mib": 3688.26,
+      "reserved_mib": 4400.0,
+      "peak_allocated_mib": 3699.32,
+      "peak_reserved_mib": 4400.0,
+      "inactive_split_mib": 299.74,
+      "inactive_split_peak_mib": 299.74,
+      "alloc_retries_total": 0,
+      "oom_total": 0
+    },
+    "field_and_marching_cubes": {
+      "ms": 961.05,
+      "allocated_mib": 3688.26,
+      "reserved_mib": 4400.0,
+      "peak_allocated_mib": 3779.74,
+      "peak_reserved_mib": 4400.0,
+      "inactive_split_mib": 299.74,
+      "inactive_split_peak_mib": 299.74,
+      "alloc_retries_total": 0,
+      "oom_total": 0
+    }
+  },
+  "cuda_events_per_operator": [
+    {
+      "operator": "aten::linear",
+      "calls": 1393,
+      "stream_range_ms": 1628.258
+    },
+    {
+      "operator": "aten::scaled_dot_product_attention",
+      "calls": 268,
+      "stream_range_ms": 649.173
+    },
+    {
+      "operator": "aten::_scaled_mm",
+      "calls": 192,
+      "stream_range_ms": 521.004
+    },
+    {
+      "operator": "aten::to",
+      "calls": 1656,
+      "stream_range_ms": 241.549
+    },
+    {
+      "operator": "aten::layer_norm",
+      "calls": 847,
+      "stream_range_ms": 184.096
+    },
+    {
+      "operator": "aten::conv2d",
+      "calls": 1,
+      "stream_range_ms": 1.384
+    }
+  ],
+  "top_dispatch_counts": [
+    [
+      "aten::to",
+      1670
+    ],
+    [
+      "aten::mul",
+      1572
+    ],
+    [
+      "aten::add",
+      1521
+    ],
+    [
+      "aten::linear",
+      1393
+    ],
+    [
+      "aten::reshape",
+      1037
+    ],
+    [
+      "aten::layer_norm",
+      847
+    ],
+    [
+      "aten::permute",
+      590
+    ],
+    [
+      "aten::div",
+      400
+    ],
+    [
+      "aten::pow",
+      384
+    ],
+    [
+      "aten::mean",
+      384
+    ],
+    [
+      "aten::rsqrt",
+      384
+    ],
+    [
+      "aten::unsqueeze",
+      354
+    ],
+    [
+      "aten::view",
+      343
+    ],
+    [
+      "aten::cat",
+      332
+    ],
+    [
+      "aten::gelu",
+      276
+    ],
+    [
+      "aten::scaled_dot_product_attention",
+      268
+    ],
+    [
+      "aten::transpose",
+      245
+    ],
+    [
+      "aten::chunk",
+      244
+    ],
+    [
+      "aten::silu",
+      244
+    ],
+    [
+      "aten::unbind",
+      193
+    ],
+    [
+      "aten::abs",
+      192
+    ],
+    [
+      "aten::amax",
+      192
+    ],
+    [
+      "aten::clamp_min",
+      192
+    ],
+    [
+      "aten::clamp",
+      192
+    ],
+    [
+      "aten::t",
+      192
+    ],
+    [
+      "aten::_scaled_mm",
+      192
+    ],
+    [
+      "aten::slice",
+      170
+    ],
+    [
+      "aten::split_with_sizes",
+      96
+    ],
+    [
+      "aten::split",
+      84
+    ],
+    [
+      "aten::expand",
+      77
+    ]
+  ],
+  "scope": "ATen stream event ranges include CPU submission gaps; no per-kernel counters"
+}

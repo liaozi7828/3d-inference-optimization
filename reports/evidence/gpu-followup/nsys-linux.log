@@ -1,0 +1,9 @@
+2026-12-07 07:23:26,180 - hy3dgen.shapgen - INFO - Loading model from /project/.assets/weights/model.fp16.safetensors
+PointCrossAttentionEncoder INFO: pc_sharpedge_size is given, using pc_size=5120, pc_sharpedge_size=5120
+Collecting data...
+Generating '/tmp/nsys-app/nsys-report-9d91.qdstrm'
+[1/1] [0%                          ] model-linux.nsys-rep[1/1] [0%                          ] model-linux.nsys-rep[1/1] [1%                          ] model-linux.nsys-rep[1/1] [2%                          ] model-linux.nsys-rep[1/1] [======35%                   ] model-linux.nsys-rep[1/1] [====================85%     ] model-linux.nsys-rep[1/1] [========================98% ] model-linux.nsys-repWARNING: Possible CUDA trace data loss was detected in 1 process. CUDA tracing did not finish cleanly. Review the report's Diagnostics Summary for the affected process.
+[1/1] [========================99% ] model-linux.nsys-rep[1/1] [========================100%] model-linux.nsys-rep[1/1] [========================100%] model-linux.nsys-rep
+Generated:
+	/project/reports/evidence/gpu-followup/model-linux.nsys-rep
+exit=139

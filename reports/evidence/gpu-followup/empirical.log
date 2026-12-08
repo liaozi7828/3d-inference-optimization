@@ -1,0 +1,2 @@
+Observed FP16 GEMM 9.36 TFLOP/s, D2D copy 152.1 GB/s
+exit=0

@@ -1,0 +1,98 @@
+# 3D 大模型高性能推理系统与算子优化
+
+在 VS Code 的 WSL Ubuntu 工作区运行。实测对象为 Hunyuan3D-2mini 图生几何模型。原始输入、随机种子、扩散步数、网格分辨率和上游版本均固定。生成结果是无纹理 GLB。对照 TRELLIS / TRELLIS.2 的官方 16 / 24 GB 要求后，在 8 GB RTX 5060 Laptop 上选择了这个有官方轻量权重的模型。 [TRELLIS](https://github.com/microsoft/TRELLIS) · [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) · [Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2)
+
+## 运行真实模型
+
+项目在本机已经准备好权重和容器。在新环境先运行 `bash bootstrap.sh` 和 `bash run.sh build`，权重下载约 3.8 GB。默认镜像使用 PyTorch CUDA 12.8 runtime，本机复用了已有 CUDA 12.8 PyTorch 底图，可通过 `BASE_IMAGE` 覆盖。`HF_ENDPOINT`、`PIP_INDEX_URL` 可配置下载端点。运行前保留足够的可用显存。WSL 通过 `/dev/dxg` 映射 GPU，原生 Linux 走 NVIDIA Container Toolkit。
+
+```bash
+bash run.sh benchmarks.inference_benchmark --output runs/baseline
+bash run.sh profiling.pytorch_profiler --output runs/torch-profile
+bash run.sh benchmarks.kernel_benchmark --output runs/kernels/results.csv
+bash run.sh pytest -q
+```
+
+通过 VS Code `Tasks: Run Task` 可运行基线、算子基准、启动服务和下载 GLB。直接看已保存证据可从[基线报告](reports/baseline.md)、[算子报告](reports/kernel_optimization.md)、[引擎路径报告](reports/engine_paths.md)、[服务报告](reports/final_benchmark.md)进入。
+
+## 推理流程
+
+```mermaid
+flowchart LR
+  A[RGBA 输入与前景裁剪] --> B[DINOv2 图像编码]
+  B --> C[条件与无条件向量]
+  Z[固定种子的初始噪声] --> D[DiT 与 Flow Matching 多步去噪]
+  C --> D
+  D --> E[Shape VAE 解码]
+  E --> F[分块采样 3D 连续场]
+  F --> G[Marching Cubes]
+  G --> H[GLB]
+```
+
+`models/` 适配固定的官方模型和推理选项。`inference/pipeline.py` 记录阶段时延、张量形状和 PyTorch allocator 指标。主要尺寸与实测显存在基线报告。`profiling/` 包含 PyTorch trace、Nsight 采集入口以及 TOP 3 汇总脚本。
+
+## 优化对照与质量
+
+```bash
+bash run.sh trt tools.build_engine             # 只建一次 TRT 引擎，56 秒，窗口外
+bash run.sh benchmarks.inference_benchmark --variant triton --output runs/triton
+bash run.sh benchmarks.inference_benchmark --variant graph --output runs/graph
+bash run.sh benchmarks.inference_benchmark --variant reuse --output runs/reuse
+bash run.sh trt benchmarks.inference_benchmark --variant trt --output runs/trt
+bash run.sh benchmarks.inference_benchmark --variant compile --output runs/compile
+bash run.sh benchmarks.paired_benchmark --output runs/paired
+bash run.sh benchmarks.inference_benchmark --dtype bf16 --output runs/bf16
+bash run.sh benchmarks.inference_benchmark --dtype fp32 --output runs/fp32
+bash run.sh benchmarks.inference_benchmark --variant int8 --output runs/int8
+bash run.sh benchmarks.quality runs/baseline/mesh-0.glb runs/bf16/mesh-0.glb \
+  runs/graph/mesh-0.glb runs/trt/mesh-0.glb runs/int8/mesh-0.glb --output runs/quality.json
+```
+
+FP8 与多输入补测入口如下。`assets/validation` 内保存 3 张上游示例图，和原图组成 4 张图、2 个 seed 的验收集。
+
+```bash
+bash run.sh models.float8
+bash run.sh benchmarks.multi_quality --output runs/multi-fp16
+bash run.sh benchmarks.multi_quality --variant fp8 --output runs/multi-fp8 --reference runs/multi-fp16
+```
+
+`graph` 只捕获固定形状的 DiT 前向，输入复制到固定缓冲，图外做调度、网格提取与导出。其它 Batch 形状走 eager。`reuse` 复用最多两种分辨率的 GPU 查询坐标，并按块写入预分配结果。`kv` 进一步复用同一次生成的 VAE K/V 投影，交替基准用相同 GPU 常驻模型评估。量化实验只改 DiT 的投影权重，线性计算前反量化回模型 dtype。`trt` 与 `compile` 把 DiT 整段换掉：前者走 ONNX 加 TensorRT 引擎（强类型、静态 profile、`execute_async_v3`），后者走 inductor，两者形状不符时都回退 eager。质量脚本比较 GLB 几何，计算网格封闭性、表面距离与 F-score。报告记录比较口径和实际结果。
+
+引擎与编译这两条路径的实测：端到端 1238.8 ms 降到 **897.0 ms（1.38 倍）** 与 1087.5 ms（1.14 倍），网格封闭性不变、F-score@2% 都是 1.0000。同项目里的子图 CUDA Graph 反而慢 2%——图只省启动，引擎还把算子边界重新切了一遍。详见[引擎路径报告](reports/engine_paths.md)。
+
+## 服务与回放
+
+```bash
+# 终端一
+bash run.sh serve
+
+# 终端二
+python3 -m serving.client --output runs/service.glb
+bash run.sh benchmarks.concurrency_benchmark --output runs/service-bench --soak-seconds 60
+curl -fsS http://127.0.0.1:18200/metrics
+bash run.sh benchmarks.soak --seconds 3600 --concurrency 2 --delete-service-assets --output runs/soak-1h
+```
+
+本机 API 绑定 `127.0.0.1:18200`。`POST /generate` 接收 base64 图片以及步数、分辨率、seed、业务优先级、排队预算。`GET /assets/{id}.glb` 下载。FastAPI 将任务交给 asyncio 有界队列。调度器以步数和分辨率做同类合批，在线优先，批处理等待两秒后提升调度等级。单线程单 GPU worker 持有模型和 CUDA 状态。队列满返回 429，队列超时返回 504。已派发的 GPU 执行会继续完成。Batch OOM 后拆成单请求各重试一次，单请求 OOM 返回 503。Prometheus 统计队列时长、响应、拒绝、实际 Batch 和峰值显存。
+
+## 性能分析工具
+
+```bash
+bash profiling/nsight_scripts/capture.sh systems
+bash profiling/nsight_scripts/capture.sh compute
+bash run.sh profiling.cuda_event_timeline runs/operator-events
+bash run.sh profiling.empirical_roofline runs/roofline-estimates.csv
+```
+
+本机验证了 FP16 与 FP8 的 CUDA 流算子时间线，可用 Chrome Trace / Perfetto 查看。Nsight Systems 的 CUDA kernel 时间线、Compute 的硬件计数器仍受驱动和采集环境限制。经验 Roofline 用本机实测 GEMM、D2D copy 和算法数据量估算。 [本机诊断与证据](reports/kernel_optimization.md#roofline-补测)
+
+## 验收状态
+
+| 模块 | 本机已有证据 |
+|---|---|
+| 推理基线 | 官方权重生成实物 GLB，固定输入/seed，五阶段耗时、张量、allocator 峰值 |
+| 性能分析 | PyTorch CPU/内存 trace、Nsight Systems NVTX、阶段 TOP 3、实际 CUDA 流的 ATen 时间线、实测上限的经验 Roofline；逐 kernel Nsight CUDA 活动与硬件计数待兼容环境补采 |
+| 算子 | 三个重点算子，FP16/BF16、三档尺寸、误差、CUDA Event。AdaLN 已接入实际 DiT |
+| 引擎 | BF16、逐阶段 FP32、INT8 权重、子图 CUDA Graph、坐标与 K/V 复用、原生 FP8；**TensorRT 引擎与 torch.compile 两条路径把 DiT 整段换掉（1.38 倍 / 1.14 倍，质量 F-score 1.0000）**；记录 FP8 网格几何退化 |
+| 服务 | Docker、单 GPU Worker、同参数合批、排队预算、拒绝、故障注入回退、Prometheus |
+| 性能验收 | 并发 1/2/4、过载与恢复、一小时稳定性、4 图 × 2 seed 几何验收、12 个测试和四份报告 |

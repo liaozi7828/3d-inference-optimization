@@ -1,0 +1,21 @@
+{
+  "elapsed_s": 3606.524,
+  "planned_s": 3600,
+  "concurrency": 2,
+  "requests": 1045,
+  "statuses": {
+    "200": 1045
+  },
+  "errors": {},
+  "success_per_s": 0.29,
+  "p50_ms": 6583.18,
+  "p95_ms": 8463.87,
+  "batch_by_request": {
+    "2": 416,
+    "1": 629
+  },
+  "peak_mib_range": [
+    4039.12,
+    4207.22
+  ]
+}

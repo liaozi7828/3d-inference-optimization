@@ -1,0 +1,139 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 18066.0
+python_gc_objects_collected_total{generation="1"} 1261.0
+python_gc_objects_collected_total{generation="2"} 272.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 880.0
+python_gc_collections_total{generation="1"} 79.0
+python_gc_collections_total{generation="2"} 6.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="12",patchlevel="16",version="3.12.16"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 5.0568921088e+010
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 2.75933184e+09
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79662294351e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 110.78999999999999
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 41.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 1024.0
+# HELP mesh_jobs_total Completed/rejected mesh jobs
+# TYPE mesh_jobs_total counter
+mesh_jobs_total{outcome="ok",priority="online"} 14.0
+mesh_jobs_total{outcome="ok",priority="bulk"} 11.0
+mesh_jobs_total{outcome="queue_full",priority="bulk"} 4.0
+mesh_jobs_total{outcome="queue_timeout",priority="bulk"} 8.0
+# HELP mesh_jobs_created Completed/rejected mesh jobs
+# TYPE mesh_jobs_created gauge
+mesh_jobs_created{outcome="ok",priority="online"} 1.79662300952456e+09
+mesh_jobs_created{outcome="ok",priority="bulk"} 1.796623017644348e+09
+mesh_jobs_created{outcome="queue_full",priority="bulk"} 1.796623043718122e+09
+mesh_jobs_created{outcome="queue_timeout",priority="bulk"} 1.796623043807624e+09
+# HELP mesh_queue_seconds Time before dispatch
+# TYPE mesh_queue_seconds histogram
+mesh_queue_seconds_bucket{le="0.005",priority="online"} 0.0
+mesh_queue_seconds_bucket{le="0.01",priority="online"} 0.0
+mesh_queue_seconds_bucket{le="0.025",priority="online"} 13.0
+mesh_queue_seconds_bucket{le="0.05",priority="online"} 14.0
+mesh_queue_seconds_bucket{le="0.075",priority="online"} 14.0
+mesh_queue_seconds_bucket{le="0.1",priority="online"} 14.0
+mesh_queue_seconds_bucket{le="0.25",priority="online"} 14.0
+mesh_queue_seconds_bucket{le="0.5",priority="online"} 14.0
+mesh_queue_seconds_bucket{le="0.75",priority="online"} 14.0
+mesh_queue_seconds_bucket{le="1.0",priority="online"} 14.0
+mesh_queue_seconds_bucket{le="2.5",priority="online"} 14.0
+mesh_queue_seconds_bucket{le="5.0",priority="online"} 14.0
+mesh_queue_seconds_bucket{le="7.5",priority="online"} 14.0
+mesh_queue_seconds_bucket{le="10.0",priority="online"} 14.0
+mesh_queue_seconds_bucket{le="+Inf",priority="online"} 14.0
+mesh_queue_seconds_count{priority="online"} 14.0
+mesh_queue_seconds_sum{priority="online"} 0.21700000000100772
+mesh_queue_seconds_bucket{le="0.005",priority="bulk"} 0.0
+mesh_queue_seconds_bucket{le="0.01",priority="bulk"} 0.0
+mesh_queue_seconds_bucket{le="0.025",priority="bulk"} 5.0
+mesh_queue_seconds_bucket{le="0.05",priority="bulk"} 5.0
+mesh_queue_seconds_bucket{le="0.075",priority="bulk"} 5.0
+mesh_queue_seconds_bucket{le="0.1",priority="bulk"} 5.0
+mesh_queue_seconds_bucket{le="0.25",priority="bulk"} 5.0
+mesh_queue_seconds_bucket{le="0.5",priority="bulk"} 5.0
+mesh_queue_seconds_bucket{le="0.75",priority="bulk"} 5.0
+mesh_queue_seconds_bucket{le="1.0",priority="bulk"} 5.0
+mesh_queue_seconds_bucket{le="2.5",priority="bulk"} 5.0
+mesh_queue_seconds_bucket{le="5.0",priority="bulk"} 11.0
+mesh_queue_seconds_bucket{le="7.5",priority="bulk"} 11.0
+mesh_queue_seconds_bucket{le="10.0",priority="bulk"} 11.0
+mesh_queue_seconds_bucket{le="+Inf",priority="bulk"} 11.0
+mesh_queue_seconds_count{priority="bulk"} 11.0
+mesh_queue_seconds_sum{priority="bulk"} 19.66300000000001
+# HELP mesh_queue_seconds_created Time before dispatch
+# TYPE mesh_queue_seconds_created gauge
+mesh_queue_seconds_created{priority="online"} 1.796623002521576e+09
+mesh_queue_seconds_created{priority="bulk"} 1.7966230143737938e+09
+# HELP mesh_request_seconds HTTP request time
+# TYPE mesh_request_seconds histogram
+mesh_request_seconds_bucket{le="0.1",priority="online"} 0.0
+mesh_request_seconds_bucket{le="0.25",priority="online"} 0.0
+mesh_request_seconds_bucket{le="0.5",priority="online"} 0.0
+mesh_request_seconds_bucket{le="1.0",priority="online"} 0.0
+mesh_request_seconds_bucket{le="2.0",priority="online"} 4.0
+mesh_request_seconds_bucket{le="3.0",priority="online"} 4.0
+mesh_request_seconds_bucket{le="5.0",priority="online"} 13.0
+mesh_request_seconds_bucket{le="8.0",priority="online"} 14.0
+mesh_request_seconds_bucket{le="15.0",priority="online"} 14.0
+mesh_request_seconds_bucket{le="30.0",priority="online"} 14.0
+mesh_request_seconds_bucket{le="60.0",priority="online"} 14.0
+mesh_request_seconds_bucket{le="+Inf",priority="online"} 14.0
+mesh_request_seconds_count{priority="online"} 14.0
+mesh_request_seconds_sum{priority="online"} 42.77899999999909
+mesh_request_seconds_bucket{le="0.1",priority="bulk"} 4.0
+mesh_request_seconds_bucket{le="0.25",priority="bulk"} 12.0
+mesh_request_seconds_bucket{le="0.5",priority="bulk"} 12.0
+mesh_request_seconds_bucket{le="1.0",priority="bulk"} 12.0
+mesh_request_seconds_bucket{le="2.0",priority="bulk"} 12.0
+mesh_request_seconds_bucket{le="3.0",priority="bulk"} 12.0
+mesh_request_seconds_bucket{le="5.0",priority="bulk"} 17.0
+mesh_request_seconds_bucket{le="8.0",priority="bulk"} 23.0
+mesh_request_seconds_bucket{le="15.0",priority="bulk"} 23.0
+mesh_request_seconds_bucket{le="30.0",priority="bulk"} 23.0
+mesh_request_seconds_bucket{le="60.0",priority="bulk"} 23.0
+mesh_request_seconds_bucket{le="+Inf",priority="bulk"} 23.0
+mesh_request_seconds_count{priority="bulk"} 23.0
+mesh_request_seconds_sum{priority="bulk"} 56.29099999999971
+# HELP mesh_request_seconds_created HTTP request time
+# TYPE mesh_request_seconds_created gauge
+mesh_request_seconds_created{priority="online"} 1.7966230095253623e+09
+mesh_request_seconds_created{priority="bulk"} 1.796623017644368e+09
+# HELP mesh_batch_size GPU dispatch batch size
+# TYPE mesh_batch_size histogram
+mesh_batch_size_bucket{le="1.0"} 5.0
+mesh_batch_size_bucket{le="2.0"} 15.0
+mesh_batch_size_bucket{le="4.0"} 15.0
+mesh_batch_size_bucket{le="+Inf"} 15.0
+mesh_batch_size_count 15.0
+mesh_batch_size_sum 25.0
+# HELP mesh_batch_size_created GPU dispatch batch size
+# TYPE mesh_batch_size_created gauge
+mesh_batch_size_created 1.7966229479659586e+09
+# HELP mesh_queue_pending Jobs currently waiting for a worker
+# TYPE mesh_queue_pending gauge
+mesh_queue_pending 0.0
+# HELP mesh_peak_allocated_mib Peak PyTorch allocation for last GPU batch
+# TYPE mesh_peak_allocated_mib gauge
+mesh_peak_allocated_mib 4039.12

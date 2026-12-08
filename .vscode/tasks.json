@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label":"3D: 运行 FP16 基线","type":"shell","command":"bash run.sh benchmarks.inference_benchmark --output runs/vscode-baseline","problemMatcher":[]},
+    {"label":"3D: GPU Kernel 基准","type":"shell","command":"bash run.sh benchmarks.kernel_benchmark --output runs/vscode-kernels.csv","problemMatcher":[]},
+    {"label":"3D: 启动生成服务","type":"shell","command":"bash run.sh serve","problemMatcher":[]},
+    {"label":"3D: 请求并保存 GLB","type":"shell","command":"python3 -m serving.client","problemMatcher":[]}
+  ]
+}

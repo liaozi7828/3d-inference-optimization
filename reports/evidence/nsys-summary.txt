@@ -1,0 +1,21 @@
+Generating SQLite file reports/evidence/baseline.sqlite from reports/evidence/baseline.nsys-rep
+Processing [reports/evidence/baseline.sqlite] with [/opt/nvidia/nsight-systems/2024.6.2/host-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+SKIPPED: reports/evidence/baseline.sqlite does not contain CUDA kernel data.
+
+Processing [reports/evidence/baseline.sqlite] with [/opt/nvidia/nsight-systems/2024.6.2/host-linux-x64/reports/cuda_api_sum.py]... 
+SKIPPED: reports/evidence/baseline.sqlite does not contain CUDA trace data.
+
+Processing [reports/evidence/baseline.sqlite] with [/opt/nvidia/nsight-systems/2024.6.2/host-linux-x64/reports/nvtx_sum.py]... 
+
+ ** NVTX Range Summary (nvtx_sum):
+
+ Time (%)  Total Time (ns)  Instances    Avg (ns)      Med (ns)     Min (ns)    Max (ns)   StdDev (ns)   Style                Range             
+ --------  ---------------  ---------  ------------  ------------  ----------  ----------  -----------  -------  -------------------------------
+     55.6       4846011485          1  4846011485.0  4846011485.0  4846011485  4846011485          0.0  PushPop  :image_encoder                 
+     38.3       3339747497          1  3339747497.0  3339747497.0  3339747497  3339747497          0.0  PushPop  :diffusion_transformer         
+      4.5        394352984          1   394352984.0   394352984.0   394352984   394352984          0.0  PushPop  :field_and_marching_cubes      
+      1.2        101033134          1   101033134.0   101033134.0   101033134   101033134          0.0  PushPop  :preprocess                    
+      0.2         16735449          1    16735449.0    16735449.0    16735449    16735449          0.0  PushPop  :vae_decoder                   
+      0.1         13005439          1    13005439.0    13005439.0    13005439    13005439          0.0  PushPop  CCCL:cub::DeviceReduce::Sum    
+      0.0           187584          1      187584.0      187584.0      187584      187584          0.0  PushPop  CCCL:cub::DeviceSelect::Flagged
+

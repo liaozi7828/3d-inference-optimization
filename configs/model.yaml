@@ -1,0 +1,9 @@
+source_revision: f8db63096c8282cb27354314d896feba5ba6ff8a
+weights_revision: f90a0f7df7d5e6f71109cf333f6a95a0ae3194a6
+weights_folder: hunyuan3d-dit-v2-mini
+dtype: fp16
+steps: 6
+resolution: 64
+chunks: 4096
+seed: 42
+guidance: 5.0

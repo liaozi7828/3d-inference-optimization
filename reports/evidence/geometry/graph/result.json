@@ -1,0 +1,250 @@
+[
+  {
+    "case": "reference-42",
+    "source": "assets/reference.png",
+    "image_sha256": "6d08caba0671ffee9a683c5b3ca101b272cec71d3eb9e93b6e8d2b65ddd417fc",
+    "seed": 42,
+    "e2e_ms": 3895.95,
+    "peak_allocated_mib": 3996.16,
+    "mesh": {
+      "vertices": 12438,
+      "faces": 24876,
+      "watertight": true,
+      "extent": [
+        1.7011781930923462,
+        1.9625602960586548,
+        1.1679851412773132
+      ],
+      "bytes": 448580
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.0,
+      "surface_f_score_at_2pct": 1.0,
+      "candidate_watertight": true,
+      "candidate_faces": 24876,
+      "candidate_extent": [
+        1.7011781930923462,
+        1.9625602960586548,
+        1.1679851412773132
+      ]
+    },
+    "mesh_sha256_equal": true
+  },
+  {
+    "case": "reference-123",
+    "source": "assets/reference.png",
+    "image_sha256": "6d08caba0671ffee9a683c5b3ca101b272cec71d3eb9e93b6e8d2b65ddd417fc",
+    "seed": 123,
+    "e2e_ms": 4097.17,
+    "peak_allocated_mib": 3996.16,
+    "mesh": {
+      "vertices": 11953,
+      "faces": 23902,
+      "watertight": true,
+      "extent": [
+        1.6495078802108765,
+        1.9580693244934082,
+        1.1996415853500366
+      ],
+      "bytes": 431072
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.0,
+      "surface_f_score_at_2pct": 1.0,
+      "candidate_watertight": true,
+      "candidate_faces": 23902,
+      "candidate_extent": [
+        1.6495078802108765,
+        1.9580693244934082,
+        1.1996415853500366
+      ]
+    },
+    "mesh_sha256_equal": true
+  },
+  {
+    "case": "052-42",
+    "source": "assets/validation/052.png",
+    "image_sha256": "63dfa62dc5a19a1a3bd2df1d1589644f98dea501a4b31cb02a71679d0c74a0e7",
+    "seed": 42,
+    "e2e_ms": 4153.01,
+    "peak_allocated_mib": 3996.16,
+    "mesh": {
+      "vertices": 20538,
+      "faces": 41088,
+      "watertight": true,
+      "extent": [
+        1.8334788084030151,
+        1.9539995789527893,
+        1.9504112005233765
+      ],
+      "bytes": 740324
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.0,
+      "surface_f_score_at_2pct": 1.0,
+      "candidate_watertight": true,
+      "candidate_faces": 41088,
+      "candidate_extent": [
+        1.8334788084030151,
+        1.9539995789527893,
+        1.9504112005233765
+      ]
+    },
+    "mesh_sha256_equal": true
+  },
+  {
+    "case": "052-123",
+    "source": "assets/validation/052.png",
+    "image_sha256": "63dfa62dc5a19a1a3bd2df1d1589644f98dea501a4b31cb02a71679d0c74a0e7",
+    "seed": 123,
+    "e2e_ms": 4177.73,
+    "peak_allocated_mib": 3996.16,
+    "mesh": {
+      "vertices": 18814,
+      "faces": 37620,
+      "watertight": true,
+      "extent": [
+        1.864841639995575,
+        1.9429612755775452,
+        1.9571992754936218
+      ],
+      "bytes": 678020
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.0,
+      "surface_f_score_at_2pct": 1.0,
+      "candidate_watertight": true,
+      "candidate_faces": 37620,
+      "candidate_extent": [
+        1.864841639995575,
+        1.9429612755775452,
+        1.9571992754936218
+      ]
+    },
+    "mesh_sha256_equal": true
+  },
+  {
+    "case": "073-42",
+    "source": "assets/validation/073.png",
+    "image_sha256": "afc0a4ee17882291aacedb6b2a6b1ca0e24912a3dc566efdb4d4c3400bc002e2",
+    "seed": 42,
+    "e2e_ms": 4139.43,
+    "peak_allocated_mib": 3996.16,
+    "mesh": {
+      "vertices": 7588,
+      "faces": 15120,
+      "watertight": true,
+      "extent": [
+        0.9662755727767944,
+        1.9603014588356018,
+        0.8973612189292908
+      ],
+      "bytes": 273308
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.0,
+      "surface_f_score_at_2pct": 1.0,
+      "candidate_watertight": true,
+      "candidate_faces": 15120,
+      "candidate_extent": [
+        0.9662755727767944,
+        1.9603014588356018,
+        0.8973612189292908
+      ]
+    },
+    "mesh_sha256_equal": true
+  },
+  {
+    "case": "073-123",
+    "source": "assets/validation/073.png",
+    "image_sha256": "afc0a4ee17882291aacedb6b2a6b1ca0e24912a3dc566efdb4d4c3400bc002e2",
+    "seed": 123,
+    "e2e_ms": 4144.08,
+    "peak_allocated_mib": 3996.16,
+    "mesh": {
+      "vertices": 7903,
+      "faces": 15666,
+      "watertight": true,
+      "extent": [
+        0.9804101288318634,
+        1.9580748677253723,
+        0.9629430174827576
+      ],
+      "bytes": 283636
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.0,
+      "surface_f_score_at_2pct": 1.0,
+      "candidate_watertight": true,
+      "candidate_faces": 15666,
+      "candidate_extent": [
+        0.9804101288318634,
+        1.9580748677253723,
+        0.9629430174827576
+      ]
+    },
+    "mesh_sha256_equal": true
+  },
+  {
+    "case": "075-42",
+    "source": "assets/validation/075.png",
+    "image_sha256": "58b926e26c0026df16378e214fb046e63dd0edceacb0f8db8005d9ed3f86949a",
+    "seed": 42,
+    "e2e_ms": 4156.62,
+    "peak_allocated_mib": 3996.16,
+    "mesh": {
+      "vertices": 18127,
+      "faces": 36216,
+      "watertight": false,
+      "extent": [
+        1.8469340801239014,
+        1.97345370054245,
+        1.7635368704795837
+      ],
+      "bytes": 652928
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.0,
+      "surface_f_score_at_2pct": 1.0,
+      "candidate_watertight": false,
+      "candidate_faces": 36216,
+      "candidate_extent": [
+        1.8469340801239014,
+        1.97345370054245,
+        1.7635368704795837
+      ]
+    },
+    "mesh_sha256_equal": true
+  },
+  {
+    "case": "075-123",
+    "source": "assets/validation/075.png",
+    "image_sha256": "58b926e26c0026df16378e214fb046e63dd0edceacb0f8db8005d9ed3f86949a",
+    "seed": 123,
+    "e2e_ms": 4170.38,
+    "peak_allocated_mib": 3996.16,
+    "mesh": {
+      "vertices": 19614,
+      "faces": 39128,
+      "watertight": true,
+      "extent": [
+        1.8354928493499756,
+        1.971003532409668,
+        1.8590607643127441
+      ],
+      "bytes": 705716
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.0,
+      "surface_f_score_at_2pct": 1.0,
+      "candidate_watertight": true,
+      "candidate_faces": 39128,
+      "candidate_extent": [
+        1.8354928493499756,
+        1.971003532409668,
+        1.8590607643127441
+      ]
+    },
+    "mesh_sha256_equal": true
+  }
+]

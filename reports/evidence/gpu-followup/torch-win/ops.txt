@@ -1,0 +1,40 @@
+-------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                             Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg       CPU Mem  Self CPU Mem      CUDA Mem  Self CUDA Mem    # of Calls  
+-------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                       preprocess         0.78%      38.634ms         0.84%      41.514ms      41.514ms       4.00 MB     -17.00 MB           0 B           0 B             1  
+                                 aten::lift_fresh         0.00%       6.500us         0.00%       6.500us       1.083us           0 B           0 B           0 B           0 B             6  
+                                         aten::to         0.08%       4.200ms        50.93%        2.518s       1.486ms       9.12 MB           0 B       6.22 GB           0 B          1695  
+                                   aten::_to_copy         0.14%       6.772ms        50.85%        2.514s       2.989ms       9.12 MB           0 B       6.22 GB           0 B           841  
+                              aten::empty_strided         0.08%       4.034ms         0.08%       4.034ms       4.791us       9.12 MB       9.12 MB       6.22 GB       6.22 GB           842  
+                                      aten::copy_        50.73%        2.508s        50.75%        2.509s       2.397ms           0 B      -3.07 MB           0 B           0 B          1047  
+                                    aten::detach_         0.00%       0.600us         0.00%       0.600us       0.300us           0 B           0 B           0 B           0 B             2  
+                                        aten::div         0.02%     989.000us         0.02%       1.080ms      67.506us       7.00 MB       7.00 MB      67.00 KB      67.00 KB            16  
+                                        aten::mul         0.68%      33.519ms         0.68%      33.853ms      21.535us       4.00 MB       4.00 MB       9.74 GB       9.74 GB          1572  
+                                        aten::sub         0.01%     700.600us         0.01%     740.800us      49.387us       7.00 MB       7.00 MB     387.00 KB     387.00 KB            15  
+                                    aten::permute         0.05%       2.409ms         0.06%       3.014ms       5.108us           0 B           0 B           0 B           0 B           590  
+                                 aten::as_strided         0.11%       5.591ms         0.11%       5.591ms       0.915us           0 B           0 B           0 B           0 B          6109  
+                                  aten::unsqueeze         0.03%       1.571ms         0.04%       1.911ms       5.399us           0 B           0 B           0 B           0 B           354  
+                                     aten::expand         0.01%     682.400us         0.02%     806.400us       5.449us           0 B           0 B           0 B           0 B           148  
+                                        aten::cat         0.16%       7.693ms         0.16%       7.718ms      23.246us       4.00 MB       4.00 MB       4.56 GB       4.56 GB           332  
+                                     aten::narrow         0.07%       3.523ms         0.17%       8.256ms       7.154us           0 B           0 B           0 B           0 B          1154  
+                                      aten::slice         0.10%       5.151ms         0.12%       6.160ms       4.652us           0 B           0 B           0 B           0 B          1324  
+                                    image_encoder        12.73%     629.176ms        13.44%     664.367ms     664.367ms           0 B      -6.00 MB       8.03 MB      -3.61 GB             1  
+                                  aten::expand_as         0.00%      10.600us         0.00%      33.100us      11.033us           0 B           0 B           0 B           0 B             3  
+                    aten::_upsample_bilinear2d_aa         0.00%     101.200us         0.00%     101.200us     101.200us           0 B           0 B       4.00 MB       4.00 MB             1  
+                                      aten::alias         0.00%       3.600us         0.00%       3.600us       3.600us           0 B           0 B           0 B           0 B             1  
+                                      aten::clone         0.02%       1.226ms         0.16%       7.834ms      38.591us           0 B           0 B     466.88 MB           0 B           203  
+                                      aten::empty         0.22%      11.067ms         0.22%      11.067ms       2.893us       4.20 KB       4.20 KB       6.26 GB       6.26 GB          3826  
+                                         aten::eq         0.00%      68.400us         0.00%      68.400us      34.200us           0 B           0 B       1.00 KB       1.00 KB             2  
+                                        aten::any         0.00%      33.400us         0.00%      35.000us      35.000us           0 B           0 B         512 B         512 B             1  
+                                 aten::is_nonzero         0.00%       9.700us         0.02%       1.225ms       1.225ms           0 B           0 B           0 B           0 B             1  
+                                       aten::item         0.00%       8.800us         0.03%       1.269ms     634.400us           0 B           0 B           0 B           0 B             2  
+                        aten::_local_scalar_dense         0.03%       1.260ms         0.03%       1.260ms     630.000us           0 B           0 B           0 B           0 B             2  
+                                       aten::view         0.10%       5.106ms         0.10%       5.106ms       1.062us           0 B           0 B           0 B           0 B          4810  
+                                       aten::sub_         0.00%      34.000us         0.00%      34.000us      34.000us           0 B           0 B           0 B           0 B             1  
+                                       aten::div_         0.00%      20.700us         0.00%      20.700us      20.700us           0 B           0 B           0 B           0 B             1  
+                                     aten::conv2d         0.00%      13.000us         0.00%     190.600us     190.600us           0 B           0 B       4.01 MB           0 B             1  
+                                aten::convolution         0.00%      12.000us         0.00%     177.600us     177.600us           0 B           0 B       4.01 MB           0 B             1  
+                               aten::_convolution         0.00%      28.100us         0.00%     165.600us     165.600us           0 B           0 B       4.01 MB           0 B             1  
+                          aten::cudnn_convolution         0.00%     101.800us         0.00%     101.800us     101.800us           0 B           0 B       4.01 MB       4.01 MB             1  
+-------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 4.944s

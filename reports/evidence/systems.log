@@ -1,0 +1,8 @@
+2026-12-07 05:55:54,015 - hy3dgen.shapgen - INFO - Loading model from /project/.assets/weights/model.fp16.safetensors
+PointCrossAttentionEncoder INFO: pc_sharpedge_size is given, using pc_size=5120, pc_sharpedge_size=5120
+0 8756.31 4039.12 {'vertices': 12438, 'faces': 24876, 'watertight': True, 'extent': [1.7011781930923462, 1.9625602960586548, 1.1679851412773132], 'bytes': 448580}
+Collecting data...
+Generating '/tmp/nsys-report-385f.qdstrm'
+[1/1] [0%                          ] baseline.nsys-rep[1/1] [0%                          ] baseline.nsys-rep[1/1] [0%                          ] baseline.nsys-rep[1/1] [7%                          ] baseline.nsys-rep[1/1] [=15%                        ] baseline.nsys-rep[1/1] [===22%                      ] baseline.nsys-rep[1/1] [=====30%                    ] baseline.nsys-rep[1/1] [=======37%                  ] baseline.nsys-rep[1/1] [=========44%                ] baseline.nsys-rep[1/1] [===========50%              ] baseline.nsys-rep[1/1] [========================100%] baseline.nsys-rep[1/1] [========================100%] baseline.nsys-rep
+Generated:
+    /project/runs/nsight/baseline.nsys-rep

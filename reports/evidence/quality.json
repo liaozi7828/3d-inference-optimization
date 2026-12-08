@@ -1,0 +1,90 @@
+{
+  "reports/evidence/baseline.glb": {
+    "normalized_symmetric_surface_distance": 0.0,
+    "surface_f_score_at_2pct": 1.0,
+    "candidate_watertight": true,
+    "candidate_faces": 24876,
+    "candidate_extent": [
+      1.7011781930923462,
+      1.9625602960586548,
+      1.1679851412773132
+    ]
+  },
+  "reports/evidence/bf16.glb": {
+    "normalized_symmetric_surface_distance": 0.005652365871952596,
+    "surface_f_score_at_2pct": 0.9983998397435898,
+    "candidate_watertight": true,
+    "candidate_faces": 24988,
+    "candidate_extent": [
+      1.7079398036003113,
+      1.9581838846206665,
+      1.1536166071891785
+    ]
+  },
+  "reports/evidence/fp32.glb": {
+    "normalized_symmetric_surface_distance": 0.005116649312424419,
+    "surface_f_score_at_2pct": 0.9998999899989999,
+    "candidate_watertight": true,
+    "candidate_faces": 24844,
+    "candidate_extent": [
+      1.7040773034095764,
+      1.9603086113929749,
+      1.1623297929763794
+    ]
+  },
+  "reports/evidence/triton.glb": {
+    "normalized_symmetric_surface_distance": 0.0050514600732294145,
+    "surface_f_score_at_2pct": 1.0,
+    "candidate_watertight": true,
+    "candidate_faces": 24944,
+    "candidate_extent": [
+      1.7019731998443604,
+      1.9618794918060303,
+      1.178625762462616
+    ]
+  },
+  "reports/evidence/graph.glb": {
+    "normalized_symmetric_surface_distance": 0.0,
+    "surface_f_score_at_2pct": 1.0,
+    "candidate_watertight": true,
+    "candidate_faces": 24876,
+    "candidate_extent": [
+      1.7011781930923462,
+      1.9625602960586548,
+      1.1679851412773132
+    ]
+  },
+  "reports/evidence/reuse.glb": {
+    "normalized_symmetric_surface_distance": 0.0,
+    "surface_f_score_at_2pct": 1.0,
+    "candidate_watertight": true,
+    "candidate_faces": 24876,
+    "candidate_extent": [
+      1.7011781930923462,
+      1.9625602960586548,
+      1.1679851412773132
+    ]
+  },
+  "reports/evidence/kv.glb": {
+    "normalized_symmetric_surface_distance": 0.0,
+    "surface_f_score_at_2pct": 1.0,
+    "candidate_watertight": true,
+    "candidate_faces": 24876,
+    "candidate_extent": [
+      1.7011781930923462,
+      1.9625602960586548,
+      1.1679851412773132
+    ]
+  },
+  "reports/evidence/int8.glb": {
+    "normalized_symmetric_surface_distance": 0.005482100063541467,
+    "surface_f_score_at_2pct": 1.0,
+    "candidate_watertight": true,
+    "candidate_faces": 25076,
+    "candidate_extent": [
+      1.7050101161003113,
+      1.9593851566314697,
+      1.1795212626457214
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+﻿2026-12-07 15:25:31,024 - hy3dgen.shapgen - INFO - Loading model from C:\Users\�ο���\Documents\Codex\2026-12-07\w-do\outputs\3d-inference-optimization\.assets\weights\model.fp16.safetensors
+C:\Users\�ο���\Documents\Codex\2026-12-07\w-do\work\torch-win\Lib\site-packages\torch\profiler\profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+WARNING:2026-12-07 15:26:03 37324:20192 C:\actions-runner\_work\pytorch\pytorch\pytorch\third_party\kineto\libkineto\src\init.cpp:116] function cbapi->getCuptiStatus() failed with error CUPTI_ERROR_INVALID_DEVICE (2)
+WARNING:2026-12-07 15:26:03 37324:20192 C:\actions-runner\_work\pytorch\pytorch\pytorch\third_party\kineto\libkineto\src\init.cpp:117] CUPTI initialization failed - CUDA profiler activities will be missing
+INFO:2026-12-07 15:26:03 37324:20192 C:\actions-runner\_work\pytorch\pytorch\pytorch\third_party\kineto\libkineto\src\init.cpp:119] If you see CUPTI_ERROR_INSUFFICIENT_PRIVILEGES, refer to https://developer.nvidia.com/nvidia-development-tools-solutions-err-nvgpuctrperm-cupti
+PointCrossAttentionEncoder INFO: pc_sharpedge_size is given, using pc_size=5120, pc_sharpedge_size=5120
+0 4976.43 4039.12 {'vertices': 12472, 'faces': 24944, 'watertight': True, 'extent': [1.7035789489746094, 1.9632138013839722, 1.1824683547019958], 'bytes': 449772}
+exit=0

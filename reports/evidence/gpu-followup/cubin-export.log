@@ -1,0 +1,50 @@
+{
+  "attention": {
+    "symbol": "_online_attention",
+    "grid": [
+      16,
+      16,
+      1
+    ],
+    "threads": 128,
+    "shared_bytes": 40960,
+    "buffers": [
+      1048576,
+      1048576,
+      1048576,
+      1048576
+    ]
+  },
+  "adaln": {
+    "symbol": "_ada_layernorm",
+    "grid": [
+      1024,
+      1,
+      1
+    ],
+    "threads": 128,
+    "shared_bytes": 16,
+    "buffers": [
+      2097152,
+      4096,
+      4096,
+      2097152
+    ]
+  },
+  "sparse": {
+    "symbol": "_gather_mean",
+    "grid": [
+      512,
+      2,
+      1
+    ],
+    "threads": 128,
+    "shared_bytes": 1024,
+    "buffers": [
+      262144,
+      65536,
+      131072
+    ]
+  }
+}
+exit=0

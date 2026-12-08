@@ -1,0 +1,10 @@
+Generating SQLite file reports/evidence/gpu-followup/linux-standalone.sqlite from reports/evidence/gpu-followup/linux-standalone.nsys-rep
+Processing [reports/evidence/gpu-followup/linux-standalone.sqlite] with [/mnt/c/Users/何俊杰/Documents/Codex/2026-12-07/w-do/work/nsight-download/nsys/opt/nvidia/nsight-systems-cli/2026.6.1/target-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+SKIPPED: reports/evidence/gpu-followup/linux-standalone.sqlite does not contain CUDA kernel data.
+
+Processing [reports/evidence/gpu-followup/linux-standalone.sqlite] with [/mnt/c/Users/何俊杰/Documents/Codex/2026-12-07/w-do/work/nsight-download/nsys/opt/nvidia/nsight-systems-cli/2026.6.1/target-linux-x64/reports/cuda_api_sum.py]... 
+SKIPPED: reports/evidence/gpu-followup/linux-standalone.sqlite does not contain CUDA trace data.
+
+Processing [reports/evidence/gpu-followup/linux-standalone.sqlite] with [/mnt/c/Users/何俊杰/Documents/Codex/2026-12-07/w-do/work/nsight-download/nsys/opt/nvidia/nsight-systems-cli/2026.6.1/target-linux-x64/reports/nvtx_sum.py]... 
+SKIPPED: reports/evidence/gpu-followup/linux-standalone.sqlite does not contain NV Tools Extension (NVTX) data.
+
