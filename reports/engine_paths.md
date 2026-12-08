@@ -75,3 +75,24 @@ bash run.sh benchmarks.inference_benchmark --variant compile --output assets/run
 ## 与既有结论的关系
 
 项目此前测过子图 CUDA Graph，端到端反而慢 2%。这两个结果不矛盾：**图只省启动，引擎还融合算子**。这条 DiT 前向一次要发约 3973 个 ATen 调用，图把 3973 次启动压成 1 次却没减少任何一个 kernel；TensorRT 把 LayerNorm、残差、SiLU、GEMM 的边界重新切了一遍，kernel 数量本身变少。同一个判据在别的项目上验过：LLM decode 单步 1800 多个算子、每步读 942 MB 权重，图能拿 3.2 倍，而 Triton 的 prefill 融合只能拿 1.1 倍——**省启动与省 kernel 是两笔账，不能互相替代**。
+
+### 这条判据的量化：`profiling/kernel_vs_launch.py`
+
+判据本身是「每次调用的平均 GPU 时间 ÷ 一次启动的 CPU 开销」，两个量分开测：
+
+| 量 | 怎么测 | 实测 |
+|---|---|---|
+| 一次启动的 CPU 开销 | 无 sync 连发 `x.add_(1.0)` 1000 次，减空循环，3 轮取最小 | **10.7–14.9 µs** |
+| 每次调用的 GPU 时间 | profiler 的 CUDA event 区间跨度，只取 host 发起、不递归 | p50 **97.89 µs**，p90 2306.27 µs |
+| 一次前向的调用数 | 同一份 profiler 数据按算子名计数 | **3973 次** |
+
+于是 CPU 侧总成本 = 3973 × 11–15 µs = **43–60 ms**，占一次生成的 1484–1497 ms 的 **2.9–4.0%**；换成图把这个成本压到 0，上限也只有 **1.03–1.04 倍**——而实测子图 CUDA Graph 是 0.98 倍（更慢），说明真正的瓶颈在 kernel 本体，不在启动。
+
+![为什么图没用](evidence/kernel-vs-launch/kernel_vs_launch.png)
+
+图里两个面板分别是「每次调用的 GPU 时间分布」与「累计时间份额」。关键读数是左边那条红线：**13.5% 的调用比一次启动还便宜，但它们合起来只占总时间的 0.07%**——省这些启动换不来任何东西。这也解释了为什么只有换内核（TensorRT 1.88 倍，DiT 771.18 → 410.43 ms）才有效。
+
+口径说明（避免过度解读）：
+- 容器内 **CUPTI 不可用**（`CUPTI_ERROR_INVALID_DEVICE`，采样到 0 个 kernel），所以 GPU 时间只能取 CUDA event 区间跨度，它含同流上前后 kernel 之间的提交间隙，是**上界**；真实 kernel 时间只会更短，结论（启动占比 <4%）只会更稳。
+- `time.process_time` 不能用来交叉校验：本机 `cudaDeviceSynchronize` 是自旋等待，CPU 时间被等待吃满（实测 1542 ms / wall 1487 ms = 103.6%）。
+- 3973 次里有 1585 次 `aten::linear`（总 2031.7 ms）、268 次 `scaled_dot_product_attention`（492.8 ms）、847 次 `layer_norm`（117.5 ms）、1272 次 `aten::to`（61.2 ms）。

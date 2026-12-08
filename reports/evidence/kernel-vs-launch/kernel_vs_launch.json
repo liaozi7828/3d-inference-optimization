@@ -1,0 +1,72 @@
+{
+  "launch": {
+    "iterations": 100000,
+    "repeats": 3,
+    "empty_loop_us": 0.014,
+    "per_size_us": {
+      "1": 13.477,
+      "1024": 13.562,
+      "1048576": 14.257
+    }
+  },
+  "stats": {
+    "calls": 3973,
+    "wall_ms": 1487.4,
+    "launch_us": 13.477,
+    "host_estimate_ms": 53.54,
+    "host_estimate_share": 0.036,
+    "host_measured": {
+      "wall_ms": 1487.4,
+      "cpu_ms": 1541.7,
+      "thread_ms": 1482.1,
+      "cpu_share": 1.0365,
+      "usable": false,
+      "reason": "同步是自旋等待，CPU 时间被等待吃满，不能当派发成本"
+    },
+    "graph_ceiling_x": 1.037,
+    "span": {
+      "p50_us": 97.89,
+      "p90_us": 2306.27,
+      "calls_below_launch": 538,
+      "share_below_launch": 0.1354,
+      "time_share_below_launch": 0.00075
+    },
+    "per_operator": [
+      {
+        "operator": "aten::linear",
+        "calls": 1585,
+        "span_p50_us": 571.23,
+        "span_total_ms": 2031.73
+      },
+      {
+        "operator": "aten::to",
+        "calls": 1272,
+        "span_p50_us": 25.07,
+        "span_total_ms": 61.22
+      },
+      {
+        "operator": "aten::layer_norm",
+        "calls": 847,
+        "span_p50_us": 86.21,
+        "span_total_ms": 117.49
+      },
+      {
+        "operator": "aten::scaled_dot_product_attention",
+        "calls": 268,
+        "span_p50_us": 2077.87,
+        "span_total_ms": 492.78
+      },
+      {
+        "operator": "aten::conv2d",
+        "calls": 1,
+        "span_p50_us": 2624.67,
+        "span_total_ms": 2.62
+      }
+    ]
+  },
+  "notes": [
+    "launch_us 是 size=1 与 size=1024 的平台值：两者的 GPU 时间都可忽略，差异只来自 CPU；size=1048576 开始被 GPU 拖住，值更大",
+    "timeline 里的 host dispatch 一栏不参与计算：它含 instrumentation 成本",
+    "span 含提交间隙且嵌套算子重叠，是上限"
+  ]
+}

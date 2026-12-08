@@ -60,6 +60,10 @@ bash run.sh benchmarks.multi_quality --variant fp8 --output runs/multi-fp8 --ref
 
 引擎与编译这两条路径的实测：端到端 1238.8 ms 降到 **897.0 ms（1.38 倍）** 与 1087.5 ms（1.14 倍），网格封闭性不变、F-score@2% 都是 1.0000。同项目里的子图 CUDA Graph 反而慢 2%——图只省启动，引擎还把算子边界重新切了一遍。详见[引擎路径报告](reports/engine_paths.md)。
 
+这个判断是量出来的，不是猜的：判据是「每次调用的平均 GPU 时间 ÷ 一次启动的 CPU 开销」。一次 DiT 前向发 **3973 个 ATen 调用**，一次启动 **11–15 µs**，CPU 侧合计 43–60 ms，只占一次生成 1484–1497 ms 的 **2.9–4.0%**——图把启动成本全压掉，上限也只有 1.03–1.04 倍；而 **13.5% 的调用比一次启动还便宜，合起来只占总时间的 0.07%**，省它们换不来任何东西。所以只有换内核（TensorRT 把 DiT 从 771.18 压到 410.43 ms，1.88 倍）才动得了这块。脚本见 `profiling/kernel_vs_launch.py`，口径与交叉验证见报告的「这条判据的量化」一节。
+
+![为什么 CUDA Graph 帮不上这个模型](reports/evidence/kernel-vs-launch/kernel_vs_launch.png)
+
 ## 服务与回放
 
 ```bash
