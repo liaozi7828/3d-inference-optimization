@@ -28,12 +28,14 @@ so the reader knows what the number covers.
 
 from __future__ import annotations
 
+import importlib
 import json
 import math
 import os
 import sys
 import time
 from pathlib import Path
+from typing import Any
 
 import torch
 
@@ -131,11 +133,25 @@ def export_onnx(model, sample, timestep, context, target):
     return target
 
 
-def _load_trt():
+def _load_trt() -> Any:
+    """Import the TensorRT Python bindings, which only the engine image ships.
+
+    ``tensorrt`` 的包体是动态装配的：真正的类由 ``tensorrt_libs`` 在 import 时注入，
+    静态检查器看到的要么是「找不到模块」（没装这个包的环境），要么是「模块里没有
+    Logger 这类属性」（装了的环境），两种都不是代码问题。用 ``importlib`` 取回来并
+    标注成 ``Any``，运行时行为完全一致，也不必给十几行加 ignore。
+    """
     for candidate in (TRT_ROOT / "python", TRT_ROOT / "lib"):
         if candidate.is_dir() and str(candidate) not in sys.path:
             sys.path.insert(0, str(candidate))
-    import tensorrt as trt
+    try:
+        trt = importlib.import_module("tensorrt")
+    except ModuleNotFoundError as err:
+        raise RuntimeError(
+            "TensorRT 的 Python 绑定不在当前环境。--variant trt 要用装了它的镜像："
+            "bash run.sh trt ...（镜像 codex-3d-inference:trt 只多装约 2 MB 的 wheel，"
+            "共享库来自运行时挂载的 /opt/trt/lib，见 reports/engine_paths.md）"
+        ) from err
 
     return trt
 
@@ -215,23 +231,29 @@ class TensorRTDenoiser:
         trt = self.trt
         self.logger = trt.Logger(trt.Logger.WARNING)
         runtime = trt.Runtime(self.logger)
-        self.engine = runtime.deserialize_cuda_engine(self.engine_path.read_bytes())
-        if self.engine is None:
+        engine = runtime.deserialize_cuda_engine(self.engine_path.read_bytes())
+        if engine is None:
             raise RuntimeError("引擎反序列化失败")
-        self.context = self.engine.create_execution_context()
+        context = engine.create_execution_context()
+        if context is None:
+            raise RuntimeError("create_execution_context 返回 None")
+        self.engine, self.context = engine, context
         self.stream = torch.cuda.Stream()
 
     def _allocate(self):
         trt = self.trt
+        engine = self.engine
+        if engine is None:
+            raise RuntimeError("引擎还没加载：先调 _load_engine()")
         self.tensors = {}
-        for index in range(self.engine.num_io_tensors):
-            name = self.engine.get_tensor_name(index)
-            mode = self.engine.get_tensor_mode(name)
-            shape = tuple(self.engine.get_tensor_shape(name))
+        for index in range(engine.num_io_tensors):
+            name = engine.get_tensor_name(index)
+            mode = engine.get_tensor_mode(name)
+            shape = tuple(engine.get_tensor_shape(name))
             if -1 in shape:
                 raise RuntimeError(f"引擎张量 {name} 有动态维 {shape}，本脚本只导出静态形状")
             dtype = {trt.DataType.HALF: torch.float16, trt.DataType.FLOAT: torch.float32,
-                     trt.DataType.BF16: torch.bfloat16}[self.engine.get_tensor_dtype(name)]
+                     trt.DataType.BF16: torch.bfloat16}[engine.get_tensor_dtype(name)]
             self.tensors[name] = torch.empty(shape, dtype=dtype, device="cuda")
             if mode == trt.TensorIOMode.INPUT and name not in ("sample", "timestep", "context"):
                 raise RuntimeError(f"未预期的输入张量 {name}")
@@ -242,11 +264,14 @@ class TensorRTDenoiser:
             self._bootstrap(sample, timestep, condition["main"])
         if self._key(sample, timestep, condition["main"]) != self.key:
             return self.model(sample, timestep, condition, guidance=guidance)
+        context = self.context
+        if context is None:
+            raise RuntimeError("执行上下文还没建立")
         self.tensors["sample"].copy_(sample)
         self.tensors["timestep"].copy_(timestep)
         self.tensors["context"].copy_(condition["main"])
         for name, tensor in self.tensors.items():
-            self.context.set_tensor_address(name, tensor.data_ptr())
-        self.context.execute_async_v3(self.stream.cuda_stream)
+            context.set_tensor_address(name, tensor.data_ptr())
+        context.execute_async_v3(self.stream.cuda_stream)
         self.stream.synchronize()
         return self.tensors["out"]
