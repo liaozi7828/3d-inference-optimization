@@ -93,6 +93,8 @@ bash run.sh benchmarks.inference_benchmark --variant compile --output assets/run
 图里两个面板分别是「每次调用的 GPU 时间分布」与「累计时间份额」。关键读数是左边那条红线：**13.5% 的调用比一次启动还便宜，但它们合起来只占总时间的 0.07%**——省这些启动换不来任何东西。这也解释了为什么只有换内核（TensorRT 1.88 倍，DiT 771.18 → 410.43 ms）才有效。
 
 口径说明（避免过度解读）：
-- 容器内 **CUPTI 不可用**（`CUPTI_ERROR_INVALID_DEVICE`，采样到 0 个 kernel），所以 GPU 时间只能取 CUDA event 区间跨度，它含同流上前后 kernel 之间的提交间隙，是**上界**；真实 kernel 时间只会更短，结论（启动占比 <4%）只会更稳。
+- 容器内 **CUPTI 不可用**（`CUPTI_ERROR_INVALID_DEVICE`，采样到 0 个 kernel），所以「每次调用的 GPU 时间」只能取 CUDA event 区间跨度；它含同流上前后 kernel 之间的提交间隙，是**上界**。
+- 这个上界对判据是**不利方向**：真实 kernel 时间只会更短，于是「每次调用 GPU 时间 ÷ 启动成本」这个比值只会更小，余量更紧，而不是更宽。（早先这里写成「结论只会更稳」，方向写反了，已改。）
+- 判据本身不靠这个比值，靠的是另一笔不受跨度影响的账：**CPU 侧总成本 = 3973 × 11–15 µs = 43–60 ms，分母是一次生成的 wall 时间 1484–1497 ms，占 2.9–4.0%**。图能抹掉的只有这 2.9–4.0%，所以上限 1.03–1.04 倍；即使真实 kernel 时间比跨度短一半，这个百分比也不变（它只用到次数、启动成本和 wall 时间）。跨度只用来支持「大头在长 kernel 上」这条直觉：p50 也有 97.89 µs，是启动成本的 7 倍。
 - `time.process_time` 不能用来交叉校验：本机 `cudaDeviceSynchronize` 是自旋等待，CPU 时间被等待吃满（实测 1542 ms / wall 1487 ms = 103.6%）。
 - 3973 次里有 1585 次 `aten::linear`（总 2031.7 ms）、268 次 `scaled_dot_product_attention`（492.8 ms）、847 次 `layer_norm`（117.5 ms）、1272 次 `aten::to`（61.2 ms）。
