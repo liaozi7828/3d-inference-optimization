@@ -1,0 +1,47 @@
+{
+  "variant": "trt",
+  "points": 274625,
+  "launch_us": 12.675,
+  "aten_ops_per_generation": 2386,
+  "aten_ops_per_call": 35.09,
+  "rows": [
+    {
+      "chunks": 1024,
+      "calls": 269,
+      "volume_ms": 907.07
+    },
+    {
+      "chunks": 2048,
+      "calls": 135,
+      "volume_ms": 837.14
+    },
+    {
+      "chunks": 4096,
+      "calls": 68,
+      "volume_ms": 800.43
+    },
+    {
+      "chunks": 8192,
+      "calls": 34,
+      "volume_ms": 803.83
+    },
+    {
+      "chunks": 16384,
+      "calls": 17,
+      "volume_ms": 835.88
+    },
+    {
+      "chunks": 65536,
+      "calls": 5,
+      "volume_ms": 4617.01
+    }
+  ],
+  "fit": {
+    "per_call_ms": -5.943,
+    "fixed_ms": 1989.905
+  },
+  "default_calls": 68,
+  "default_volume_ms": 800.43,
+  "launch_ms_at_default": 30.24,
+  "share_of_volume": 0.0378
+}
