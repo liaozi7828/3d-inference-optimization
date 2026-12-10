@@ -46,6 +46,20 @@ bash run.sh benchmarks.inference_benchmark --variant compile --output assets/run
 - torch.compile 只把 DiT 压到 603.46（1.28 倍），所以端到端只有 1.14 倍。
 - 换完之后 DiT 占比从 62% 掉到 47%，瓶颈开始向 **3D 场采样与 Marching Cubes（271 毫秒，31%）** 和图像编码（126 毫秒，14%）转移。下一步该动的是分块采样与坐标复用，不是继续在 DiT 上抠。
 
+### 再拆一层：那 271 毫秒里 97% 不是 Marching Cubes
+
+「3D 场采样与 Marching Cubes」这个名字容易让人以为瓶颈在几何算法上，其实它包了两件完全不同的事。`profiling/stage_split.py` 在实例层把 `vae.volume_decoder` 与 `vae.surface_extractor` 分别包起来（不动 `hy3dgen` 源码），`--variant trt`、五次平均：
+
+| 半边 | 毫秒 | 占该阶段 | 每次生成里被调用的次数 |
+|---|---|---|---|
+| volume decoding（逐点 MLP） | 399.3 | 97.0% | 1 次（内部 67 个 chunk） |
+| surface extraction（Marching Cubes） | 7.5 | 1.8% | 1 次 |
+| 其他（转 trimesh） | 5.1 | 1.2% | — |
+
+- **「Marching Cubes 慢」是错觉**：MC 本体只占 1.8%，真正的代价是把 geo_decoder 的 MLP 跑在 65³ 个查询点上——按每块 4096 点切成 67 块，单块约 5.96 毫秒，串行跑满。
+- 这一半的形状在一轮生成里是固定的（`octree_resolution=64`、`chunks=4096`），所以它和 DiT 属于同一类「形状固定、调用多」，区别只是块小、调用次数是 67 而不是 6。
+- 口径提醒：本节绝对值测于一次 SM 频率只有约 1560 MHz（上限 3090）的会话，五段整体比上面那张表慢 1.5 倍（编码 126→190、DiT 410→610、场采样 271→411），**比例稳定、绝对值不要跨会话对比**。
+
 ## 几何质量
 
 以原生 FP16 的网格为参考，用 `benchmarks/quality.py` 比较（10,000 个表面采样点、归一化到包围盒、阈值 2%）：

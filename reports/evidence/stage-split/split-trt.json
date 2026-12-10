@@ -1,0 +1,41 @@
+{
+  "variant": "trt",
+  "runs": 5,
+  "stage_ms": 411.84,
+  "halves_ms": {
+    "volume_decoding": 399.3,
+    "surface_extraction": 7.46
+  },
+  "other_ms": 5.08,
+  "rows": [
+    {
+      "stage_ms": 402.6,
+      "volume_ms": 390.9,
+      "surface_ms": 7.09
+    },
+    {
+      "stage_ms": 407.88,
+      "volume_ms": 396.18,
+      "surface_ms": 6.94
+    },
+    {
+      "stage_ms": 413.73,
+      "volume_ms": 399.43,
+      "surface_ms": 8.28
+    },
+    {
+      "stage_ms": 420.36,
+      "volume_ms": 407.47,
+      "surface_ms": 7.7
+    },
+    {
+      "stage_ms": 414.62,
+      "volume_ms": 402.54,
+      "surface_ms": 7.26
+    }
+  ],
+  "calls_per_run": {
+    "volume_decoding": 1.0,
+    "surface_extraction": 1.0
+  }
+}
