@@ -1,0 +1,64 @@
+{
+  "image": "/project/assets/reference.png",
+  "seed": 42,
+  "repeat": 6,
+  "settings": {
+    "steps": 6,
+    "resolution": 64,
+    "chunks": 4096
+  },
+  "variants": [
+    "baseline",
+    "trtfull"
+  ],
+  "rounds": [
+    [
+      1451.25,
+      824.59
+    ],
+    [
+      1451.9,
+      830.19
+    ],
+    [
+      1751.38,
+      744.42
+    ]
+  ],
+  "faces": {
+    "baseline": [
+      [
+        24876
+      ],
+      [
+        24876
+      ],
+      [
+        24876
+      ]
+    ],
+    "trtfull": [
+      [
+        21672
+      ],
+      [
+        24926
+      ],
+      [
+        21952
+      ]
+    ]
+  },
+  "ratio_vs_baseline": {
+    "trtfull": {
+      "median": 1.76,
+      "min": 1.749,
+      "max": 2.353,
+      "per_round": [
+        1.76,
+        1.749,
+        2.353
+      ]
+    }
+  }
+}

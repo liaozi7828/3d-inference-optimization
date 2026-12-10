@@ -1,0 +1,40 @@
+{
+  "image": "/project/assets/reference.png",
+  "seed": 42,
+  "repeat": 6,
+  "settings": {
+    "steps": 6,
+    "resolution": 64,
+    "chunks": 4096
+  },
+  "variants": [
+    "baseline",
+    "trtband"
+  ],
+  "rounds": [
+    [
+      1455.54,
+      723.42
+    ],
+    [
+      1446.52,
+      709.44
+    ],
+    [
+      1446.83,
+      704.78
+    ]
+  ],
+  "ratio_vs_baseline": {
+    "trtband": {
+      "median": 2.039,
+      "min": 2.012,
+      "max": 2.053,
+      "per_round": [
+        2.012,
+        2.039,
+        2.053
+      ]
+    }
+  }
+}

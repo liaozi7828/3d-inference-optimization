@@ -1,0 +1,75 @@
+{
+  "image": "/project/assets/reference.png",
+  "seed": 42,
+  "repeat": 6,
+  "settings": {
+    "steps": 6,
+    "resolution": 64,
+    "chunks": 4096
+  },
+  "variants": [
+    "baseline",
+    "compile"
+  ],
+  "rounds": [
+    [
+      1372.14,
+      1208.6
+    ],
+    [
+      1381.11,
+      1189.69
+    ],
+    [
+      1375.69,
+      1192.07
+    ],
+    [
+      1250.02,
+      1094.68
+    ]
+  ],
+  "faces": {
+    "baseline": [
+      [
+        24876
+      ],
+      [
+        24876
+      ],
+      [
+        24876
+      ],
+      [
+        24876
+      ]
+    ],
+    "compile": [
+      [
+        24906
+      ],
+      [
+        24906
+      ],
+      [
+        24906
+      ],
+      [
+        24906
+      ]
+    ]
+  },
+  "ratio_vs_baseline": {
+    "compile": {
+      "median": 1.148,
+      "min": 1.135,
+      "max": 1.161,
+      "per_round": [
+        1.135,
+        1.161,
+        1.154,
+        1.142
+      ]
+    }
+  }
+}

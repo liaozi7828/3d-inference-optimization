@@ -1,0 +1,64 @@
+{
+  "image": "/project/assets/reference.png",
+  "seed": 42,
+  "repeat": 6,
+  "settings": {
+    "steps": 6,
+    "resolution": 64,
+    "chunks": 4096
+  },
+  "variants": [
+    "baseline",
+    "trtvol"
+  ],
+  "rounds": [
+    [
+      1332.81,
+      805.97
+    ],
+    [
+      1307.89,
+      806.17
+    ],
+    [
+      1322.67,
+      841.98
+    ]
+  ],
+  "faces": {
+    "baseline": [
+      [
+        24876
+      ],
+      [
+        24876
+      ],
+      [
+        24876
+      ]
+    ],
+    "trtvol": [
+      [
+        24986
+      ],
+      [
+        24986
+      ],
+      [
+        22452
+      ]
+    ]
+  },
+  "ratio_vs_baseline": {
+    "trtvol": {
+      "median": 1.622,
+      "min": 1.571,
+      "max": 1.654,
+      "per_round": [
+        1.654,
+        1.622,
+        1.571
+      ]
+    }
+  }
+}

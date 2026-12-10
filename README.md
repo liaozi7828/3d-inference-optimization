@@ -58,13 +58,13 @@ bash run.sh benchmarks.multi_quality --variant fp8 --output runs/multi-fp8 --ref
 
 `graph` 只捕获固定形状的 DiT 前向，输入复制到固定缓冲，图外做调度、网格提取与导出。其它 Batch 形状走 eager。`reuse` 复用最多两种分辨率的 GPU 查询坐标，并按块写入预分配结果。`kv` 进一步复用同一次生成的 VAE K/V 投影，交替基准用相同 GPU 常驻模型评估。量化实验只改 DiT 的投影权重，线性计算前反量化回模型 dtype。`trt` 与 `compile` 把 DiT 整段换掉：前者走 ONNX 加 TensorRT 引擎（强类型、静态 profile、`execute_async_v3`），后者走 inductor，两者形状不符时都回退 eager。`trtvol` 在 `trt` 的基础上再把场解码器（`vae.geo_decoder`，逐点 MLP）也换成引擎，隐变量每次生成只拷一次。`trtfull` 把编码器也换掉。`trtband` 在 `trtfull` 上再把场解码改成两级：先 33³ 粗网格拿全场的符号，再只在贴着表面的薄壳上跑全分辨率，未测点从最近粗值填充。质量脚本比较 GLB 几何，计算网格封闭性、表面距离与 F-score。报告记录比较口径和实际结果。
 
-引擎与编译这两条路径的实测：端到端 1238.8 ms 降到 **897.0 ms（1.38 倍）** 与 1087.5 ms（1.14 倍），网格封闭性不变、F-score@2% 都是 1.0000。同项目里的子图 CUDA Graph 反而慢 2%——图只省启动，引擎还把算子边界重新切了一遍。详见[引擎路径报告](reports/engine_paths.md)。
+引擎与编译这两条路径的实测（跨运行，只当量级看）：端到端 1238.8 ms 降到 **897.0 ms（1.38 倍）** 与 1087.5 ms（1.14 倍），网格封闭性不变、F-score@2% 都是 1.0000。同项目里的子图 CUDA Graph 反而慢 2%——图只省启动，引擎还把算子边界重新切了一遍。详见[引擎路径报告](reports/engine_paths.md)。
 
 两级场解码另算：在**同一份 latents** 下（`profiling/band_check.py`）场解码段 197.86 ms 降到 **90.04 ms（2.20 倍）**，端到端 871.93 ms 降到 **771.03 ms（1.13 倍）**，网格 F-score@2% 仍是 **1.0000**、对称表面距离 0.00533，274,625 个网格点里只有 512 个符号不同。这个比值只能在同一进程内交替测（`profiling/band_ab.py`）：这台机器跨运行漂移 20% 到 35%。
 
-引擎与编译这两条路径的实测：端到端 1238.8 ms 降到 **897.0 ms（1.38 倍）** 与 1087.5 ms（1.14 倍），网格封闭性不变、F-score@2% 都是 1.0000。同项目里的子图 CUDA Graph 反而慢 2%——图只省启动，引擎还把算子边界重新切了一遍。详见[引擎路径报告](reports/engine_paths.md)。
+**把倍数钉死**（`profiling/paired_bench.py`，一个进程内两套 arm 逐轮配对相除）：DiT 引擎 **1.414 倍**、加场解码 `trtvol` **1.622 倍**、加 DINOv2 编码器 `trtfull` **1.760 倍**、再加两级场解码 `trtband` **2.039 倍**（每轮 2.012 / 2.039 / 2.053，基线 1446.8 ms 对 709.4 ms）；`torch.compile` 是 **1.149 倍**。前面那个 1238.8 → 897.0 ms（1.38 倍）是跨运行的，只当量级看。
 
-DiT 之外的第二大头是场解码（`field_and_marching_cubes`，占 31%，其中 97% 是逐点 MLP、Marching Cubes 只占 1.8%）。把它也接进引擎之后：该段 **1.69 倍**（363 到 214 ms）、端到端 **1.16 倍**（1109 到 958 ms），数值相对误差 0.053%、余弦 1.00000000，几何 F-score@2% 0.99935；代价是三个样本里有一个网格不再封闭（引擎 1e-3 量级数值差翻掉了临界格上的少数三角形）。详见[场解码器引擎报告](reports/volume_engine.md)。
+DiT 之外的第二大头是场解码（`field_and_marching_cubes`，占 31%，其中 97% 是逐点 MLP、Marching Cubes 只占 1.8%）。把它也接进引擎之后：该段 **1.69 倍**（363 到 214 ms）、端到端 **1.16 倍**（1109 到 958 ms，跨运行；配对口径见上面的 1.622 倍），数值相对误差 0.053%、余弦 1.00000000，几何 F-score@2% 0.99935；代价是三个样本里有一个网格不再封闭（引擎 1e-3 量级数值差翻掉了临界格上的少数三角形）。详见[场解码器引擎报告](reports/volume_engine.md)。
 
 **现在谁到了算力上限**：把 DINOv2 编码器也接进引擎（`models/encoder_engine.py`，该段 165.8 到 95.3 ms，1.74 倍，相对误差 0.51%、余弦 0.99998），三个阶段就能用同一把尺子量——算出来的 FLOPs 除以实测毫秒，再和这张卡 fp16 矩阵乘上限 **33.7 TFLOP/s** 比：**DiT 99.4%、场解码 94.7%、编码器 110%**（超过 100% 是 FLOP 计数按 padding 形状偏高）。也就是说**三个引擎都已经贴着算力上限，再往里加融合 kernel 不会更快**，剩下的只有"少算"：场解码的 65³ 网格里，真正挨着表面的壳只占 **13.6%（10 块 / 68 块）**，两级方案（33³ 粗网格 9 块 + 壳 10 块）能把这块计算量压到 **27.9%，3.58 倍**，折端到端 14% 到 16%。脚本 `profiling/roofline_check.py` 与 `profiling/field_band.py`，数字见[报告新增一节](reports/engine_paths.md)。
 
@@ -116,6 +116,6 @@ bash run.sh trt benchmarks.inference_benchmark --variant trtband --output runs/t
 | 推理基线 | 官方权重生成实物 GLB，固定输入/seed，五阶段耗时、张量、allocator 峰值 |
 | 性能分析 | PyTorch CPU/内存 trace、Nsight Systems NVTX、阶段 TOP 3、实际 CUDA 流的 ATen 时间线、实测上限的经验 Roofline；逐 kernel Nsight CUDA 活动与硬件计数待兼容环境补采 |
 | 算子 | 三个重点算子，FP16/BF16、三档尺寸、误差、CUDA Event。AdaLN 已接入实际 DiT |
-| 引擎 | BF16、逐阶段 FP32、INT8 权重、子图 CUDA Graph、坐标与 K/V 复用、原生 FP8；**TensorRT 引擎与 torch.compile 两条路径把 DiT 整段换掉（1.38 倍 / 1.14 倍，质量 F-score 1.0000）**；编解码三段都进引擎；**场解码改两级（粗网格 + 薄壳），同一份 latents 下 2.20 倍、端到端 1.13 倍，网格 F-score 1.0000、距离 0.00533**；记录 FP8 网格几何退化 |
+| 引擎 | BF16、逐阶段 FP32、INT8 权重、子图 CUDA Graph、坐标与 K/V 复用、原生 FP8；**TensorRT 引擎与 torch.compile 两条路径把 DiT 整段换掉（同进程配对 1.414 倍 / 1.149 倍，质量 F-score 1.0000）**；编解码三段都进引擎（配对 1.760 倍）；**场解码再改两级（粗网格 + 薄壳），全链路配对 2.039 倍**，单段同一份 latents 下 2.20 倍、F-score 1.0000、距离 0.00533；记录 FP8 网格几何退化 |
 | 服务 | Docker、单 GPU Worker、同参数合批、排队预算、拒绝、故障注入回退、Prometheus |
 | 性能验收 | 并发 1/2/4、过载与恢复、一小时稳定性、4 图 × 2 seed 几何验收、12 个测试和四份报告 |
