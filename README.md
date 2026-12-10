@@ -13,7 +13,7 @@ bash run.sh benchmarks.kernel_benchmark --output runs/kernels/results.csv
 bash run.sh pytest -q
 ```
 
-通过 VS Code `Tasks: Run Task` 可运行基线、算子基准、启动服务和下载 GLB。直接看已保存证据可从[基线报告](reports/baseline.md)、[算子报告](reports/kernel_optimization.md)、[引擎路径报告](reports/engine_paths.md)、[服务报告](reports/final_benchmark.md)进入。
+通过 VS Code `Tasks: Run Task` 可运行基线、算子基准、启动服务和下载 GLB。直接看已保存证据可从[基线报告](reports/baseline.md)、[算子报告](reports/kernel_optimization.md)、[引擎路径报告](reports/engine_paths.md)、[场解码器引擎报告](reports/volume_engine.md)、[服务报告](reports/final_benchmark.md)进入。
 
 ## 推理流程
 
@@ -56,11 +56,15 @@ bash run.sh benchmarks.multi_quality --output runs/multi-fp16
 bash run.sh benchmarks.multi_quality --variant fp8 --output runs/multi-fp8 --reference runs/multi-fp16
 ```
 
-`graph` 只捕获固定形状的 DiT 前向，输入复制到固定缓冲，图外做调度、网格提取与导出。其它 Batch 形状走 eager。`reuse` 复用最多两种分辨率的 GPU 查询坐标，并按块写入预分配结果。`kv` 进一步复用同一次生成的 VAE K/V 投影，交替基准用相同 GPU 常驻模型评估。量化实验只改 DiT 的投影权重，线性计算前反量化回模型 dtype。`trt` 与 `compile` 把 DiT 整段换掉：前者走 ONNX 加 TensorRT 引擎（强类型、静态 profile、`execute_async_v3`），后者走 inductor，两者形状不符时都回退 eager。质量脚本比较 GLB 几何，计算网格封闭性、表面距离与 F-score。报告记录比较口径和实际结果。
+`graph` 只捕获固定形状的 DiT 前向，输入复制到固定缓冲，图外做调度、网格提取与导出。其它 Batch 形状走 eager。`reuse` 复用最多两种分辨率的 GPU 查询坐标，并按块写入预分配结果。`kv` 进一步复用同一次生成的 VAE K/V 投影，交替基准用相同 GPU 常驻模型评估。量化实验只改 DiT 的投影权重，线性计算前反量化回模型 dtype。`trt` 与 `compile` 把 DiT 整段换掉：前者走 ONNX 加 TensorRT 引擎（强类型、静态 profile、`execute_async_v3`），后者走 inductor，两者形状不符时都回退 eager。`trtvol` 在 `trt` 的基础上再把场解码器（`vae.geo_decoder`，逐点 MLP）也换成引擎，隐变量每次生成只拷一次。质量脚本比较 GLB 几何，计算网格封闭性、表面距离与 F-score。报告记录比较口径和实际结果。
 
 引擎与编译这两条路径的实测：端到端 1238.8 ms 降到 **897.0 ms（1.38 倍）** 与 1087.5 ms（1.14 倍），网格封闭性不变、F-score@2% 都是 1.0000。同项目里的子图 CUDA Graph 反而慢 2%——图只省启动，引擎还把算子边界重新切了一遍。详见[引擎路径报告](reports/engine_paths.md)。
 
+DiT 之外的第二大头是场解码（`field_and_marching_cubes`，占 31%，其中 97% 是逐点 MLP、Marching Cubes 只占 1.8%）。把它也接进引擎之后：该段 **1.69 倍**（363 到 214 ms）、端到端 **1.16 倍**（1109 到 958 ms），数值相对误差 0.053%、余弦 1.00000000，几何 F-score@2% 0.99935；代价是三个样本里有一个网格不再封闭（引擎 1e-3 量级数值差翻掉了临界格上的少数三角形）。详见[场解码器引擎报告](reports/volume_engine.md)。
+
 这个判断是量出来的，不是猜的：判据是「每次调用的平均 GPU 时间 ÷ 一次启动的 CPU 开销」。一次 DiT 前向发 **3973 个 ATen 调用**，一次启动 **11–15 µs**，CPU 侧合计 43–60 ms，只占一次生成 1484–1497 ms 的 **2.9–4.0%**——图把启动成本全压掉，上限也只有 1.03–1.04 倍；而 **13.5% 的调用比一次启动还便宜，合起来只占总时间的 0.07%**，省它们换不来任何东西。所以只有换内核（TensorRT 把 DiT 从 771.18 压到 410.43 ms，1.88 倍）才动得了这块。脚本见 `profiling/kernel_vs_launch.py`，口径与交叉验证见报告的「这条判据的量化」一节。
+
+引擎之外还想再叠一层融合的话，DiT 这边只剩注意力可动，上限是 **72 ms（占 DiT 的 12%）**：flash 与 efficient 两个 SDPA 后端在这张 sm_120 卡上被 runtime 禁用（显式指定直接 `No available kernel`），只剩 math 后端，手写 `q k^T → softmax → v` 比它快 5.5 倍（265.83 对 1471.50 µs），而 ONNX 导出本来就必须手写，所以这条已经吃到了。再往上只能写注意力 plugin，GEMM 那部分已经被 TRT 的 tactic 与 epilogue 融合吃掉（引擎 27 到 36 TFLOP/s，高于同机稠密 GEMM 的 19.64）。
 
 ![为什么 CUDA Graph 帮不上这个模型](reports/evidence/kernel-vs-launch/kernel_vs_launch.png)
 

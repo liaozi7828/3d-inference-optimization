@@ -1,0 +1,430 @@
+{
+  "load_ms": 28638.67,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "input_sha256": "6d08caba0671ffee9a683c5b3ca101b272cec71d3eb9e93b6e8d2b65ddd417fc",
+  "seed": 42,
+  "samples": [
+    {
+      "wall_ms": 1224.36,
+      "stages": {
+        "preprocess": {
+          "ms": 23.13,
+          "allocated_mib": 3878.12,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3878.12,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 119.88,
+          "inactive_split_peak_mib": 119.88,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "image_encoder": {
+          "ms": 190.09,
+          "allocated_mib": 3886.14,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3949.6,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 111.86,
+          "inactive_split_peak_mib": 155.84,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "diffusion_transformer": {
+          "ms": 597.18,
+          "allocated_mib": 3886.39,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3886.71,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 111.61,
+          "inactive_split_peak_mib": 111.86,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "vae_decoder": {
+          "ms": 14.29,
+          "allocated_mib": 3887.39,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3898.46,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 112.61,
+          "inactive_split_peak_mib": 112.61,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "field_and_marching_cubes": {
+          "ms": 394.63,
+          "allocated_mib": 3887.39,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3977.91,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 112.61,
+          "inactive_split_peak_mib": 138.61,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        }
+      },
+      "memory": {
+        "allocated_mib": 3887.39,
+        "reserved_mib": 4142.0,
+        "peak_allocated_mib": 3977.91,
+        "peak_reserved_mib": 4142.0,
+        "inactive_split_mib": 112.61,
+        "inactive_split_peak_mib": 155.84,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      },
+      "tensors": {
+        "noise": {
+          "shape": [
+            1,
+            512,
+            64
+          ],
+          "dtype": "torch.float16",
+          "device": "cuda:0"
+        },
+        "image": {
+          "shape": [
+            1,
+            3,
+            512,
+            512
+          ],
+          "dtype": "torch.float32",
+          "device": "cpu"
+        },
+        "condition": {
+          "main": {
+            "shape": [
+              2,
+              1370,
+              1536
+            ],
+            "dtype": "torch.float16",
+            "device": "cuda:0"
+          }
+        },
+        "latent": {
+          "shape": [
+            1,
+            512,
+            64
+          ],
+          "dtype": "torch.float16",
+          "device": "cuda:0"
+        },
+        "decoder": {
+          "shape": [
+            1,
+            512,
+            1024
+          ],
+          "dtype": "torch.float16",
+          "device": "cuda:0"
+        }
+      },
+      "settings": {
+        "steps": 6,
+        "resolution": 64,
+        "chunks": 4096,
+        "guidance": 5.0
+      },
+      "dtype": "fp16",
+      "variant": "trt",
+      "mesh": {
+        "vertices": 10316,
+        "faces": 20604,
+        "watertight": true,
+        "extent": [
+          1.3423200249671936,
+          1.8785492777824402,
+          0.803156852722168
+        ],
+        "bytes": 371852
+      },
+      "e2e_ms": 1245.92
+    },
+    {
+      "wall_ms": 1213.18,
+      "stages": {
+        "preprocess": {
+          "ms": 17.13,
+          "allocated_mib": 3878.12,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3878.12,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 119.88,
+          "inactive_split_peak_mib": 119.88,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "image_encoder": {
+          "ms": 186.7,
+          "allocated_mib": 3886.14,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3949.6,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 111.86,
+          "inactive_split_peak_mib": 155.84,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "diffusion_transformer": {
+          "ms": 589.75,
+          "allocated_mib": 3886.39,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3886.71,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 111.61,
+          "inactive_split_peak_mib": 111.86,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "vae_decoder": {
+          "ms": 15.12,
+          "allocated_mib": 3887.39,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3898.46,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 112.61,
+          "inactive_split_peak_mib": 112.61,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "field_and_marching_cubes": {
+          "ms": 401.22,
+          "allocated_mib": 3887.39,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3977.91,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 112.61,
+          "inactive_split_peak_mib": 138.61,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        }
+      },
+      "memory": {
+        "allocated_mib": 3887.39,
+        "reserved_mib": 4142.0,
+        "peak_allocated_mib": 3977.91,
+        "peak_reserved_mib": 4142.0,
+        "inactive_split_mib": 112.61,
+        "inactive_split_peak_mib": 155.84,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      },
+      "tensors": {
+        "noise": {
+          "shape": [
+            1,
+            512,
+            64
+          ],
+          "dtype": "torch.float16",
+          "device": "cuda:0"
+        },
+        "image": {
+          "shape": [
+            1,
+            3,
+            512,
+            512
+          ],
+          "dtype": "torch.float32",
+          "device": "cpu"
+        },
+        "condition": {
+          "main": {
+            "shape": [
+              2,
+              1370,
+              1536
+            ],
+            "dtype": "torch.float16",
+            "device": "cuda:0"
+          }
+        },
+        "latent": {
+          "shape": [
+            1,
+            512,
+            64
+          ],
+          "dtype": "torch.float16",
+          "device": "cuda:0"
+        },
+        "decoder": {
+          "shape": [
+            1,
+            512,
+            1024
+          ],
+          "dtype": "torch.float16",
+          "device": "cuda:0"
+        }
+      },
+      "settings": {
+        "steps": 6,
+        "resolution": 64,
+        "chunks": 4096,
+        "guidance": 5.0
+      },
+      "dtype": "fp16",
+      "variant": "trt",
+      "mesh": {
+        "vertices": 12518,
+        "faces": 25036,
+        "watertight": true,
+        "extent": [
+          1.70311439037323,
+          1.9589742422103882,
+          1.1544040441513062
+        ],
+        "bytes": 451460
+      },
+      "e2e_ms": 1235.0
+    },
+    {
+      "wall_ms": 1232.93,
+      "stages": {
+        "preprocess": {
+          "ms": 16.81,
+          "allocated_mib": 3878.12,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3878.12,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 119.88,
+          "inactive_split_peak_mib": 119.88,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "image_encoder": {
+          "ms": 187.7,
+          "allocated_mib": 3886.14,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3949.6,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 111.86,
+          "inactive_split_peak_mib": 155.84,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "diffusion_transformer": {
+          "ms": 606.4,
+          "allocated_mib": 3886.39,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3886.71,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 111.61,
+          "inactive_split_peak_mib": 111.86,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "vae_decoder": {
+          "ms": 15.89,
+          "allocated_mib": 3887.39,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3898.46,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 112.61,
+          "inactive_split_peak_mib": 112.61,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "field_and_marching_cubes": {
+          "ms": 402.67,
+          "allocated_mib": 3887.39,
+          "reserved_mib": 4142.0,
+          "peak_allocated_mib": 3977.91,
+          "peak_reserved_mib": 4142.0,
+          "inactive_split_mib": 112.61,
+          "inactive_split_peak_mib": 138.61,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        }
+      },
+      "memory": {
+        "allocated_mib": 3887.39,
+        "reserved_mib": 4142.0,
+        "peak_allocated_mib": 3977.91,
+        "peak_reserved_mib": 4142.0,
+        "inactive_split_mib": 112.61,
+        "inactive_split_peak_mib": 155.84,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      },
+      "tensors": {
+        "noise": {
+          "shape": [
+            1,
+            512,
+            64
+          ],
+          "dtype": "torch.float16",
+          "device": "cuda:0"
+        },
+        "image": {
+          "shape": [
+            1,
+            3,
+            512,
+            512
+          ],
+          "dtype": "torch.float32",
+          "device": "cpu"
+        },
+        "condition": {
+          "main": {
+            "shape": [
+              2,
+              1370,
+              1536
+            ],
+            "dtype": "torch.float16",
+            "device": "cuda:0"
+          }
+        },
+        "latent": {
+          "shape": [
+            1,
+            512,
+            64
+          ],
+          "dtype": "torch.float16",
+          "device": "cuda:0"
+        },
+        "decoder": {
+          "shape": [
+            1,
+            512,
+            1024
+          ],
+          "dtype": "torch.float16",
+          "device": "cuda:0"
+        }
+      },
+      "settings": {
+        "steps": 6,
+        "resolution": 64,
+        "chunks": 4096,
+        "guidance": 5.0
+      },
+      "dtype": "fp16",
+      "variant": "trt",
+      "mesh": {
+        "vertices": 14774,
+        "faces": 29552,
+        "watertight": true,
+        "extent": [
+          1.2987911105155945,
+          1.9595731496810913,
+          1.4113004803657532
+        ],
+        "bytes": 532724
+      },
+      "e2e_ms": 1257.63
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "reports/evidence/engine-paths/trtvol2.json/mesh-0.glb": {
+    "normalized_symmetric_surface_distance": 0.005735785889376819,
+    "surface_f_score_at_2pct": 0.9993499974983739,
+    "candidate_watertight": true,
+    "candidate_faces": 24956,
+    "candidate_extent": [
+      1.685959279537201,
+      1.9580643773078918,
+      1.1534331440925598
+    ]
+  }
+}

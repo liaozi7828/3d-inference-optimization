@@ -1,0 +1,61 @@
+{
+  "runs": {
+    "baseline": {
+      "wall_ms": 1953.09,
+      "stages": {
+        "preprocess": 59.75,
+        "image_encoder": 503.38,
+        "diffusion_transformer": 1024.91,
+        "vae_decoder": 14.43,
+        "field_and_marching_cubes": 341.58
+      },
+      "path": "/project/reports/evidence/volume-engine/baseline-seed42.glb"
+    },
+    "trt": {
+      "wall_ms": 7423.41,
+      "stages": {
+        "preprocess": 112.27,
+        "image_encoder": 324.12,
+        "diffusion_transformer": 6533.03,
+        "vae_decoder": 26.64,
+        "field_and_marching_cubes": 418.93
+      },
+      "path": "/project/reports/evidence/volume-engine/trt-seed42.glb"
+    },
+    "trtvol": {
+      "wall_ms": 6997.23,
+      "stages": {
+        "preprocess": 33.79,
+        "image_encoder": 173.63,
+        "diffusion_transformer": 6408.48,
+        "vae_decoder": 17.47,
+        "field_and_marching_cubes": 359.85
+      },
+      "path": "/project/reports/evidence/volume-engine/trtvol-seed42.glb"
+    }
+  },
+  "metrics": {
+    "trt": {
+      "normalized_symmetric_surface_distance": 0.005130122198948761,
+      "surface_f_score_at_2pct": 1.0,
+      "candidate_watertight": true,
+      "candidate_faces": 24986,
+      "candidate_extent": [
+        1.703273355960846,
+        1.9645935893058777,
+        1.1752392649650574
+      ]
+    },
+    "trtvol": {
+      "normalized_symmetric_surface_distance": 0.005147213174873061,
+      "surface_f_score_at_2pct": 1.0,
+      "candidate_watertight": false,
+      "candidate_faces": 24986,
+      "candidate_extent": [
+        1.7032909393310547,
+        1.9645187258720398,
+        1.175191581249237
+      ]
+    }
+  }
+}

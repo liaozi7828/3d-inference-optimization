@@ -131,3 +131,32 @@ bash run.sh benchmarks.inference_benchmark --variant compile --output assets/run
 - 判据本身不靠这个比值，靠的是另一笔不受跨度影响的账：**CPU 侧总成本 = 3973 × 11–15 µs = 43–60 ms，分母是一次生成的 wall 时间 1484–1497 ms，占 2.9–4.0%**。图能抹掉的只有这 2.9–4.0%，所以上限 1.03–1.04 倍；即使真实 kernel 时间比跨度短一半，这个百分比也不变（它只用到次数、启动成本和 wall 时间）。跨度只用来支持「大头在长 kernel 上」这条直觉：p50 也有 97.89 µs，是启动成本的 7 倍。
 - `time.process_time` 不能用来交叉校验：本机 `cudaDeviceSynchronize` 是自旋等待，CPU 时间被等待吃满（实测 1542 ms / wall 1487 ms = 103.6%）。
 - 3973 次里有 1585 次 `aten::linear`（总 2031.7 ms）、268 次 `scaled_dot_product_attention`（492.8 ms）、847 次 `layer_norm`（117.5 ms）、1272 次 `aten::to`（61.2 ms）。
+
+## DiT 还能压多少：注意力的上限只有 72 毫秒
+
+引擎之外还有一条路是「给 DiT 加 flash attention，再叠一层融合 kernel」。实测这条路
+在这张卡上走不通，而且上限很小。
+
+`profiling/dit_attention.py` 直接用真实的注意力形状（`2×16` 头、`512×64`、FP16）计时：
+
+| 实现 | 微秒/次 | 说明 |
+|---|---|---|
+| `F.scaled_dot_product_attention`（默认后端） | **1471.50** | runtime 把 flash 与 efficient 两个后端都禁用了，退到 math |
+| 手写 `(q k^T)·scale → softmax → ·v` | **265.83** | 就是 ONNX 导出时替换上去的那份 |
+
+- **flash 与 efficient 后端在本机不可用**：`UserWarning: Flash attention has been runtime disabled`、
+  `cuDNN attention has been runtime disabled`；显式指定 `flash` 会直接
+  `RuntimeError: No available kernel. Aborting execution.`（sm_120 + 当前 torch 的组合）。
+- 有意思的是：默认路径退到 math 之后比手写慢 **5.5 倍**，而 ONNX 导出必须手写（ONNX 没有 SDPA
+  算子），所以「导出到引擎」这一步顺带把注意力换成了更快的那个。
+- 上限：六步、每步 45 次注意力，手写版合计约 **72 毫秒**，占 DiT 段（约 590 毫秒）的 **12%**、
+  端到端的 7%。要把这 72 毫秒也吃掉，只能写一个注意力 plugin 塞进引擎；Triton kernel 进不了
+  引擎，也就不在这条链路上。
+- 剩下的时间在 GEMM 里，而 GEMM 已经被 TRT 的 tactic 选择与 epilogue 融合吃掉了
+  （见 `reports/volume_engine.md` 的 roofline：引擎 27 到 36 TFLOP/s，高于同机稠密 GEMM 的 19.64）。
+
+## 后续：场解码器也进了引擎
+
+DiT 之外的第二个大头是 `field_and_marching_cubes`（占 31%）。把它按同一套办法接进
+TensorRT 之后：**该段 1.69 倍**（363 到 214 毫秒）、**端到端 1.16 倍**（1109 到 958 毫秒），
+代价是三个样本里有一个网格不再封闭。完整记录见 `reports/volume_engine.md`。

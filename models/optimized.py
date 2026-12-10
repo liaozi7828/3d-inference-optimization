@@ -115,6 +115,14 @@ def optimize(pipe, variant):
         from models.engine import TensorRTDenoiser
 
         return TensorRTDenoiser(model)
+    elif variant == "trtvol":
+        # DiT engine plus an engine for the field decoder chunk: profiling put that
+        # chunk at 31% of end-to-end and 96% of it is arithmetic, not dispatch.
+        from models.engine import TensorRTDenoiser
+        from models.volume_engine import install
+
+        install(pipe)
+        return TensorRTDenoiser(model)
     else:
         raise ValueError(f"Unknown engine variant {variant}")
     return model

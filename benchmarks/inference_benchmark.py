@@ -16,7 +16,7 @@ def arguments():
     parser.add_argument("--image", type=Path, default=ROOT / "assets/reference.png")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--dtype", choices=DTYPES, default="fp16")
-    parser.add_argument("--variant", choices=("baseline", "triton", "graph", "reuse", "kv", "int8", "fp8", "fp8-weight", "compile", "trt"), default="baseline")
+    parser.add_argument("--variant", choices=("baseline", "triton", "graph", "reuse", "kv", "int8", "fp8", "fp8-weight", "compile", "trt", "trtvol"), default="baseline")
     parser.add_argument("--steps", type=int, default=DEFAULTS["steps"])
     parser.add_argument("--resolution", type=int, default=DEFAULTS["resolution"])
     parser.add_argument("--chunks", type=int, default=DEFAULTS["chunks"])
