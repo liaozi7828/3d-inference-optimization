@@ -1,0 +1,119 @@
+{
+ "variant": "baseline",
+ "settings": {
+  "steps": 6,
+  "resolution": 64,
+  "chunks": 4096
+ },
+ "load_ms": 27209.1,
+ "rounds": 2,
+ "fixed_ms": -41.67,
+ "per_sample_ms": 1587.85,
+ "models": {
+  "1": {
+   "per_sample_ms": 1546.18,
+   "wall_ms": 1546.18,
+   "stages": {
+    "preprocess": 9.73,
+    "image_encoder": 161.12,
+    "diffusion_transformer": 990.69,
+    "vae_decoder": 12.79,
+    "field_and_marching_cubes": 352.52
+   },
+   "per_sample_stage_ms": {
+    "preprocess": 9.73,
+    "image_encoder": 161.12,
+    "diffusion_transformer": 990.69,
+    "vae_decoder": 12.79,
+    "field_and_marching_cubes": 352.52
+   },
+   "peak_mib": 4038.67,
+   "faces": [
+    24876
+   ],
+   "predicted_ms": 1546.18,
+   "error_pct": 0.0
+  },
+  "2": {
+   "per_sample_ms": 1567.02,
+   "wall_ms": 3134.03,
+   "stages": {
+    "preprocess": 16.2,
+    "image_encoder": 344.27,
+    "diffusion_transformer": 2064.92,
+    "vae_decoder": 24.45,
+    "field_and_marching_cubes": 722.72
+   },
+   "per_sample_stage_ms": {
+    "preprocess": 8.1,
+    "image_encoder": 172.13,
+    "diffusion_transformer": 1032.46,
+    "vae_decoder": 12.22,
+    "field_and_marching_cubes": 361.36
+   },
+   "peak_mib": 4206.63,
+   "faces": [
+    24902,
+    24970
+   ],
+   "predicted_ms": 3134.03,
+   "error_pct": 0.0
+  }
+ },
+ "rows": {
+  "1": [
+   {
+    "round": 0,
+    "wall_ms": 1579.98,
+    "pipeline_ms": 1579.51,
+    "per_sample_ms": 1579.98,
+    "peak_mib": 4038.67,
+    "matched": true,
+    "stages": {},
+    "faces": [
+     24876
+    ]
+   },
+   {
+    "round": 1,
+    "wall_ms": 1512.38,
+    "pipeline_ms": 1511.93,
+    "per_sample_ms": 1512.38,
+    "peak_mib": 4038.67,
+    "matched": true,
+    "stages": {},
+    "faces": [
+     24876
+    ]
+   }
+  ],
+  "2": [
+   {
+    "round": 0,
+    "wall_ms": 3145.19,
+    "pipeline_ms": 3144.62,
+    "per_sample_ms": 1572.6,
+    "peak_mib": 4206.63,
+    "matched": true,
+    "stages": {},
+    "faces": [
+     24902,
+     24970
+    ]
+   },
+   {
+    "round": 1,
+    "wall_ms": 3122.87,
+    "pipeline_ms": 3122.32,
+    "per_sample_ms": 1561.44,
+    "peak_mib": 4206.63,
+    "matched": true,
+    "stages": {},
+    "faces": [
+     24902,
+     24970
+    ]
+   }
+  ]
+ }
+}

@@ -13,7 +13,7 @@ bash run.sh benchmarks.kernel_benchmark --output runs/kernels/results.csv
 bash run.sh pytest -q
 ```
 
-通过 VS Code `Tasks: Run Task` 可运行基线、算子基准、启动服务和下载 GLB。直接看已保存证据可从[基线报告](reports/baseline.md)、[算子报告](reports/kernel_optimization.md)、[引擎路径报告](reports/engine_paths.md)、[场解码器引擎报告](reports/volume_engine.md)、[服务报告](reports/final_benchmark.md)进入。
+通过 VS Code `Tasks: Run Task` 可运行基线、算子基准、启动服务和下载 GLB。直接看已保存证据可从[基线报告](reports/baseline.md)、[算子报告](reports/kernel_optimization.md)、[引擎路径报告](reports/engine_paths.md)、[场解码器引擎报告](reports/volume_engine.md)、[服务报告](reports/final_benchmark.md)、[合批与调度](reports/cpu-scheduling.md)进入。
 
 ## 推理流程
 

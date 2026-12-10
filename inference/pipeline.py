@@ -1,4 +1,5 @@
 import contextlib
+import os
 import time
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -54,6 +55,13 @@ def stage(name, records):
 class Generator:
     def __init__(self, dtype="fp16", variant="baseline"):
         self.dtype, self.variant = dtype, variant
+        # 预处理里的 recenter 在上游实现里对整张 size^2 画布做 float32 合成，
+        # 1024^2 上传要 14 ms（见 profiling/cpu_profile.py）。fast_pre 用同
+        # 一套算术只在粘贴框内合成，输出逐像素相同（tests/test_fast_pre.py）。
+        # FAST_PRE=0 保留给 A/B。
+        if os.environ.get("FAST_PRE", "1") != "0":
+            from inference.fast_pre import install
+            install()
         self.pipe = load_model(dtype)
         self.denoiser = self.pipe.model
         if variant != "baseline":

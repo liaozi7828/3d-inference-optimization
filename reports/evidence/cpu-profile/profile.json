@@ -1,0 +1,107 @@
+{
+  "variant": "trtband",
+  "settings": {
+    "steps": 6,
+    "resolution": 64,
+    "chunks": 4096,
+    "guidance": 5.0
+  },
+  "load_ms": 27634.15,
+  "threads": {
+    "torch_threads": 6,
+    "torch_interop_threads": 12,
+    "cpu_count": 12,
+    "omp_num_threads": null,
+    "mkl_num_threads": null,
+    "torch_num_threads_env": null,
+    "affinity": 12
+  },
+  "grid_build": {
+    "fine": {
+      "points": 274625,
+      "ms_min": 0.32,
+      "ms_median": 0.33
+    },
+    "coarse": {
+      "points": 35937,
+      "ms_min": 0.06,
+      "ms_median": 0.07
+    }
+  },
+  "phases": {
+    "phases": [
+      [
+        "preprocess",
+        25.747468000190565
+      ],
+      [
+        "image_encoder",
+        96.79363599934732
+      ],
+      [
+        "dit_total",
+        536.7413139993005
+      ],
+      [
+        "vae_decoder",
+        13.942706998932408
+      ],
+      [
+        "volume_decoder",
+        82.32454199969652
+      ],
+      [
+        "surface_extractor",
+        6.176730001243413
+      ],
+      [
+        "export_trimesh",
+        4.032621998703689
+      ],
+      [
+        "save_mesh_glb",
+        21.544744000493665
+      ]
+    ],
+    "dit_steps_ms": [
+      90.12,
+      88.68,
+      90.35,
+      89.26,
+      88.79,
+      88.58
+    ],
+    "vertices": 12487,
+    "faces": 24974
+  },
+  "decoder": {
+    "phase_ms": 87.89,
+    "mc_ms": 6.16,
+    "calls": 28,
+    "points_per_call": 4096,
+    "call_ms_total": 80.86,
+    "call_ms_median": 2.602,
+    "host_ms_total": 7.03,
+    "host_share": 0.08
+  },
+  "dispatch": {
+    "wall_ms": 780.71,
+    "ops_total": 1143,
+    "ops_per_ms": 1.46,
+    "watched": {}
+  },
+  "context_switches": {
+    "voluntary_ctxt_switches": 6,
+    "nonvoluntary_ctxt_switches": 7
+  },
+  "cprofile": {
+    "tottime_top": "         13254 function calls (11726 primitive calls) in 0.748 seconds\n\n   Ordered by: internal time\n   List reduced from 495 to 25 due to restriction <25>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        6    0.519    0.086    0.519    0.086 {function Stream.synchronize at 0x7b3e425772e0}\n       68    0.168    0.002    0.168    0.002 {method 'to' of 'torch._C.TensorBase' objects}\n        1    0.014    0.014    0.017    0.017 /project/.assets/upstream/hy3dgen/shapegen/preprocessors.py:35(recenter)\n      4/1    0.008    0.002    0.009    0.009 /project/models/volume_engine.py:182(forward)\n        1    0.006    0.006    0.006    0.006 /home/app/.local/lib/python3.12/site-packages/skimage/measure/_marching_cubes_lewiner.py:151(_marching_cubes_lewiner)\n        1    0.004    0.004    0.004    0.004 /project/models/encoder_engine.py:208(forward)\n       79    0.002    0.000    0.002    0.000 {built-in method torch._C._nn.linear}\n        2    0.002    0.001    0.002    0.001 {method 'nonzero' of 'numpy.ndarray' objects}\n        3    0.002    0.001    0.002    0.001 {method 'argsort' of 'numpy.ndarray' objects}\n       76    0.001    0.000    0.001    0.000 {built-in method torch.layer_norm}\n       29    0.001    0.000    0.001    0.000 {method 'clone' of 'torch._C.TensorBase' objects}\n       46    0.001    0.000    0.001    0.000 {method 'copy_' of 'torch._C.TensorBase' objects}\n        3    0.001    0.000    0.001    0.000 {resize}\n        3    0.001    0.000    0.001    0.000 /home/app/.local/lib/python3.12/site-packages/trimesh/caching.py:48(hash_fallback)\n       14    0.001    0.000    0.001    0.000 {built-in method torch.cat}\n       12    0.001    0.000    0.001    0.000 {method 'astype' of 'numpy.ndarray' objects}\n       13    0.001    0.000    0.001    0.000 {method 'reduce' of 'numpy.ufunc' objects}\n        2    0.001    0.000    0.001    0.001 /project/.assets/upstream/hy3dgen/shapegen/preprocessors.py:22(array_to_tensor)\n        1    0.001    0.001    0.001    0.001 {method 'cpu' of 'torch._C.TensorBase' objects}\n    292/3    0.001    0.000    0.018    0.006 /usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1783(_call_impl)\n    805/5    0.000    0.000    0.001    0.000 /usr/local/lib/python3.12/site-packages/torch/cuda/memory.py:316(_recurse_add_to_result)\n       18    0.000    0.000    0.000    0.000 {built-in method torch._C._nn.scaled_dot_product_attention}\n        2    0.000    0.000    0.000    0.000 /home/app/.local/lib/python3.12/site-packages/numpy/_core/_methods.py:99(_clip)\n        6    0.000    0.000    0.001    0.000 /project/.assets/upstream/hy3dgen/shapegen/schedulers.py:245(step)\n        2    0.000    0.000    0.000    0.000 /home/app/.local/lib/python3.12/site-packages/numpy/_core/shape_base.py:380(stack)\n\n\n",
+    "cumulative_project_only": "         13254 function calls (11726 primitive calls) in 0.748 seconds\n\n   Ordered by: cumulative time\n   List reduced from 495 to 55 due to restriction <'/project'>\n   List reduced from 55 to 25 due to restriction <25>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.000    0.000    0.089    0.089 /project/.assets/upstream/hy3dgen/shapegen/pipelines.py:35(retrieve_timesteps)\n        1    0.000    0.000    0.089    0.089 /project/.assets/upstream/hy3dgen/shapegen/schedulers.py:181(set_timesteps)\n        1    0.000    0.000    0.020    0.020 /project/.assets/upstream/hy3dgen/shapegen/pipelines.py:490(prepare_image)\n        1    0.000    0.000    0.020    0.020 /project/.assets/upstream/hy3dgen/shapegen/preprocessors.py:109(__call__)\n        1    0.000    0.000    0.020    0.020 /project/.assets/upstream/hy3dgen/shapegen/preprocessors.py:90(load_image)\n        1    0.014    0.014    0.017    0.017 /project/.assets/upstream/hy3dgen/shapegen/preprocessors.py:35(recenter)\n      4/1    0.008    0.002    0.009    0.009 /project/models/volume_engine.py:182(forward)\n        1    0.000    0.000    0.007    0.007 /project/.assets/upstream/hy3dgen/shapegen/models/autoencoders/surface_extractors.py:50(__call__)\n        1    0.000    0.000    0.007    0.007 /project/.assets/upstream/hy3dgen/shapegen/models/autoencoders/surface_extractors.py:68(run)\n        1    0.000    0.000    0.006    0.006 /project/.assets/upstream/hy3dgen/shapegen/models/autoencoders/model.py:279(forward)\n        1    0.000    0.000    0.005    0.005 /project/.assets/upstream/hy3dgen/shapegen/models/autoencoders/attention_blocks.py:430(forward)\n       16    0.000    0.000    0.005    0.000 /project/.assets/upstream/hy3dgen/shapegen/models/autoencoders/attention_blocks.py:392(forward)\n        1    0.000    0.000    0.004    0.004 /project/.assets/upstream/hy3dgen/shapegen/pipelines.py:94(export_to_trimesh)\n        1    0.004    0.004    0.004    0.004 /project/models/encoder_engine.py:208(forward)\n        1    0.000    0.000    0.003    0.003 /project/models/banded_decoder.py:74(_shell_mask)\n       16    0.000    0.000    0.003    0.000 /project/.assets/upstream/hy3dgen/shapegen/models/autoencoders/attention_blocks.py:359(forward)\n       16    0.000    0.000    0.002    0.000 /project/.assets/upstream/hy3dgen/shapegen/models/autoencoders/attention_blocks.py:318(forward)\n        2    0.000    0.000    0.002    0.001 /project/.assets/upstream/hy3dgen/shapegen/models/autoencoders/attention_blocks.py:484(forward)\n        1    0.000    0.000    0.001    0.001 /project/models/encoder_engine.py:187(_pixels)\n        6    0.000    0.000    0.001    0.000 /project/.assets/upstream/hy3dgen/shapegen/schedulers.py:245(step)\n       18    0.000    0.000    0.001    0.000 /project/.assets/upstream/hy3dgen/shapegen/models/autoencoders/attention_blocks.py:181(forward)\n        2    0.001    0.000    0.001    0.001 /project/.assets/upstream/hy3dgen/shapegen/preprocessors.py:22(array_to_tensor)\n        2    0.000    0.000    0.001    0.001 /project/.assets/upstream/hy3dgen/shapegen/models/autoencoders/attention_blocks.py:296(forward)\n        1    0.000    0.000    0.001    0.001 /project/inference/pipeline.py:29(memory)\n        2    0.000    0.000    0.001    0.000 /project/models/banded_decoder.py:33(_grid_points)\n\n\n"
+  },
+  "split": {
+    "gpu_busy_ms": 722.77,
+    "cpu_only_ms": 64.53,
+    "total_ms": 787.3,
+    "cpu_share": 0.082
+  }
+}

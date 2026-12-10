@@ -1,0 +1,59 @@
+{
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "rows": [
+    {
+      "label": "H2D pageable 48 KiB",
+      "median_us": 37.45,
+      "min_us": 22.13,
+      "max_us": 138.48
+    },
+    {
+      "label": "H2D pageable 3.1 MiB",
+      "median_us": 384.42,
+      "min_us": 351.09,
+      "max_us": 445.32
+    },
+    {
+      "label": "H2D pinned+non_blocking 48 KiB",
+      "median_us": 4.83,
+      "min_us": 4.53,
+      "max_us": 7.96
+    },
+    {
+      "label": "H2D pinned+non_blocking 3.1 MiB",
+      "median_us": 4.77,
+      "min_us": 4.46,
+      "max_us": 6.43
+    },
+    {
+      "label": "D2H 2x65^3 fp32 (2.2 MiB)",
+      "median_us": 339.5,
+      "min_us": 322.76,
+      "max_us": 1176.88
+    },
+    {
+      "label": "cuda synchronize (idle)",
+      "median_us": 2.86,
+      "min_us": 2.64,
+      "max_us": 5.57
+    },
+    {
+      "label": "torch.Generator(device=cuda).manual_seed",
+      "median_us": 0.8,
+      "min_us": 0.77,
+      "max_us": 1.51
+    },
+    {
+      "label": "retrieve_timesteps",
+      "median_us": 111.76,
+      "min_us": 97.44,
+      "max_us": 551.61
+    },
+    {
+      "label": "numpy grid 65^3",
+      "median_us": 316.06,
+      "min_us": 290.99,
+      "max_us": 345.08
+    }
+  ]
+}
