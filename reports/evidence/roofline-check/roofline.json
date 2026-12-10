@@ -1,0 +1,37 @@
+{
+  "peak_tflops": 33.73836208975258,
+  "bandwidth_gbs": 314.2401166884873,
+  "balance": 107.36491077362382,
+  "rows": [
+    {
+      "stage": "image_encoder",
+      "flops": 3566685917184,
+      "ms_baseline": 171.11,
+      "ms_engine": 95.92,
+      "tflops_baseline": 20.844403700450002,
+      "tflops_engine": 37.18396494145121,
+      "pct_peak": 110.21271525432223
+    },
+    {
+      "stage": "diffusion_transformer",
+      "flops": 17875534872576,
+      "ms_baseline": 1071.625,
+      "ms_engine": 532.7866666666666,
+      "tflops_baseline": 16.68077440576321,
+      "tflops_engine": 33.55101767920118,
+      "pct_peak": 99.44471397261962
+    },
+    {
+      "stage": "field_decoding",
+      "flops": 6600962080768,
+      "ms_baseline": 354.75485000000003,
+      "ms_engine": 206.52198999999996,
+      "tflops_baseline": 18.607108770374808,
+      "tflops_engine": 31.96251440714861,
+      "pct_peak": 94.73641406218903
+    }
+  ],
+  "field_chunk_flops": 97072971776,
+  "dit_step_flops": 2979255812096,
+  "encoder_flops": 3566685917184
+}

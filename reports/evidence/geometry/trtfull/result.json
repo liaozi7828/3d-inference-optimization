@@ -1,0 +1,250 @@
+[
+  {
+    "case": "reference-42",
+    "source": "assets/reference.png",
+    "image_sha256": "6d08caba0671ffee9a683c5b3ca101b272cec71d3eb9e93b6e8d2b65ddd417fc",
+    "seed": 42,
+    "e2e_ms": 950.03,
+    "peak_allocated_mib": 1738.56,
+    "mesh": {
+      "vertices": 11056,
+      "faces": 22120,
+      "watertight": false,
+      "extent": [
+        1.6458129286766052,
+        1.9595913290977478,
+        1.1255347728729248
+      ],
+      "bytes": 398924
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.015701025671319275,
+      "surface_f_score_at_2pct": 0.714429310585932,
+      "candidate_watertight": false,
+      "candidate_faces": 22120,
+      "candidate_extent": [
+        1.6458129286766052,
+        1.9595913290977478,
+        1.1255347728729248
+      ]
+    },
+    "mesh_sha256_equal": false
+  },
+  {
+    "case": "reference-123",
+    "source": "assets/reference.png",
+    "image_sha256": "6d08caba0671ffee9a683c5b3ca101b272cec71d3eb9e93b6e8d2b65ddd417fc",
+    "seed": 123,
+    "e2e_ms": 924.95,
+    "peak_allocated_mib": 1738.56,
+    "mesh": {
+      "vertices": 11918,
+      "faces": 23832,
+      "watertight": true,
+      "extent": [
+        1.6510754823684692,
+        1.9584197998046875,
+        1.160750150680542
+      ],
+      "bytes": 429812
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.005231691845490929,
+      "surface_f_score_at_2pct": 1.0,
+      "candidate_watertight": true,
+      "candidate_faces": 23832,
+      "candidate_extent": [
+        1.6510754823684692,
+        1.9584197998046875,
+        1.160750150680542
+      ]
+    },
+    "mesh_sha256_equal": false
+  },
+  {
+    "case": "052-42",
+    "source": "assets/validation/052.png",
+    "image_sha256": "63dfa62dc5a19a1a3bd2df1d1589644f98dea501a4b31cb02a71679d0c74a0e7",
+    "seed": 42,
+    "e2e_ms": 1004.99,
+    "peak_allocated_mib": 1738.56,
+    "mesh": {
+      "vertices": 19794,
+      "faces": 39580,
+      "watertight": true,
+      "extent": [
+        1.833610475063324,
+        1.949745535850525,
+        1.949324369430542
+      ],
+      "bytes": 713300
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.007058183692074409,
+      "surface_f_score_at_2pct": 0.9711501055341056,
+      "candidate_watertight": true,
+      "candidate_faces": 39580,
+      "candidate_extent": [
+        1.833610475063324,
+        1.949745535850525,
+        1.949324369430542
+      ]
+    },
+    "mesh_sha256_equal": false
+  },
+  {
+    "case": "052-123",
+    "source": "assets/validation/052.png",
+    "image_sha256": "63dfa62dc5a19a1a3bd2df1d1589644f98dea501a4b31cb02a71679d0c74a0e7",
+    "seed": 123,
+    "e2e_ms": 1012.45,
+    "peak_allocated_mib": 1738.56,
+    "mesh": {
+      "vertices": 18788,
+      "faces": 37564,
+      "watertight": true,
+      "extent": [
+        1.8604053258895874,
+        1.9529964923858643,
+        1.956124722957611
+      ],
+      "bytes": 677036
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.006579241036667887,
+      "surface_f_score_at_2pct": 0.9865868639772958,
+      "candidate_watertight": true,
+      "candidate_faces": 37564,
+      "candidate_extent": [
+        1.8604053258895874,
+        1.9529964923858643,
+        1.956124722957611
+      ]
+    },
+    "mesh_sha256_equal": false
+  },
+  {
+    "case": "073-42",
+    "source": "assets/validation/073.png",
+    "image_sha256": "afc0a4ee17882291aacedb6b2a6b1ca0e24912a3dc566efdb4d4c3400bc002e2",
+    "seed": 42,
+    "e2e_ms": 925.58,
+    "peak_allocated_mib": 1738.56,
+    "mesh": {
+      "vertices": 8878,
+      "faces": 17842,
+      "watertight": false,
+      "extent": [
+        0.9934221506118774,
+        1.9866809844970703,
+        0.9020631015300751
+      ],
+      "bytes": 321452
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.01188093641691498,
+      "surface_f_score_at_2pct": 0.8711841554729922,
+      "candidate_watertight": false,
+      "candidate_faces": 17842,
+      "candidate_extent": [
+        0.9934221506118774,
+        1.9866809844970703,
+        0.9020631015300751
+      ]
+    },
+    "mesh_sha256_equal": false
+  },
+  {
+    "case": "073-123",
+    "source": "assets/validation/073.png",
+    "image_sha256": "afc0a4ee17882291aacedb6b2a6b1ca0e24912a3dc566efdb4d4c3400bc002e2",
+    "seed": 123,
+    "e2e_ms": 915.72,
+    "peak_allocated_mib": 1738.56,
+    "mesh": {
+      "vertices": 10503,
+      "faces": 21230,
+      "watertight": true,
+      "extent": [
+        1.0417711734771729,
+        1.9640277028083801,
+        1.1366186738014221
+      ],
+      "bytes": 381608
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.01800964786011379,
+      "surface_f_score_at_2pct": 0.7045639994394619,
+      "candidate_watertight": true,
+      "candidate_faces": 21230,
+      "candidate_extent": [
+        1.0417711734771729,
+        1.9640277028083801,
+        1.1366186738014221
+      ]
+    },
+    "mesh_sha256_equal": false
+  },
+  {
+    "case": "075-42",
+    "source": "assets/validation/075.png",
+    "image_sha256": "58b926e26c0026df16378e214fb046e63dd0edceacb0f8db8005d9ed3f86949a",
+    "seed": 42,
+    "e2e_ms": 917.1,
+    "peak_allocated_mib": 1738.56,
+    "mesh": {
+      "vertices": 18181,
+      "faces": 36316,
+      "watertight": false,
+      "extent": [
+        1.834909975528717,
+        1.9733643531799316,
+        1.8223366141319275
+      ],
+      "bytes": 654776
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.00658240054385649,
+      "surface_f_score_at_2pct": 0.9890492695010363,
+      "candidate_watertight": false,
+      "candidate_faces": 36316,
+      "candidate_extent": [
+        1.834909975528717,
+        1.9733643531799316,
+        1.8223366141319275
+      ]
+    },
+    "mesh_sha256_equal": false
+  },
+  {
+    "case": "075-123",
+    "source": "assets/validation/075.png",
+    "image_sha256": "58b926e26c0026df16378e214fb046e63dd0edceacb0f8db8005d9ed3f86949a",
+    "seed": 123,
+    "e2e_ms": 970.4,
+    "peak_allocated_mib": 1738.56,
+    "mesh": {
+      "vertices": 19409,
+      "faces": 38722,
+      "watertight": false,
+      "extent": [
+        1.830401599407196,
+        1.9697595834732056,
+        1.8542194962501526
+      ],
+      "bytes": 698384
+    },
+    "geometry": {
+      "normalized_symmetric_surface_distance": 0.006545936051201992,
+      "surface_f_score_at_2pct": 0.9926977334542159,
+      "candidate_watertight": false,
+      "candidate_faces": 38722,
+      "candidate_extent": [
+        1.830401599407196,
+        1.9697595834732056,
+        1.8542194962501526
+      ]
+    },
+    "mesh_sha256_equal": false
+  }
+]

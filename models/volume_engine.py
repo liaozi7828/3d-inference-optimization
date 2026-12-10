@@ -27,6 +27,8 @@ from typing import Any
 
 import torch
 
+from models import trt_flags
+
 TRT_ROOT = Path(os.environ.get("TRT_ROOT", Path.home() / "tools/TensorRT-11.4.0.106"))
 # run.sh 把 DiT 引擎缓存放 /project/.engine-cache/3d-dit，这里并排放同级目录。
 # 不要用 /home/app 下面的路径：容器是 --rm 的，下一次运行就找不到引擎，会重编 24 秒。
@@ -93,7 +95,7 @@ class GeoDecoderEngine(torch.nn.Module):
     def __init__(self, decoder, *, workdir: Path = ENGINE_DIR, rebuild: bool = False):
         super().__init__()
         self.decoder = decoder
-        self.workdir = Path(workdir)
+        self.workdir = trt_flags.engine_dir(workdir)
         self.rebuild = rebuild
         self.engine = None
         self.context = None
@@ -139,6 +141,7 @@ class GeoDecoderEngine(torch.nn.Module):
             raise RuntimeError(f"ONNX 解析失败：{parser.get_error(0)}")
         config = builder.create_builder_config()
         config.set_memory_pool_limit(trt.MemoryPoolType.WORKSPACE, 1 << 30)
+        trt_flags.configure(config, trt)
         profile = builder.create_optimization_profile()
         for index in range(network.num_inputs):
             tensor = network.get_input(index)

@@ -39,6 +39,8 @@ from typing import Any
 
 import torch
 
+from models import trt_flags
+
 TRT_ROOT = Path(os.environ.get("TRT_ROOT", Path.home() / "tools/TensorRT-11.4.0.106"))
 ENGINE_DIR = Path(os.environ.get("ENGINE_DIR", Path.home() / "engine-cache/3d-dit"))
 
@@ -169,7 +171,7 @@ class TensorRTDenoiser:
     def __init__(self, model, *, workdir=ENGINE_DIR, rebuild=False):
         self.trt = _load_trt()
         self.model = model
-        self.workdir = Path(workdir)
+        self.workdir = trt_flags.engine_dir(workdir)
         self.rebuild = rebuild
         self.engine = None
         self.context = None
@@ -216,6 +218,7 @@ class TensorRTDenoiser:
             raise RuntimeError(f"ONNX 解析失败：{parser.get_error(0)}")
         config = builder.create_builder_config()
         config.set_memory_pool_limit(trt.MemoryPoolType.WORKSPACE, 2 << 30)
+        trt_flags.configure(config, trt)
         profile = builder.create_optimization_profile()
         for index in range(network.num_inputs):
             tensor = network.get_input(index)

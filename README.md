@@ -62,6 +62,8 @@ bash run.sh benchmarks.multi_quality --variant fp8 --output runs/multi-fp8 --ref
 
 DiT 之外的第二大头是场解码（`field_and_marching_cubes`，占 31%，其中 97% 是逐点 MLP、Marching Cubes 只占 1.8%）。把它也接进引擎之后：该段 **1.69 倍**（363 到 214 ms）、端到端 **1.16 倍**（1109 到 958 ms），数值相对误差 0.053%、余弦 1.00000000，几何 F-score@2% 0.99935；代价是三个样本里有一个网格不再封闭（引擎 1e-3 量级数值差翻掉了临界格上的少数三角形）。详见[场解码器引擎报告](reports/volume_engine.md)。
 
+**现在谁到了算力上限**：把 DINOv2 编码器也接进引擎（`models/encoder_engine.py`，该段 165.8 到 95.3 ms，1.74 倍，相对误差 0.51%、余弦 0.99998），三个阶段就能用同一把尺子量——算出来的 FLOPs 除以实测毫秒，再和这张卡 fp16 矩阵乘上限 **33.7 TFLOP/s** 比：**DiT 99.4%、场解码 94.7%、编码器 110%**（超过 100% 是 FLOP 计数按 padding 形状偏高）。也就是说**三个引擎都已经贴着算力上限，再往里加融合 kernel 不会更快**，剩下的只有"少算"：场解码的 65³ 网格里，真正挨着表面的壳只占 **13.6%（10 块 / 68 块）**，两级方案（33³ 粗网格 9 块 + 壳 10 块）能把这块计算量压到 **27.9%，3.58 倍**，折端到端 14% 到 16%。脚本 `profiling/roofline_check.py` 与 `profiling/field_band.py`，数字见[报告新增一节](reports/engine_paths.md)。
+
 这个判断是量出来的，不是猜的：判据是「每次调用的平均 GPU 时间 ÷ 一次启动的 CPU 开销」。一次 DiT 前向发 **3973 个 ATen 调用**，一次启动 **11–15 µs**，CPU 侧合计 43–60 ms，只占一次生成 1484–1497 ms 的 **2.9–4.0%**——图把启动成本全压掉，上限也只有 1.03–1.04 倍；而 **13.5% 的调用比一次启动还便宜，合起来只占总时间的 0.07%**，省它们换不来任何东西。所以只有换内核（TensorRT 把 DiT 从 771.18 压到 410.43 ms，1.88 倍）才动得了这块。脚本见 `profiling/kernel_vs_launch.py`，口径与交叉验证见报告的「这条判据的量化」一节。
 
 引擎之外还想再叠一层融合的话，DiT 这边只剩注意力可动，上限是 **72 ms（占 DiT 的 12%）**：flash 与 efficient 两个 SDPA 后端在这张 sm_120 卡上被 runtime 禁用（显式指定直接 `No available kernel`），只剩 math 后端，手写 `q k^T → softmax → v` 比它快 5.5 倍（265.83 对 1471.50 µs），而 ONNX 导出本来就必须手写，所以这条已经吃到了。再往上只能写注意力 plugin，GEMM 那部分已经被 TRT 的 tactic 与 epilogue 融合吃掉（引擎 27 到 36 TFLOP/s，高于同机稠密 GEMM 的 19.64）。
@@ -90,6 +92,11 @@ bash profiling/nsight_scripts/capture.sh systems
 bash profiling/nsight_scripts/capture.sh compute
 bash run.sh profiling.cuda_event_timeline runs/operator-events
 bash run.sh profiling.empirical_roofline runs/roofline-estimates.csv
+bash run.sh trt profiling.roofline_check          # 每阶段 FLOPs 与达成率对比 fp16 上限
+bash run.sh trt profiling.field_band --variant baseline --ms-per-chunk 5.28   # 表面薄壳占多少块
+bash run.sh trt profiling.kernel_vs_launch        # 启动成本 vs 单次调用 GPU 时间
+bash run.sh trt profiling.stage_split --variant trtfull          # 场阶段拆成解码与网格提取
+bash run.sh trt benchmarks.inference_benchmark --variant trtfull --output runs/trtfull --repeats 3 --warmup 1
 ```
 
 本机验证了 FP16 与 FP8 的 CUDA 流算子时间线，可用 Chrome Trace / Perfetto 查看。Nsight Systems 的 CUDA kernel 时间线、Compute 的硬件计数器仍受驱动和采集环境限制。经验 Roofline 用本机实测 GEMM、D2D copy 和算法数据量估算。 [本机诊断与证据](reports/kernel_optimization.md#roofline-补测)

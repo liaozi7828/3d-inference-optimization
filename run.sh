@@ -30,7 +30,7 @@ case ${1:-serve} in
     # 位置在 .engine-cache/3d-dit，已加入 .gitignore。
     exec docker run --rm --network host "${gpu[@]}" \
       -v "$trt_root:/opt/trt:ro" -e LD_LIBRARY_PATH="$libs" -e TRT_ROOT=/opt/trt \
-      -e ENGINE_DIR=/project/.engine-cache/3d-dit \
+      -e ENGINE_DIR=/project/.engine-cache/3d-dit -e VARIANT -e TRT_DETERMINISTIC \
       -v "$PWD:/project" -w /project "$trt_image" "$@" ;;
   *) exec docker run --rm --network host "${gpu[@]}" -v "$PWD:/project" "$image" "$@" ;;
 esac

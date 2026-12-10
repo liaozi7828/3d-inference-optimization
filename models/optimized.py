@@ -123,6 +123,17 @@ def optimize(pipe, variant):
 
         install(pipe)
         return TensorRTDenoiser(model)
+    elif variant == "trtfull":
+        # All three fixed-shape blocks: DiT, field decoder and the image encoder.
+        # The encoder was the largest untouched stage (13% to 17%) after the first
+        # two engines landed.
+        from models.encoder_engine import install as install_encoder
+        from models.engine import TensorRTDenoiser
+        from models.volume_engine import install as install_volume
+
+        install_volume(pipe)
+        install_encoder(pipe)
+        return TensorRTDenoiser(model)
     else:
         raise ValueError(f"Unknown engine variant {variant}")
     return model
