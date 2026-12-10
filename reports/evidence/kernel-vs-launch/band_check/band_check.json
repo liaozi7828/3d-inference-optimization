@@ -1,0 +1,45 @@
+{
+  "features": [
+    1,
+    512,
+    1024
+  ],
+  "dense_ms": 197.86,
+  "banded_ms": 90.04,
+  "speedup": 2.197,
+  "dense": {
+    "vertices": 12463,
+    "faces": 24926,
+    "watertight": true
+  },
+  "banded": {
+    "vertices": 12487,
+    "faces": 24974,
+    "watertight": true
+  },
+  "quality_vs_dense": {
+    "normalized_symmetric_surface_distance": 0.005333438522504117,
+    "surface_f_score_at_2pct": 1.0,
+    "candidate_watertight": true,
+    "candidate_faces": 24974,
+    "candidate_extent": [
+      1.6782260537147522,
+      1.9581542611122131,
+      1.1627439856529236
+    ]
+  },
+  "stats": {
+    "resolution": 64,
+    "coarse_resolution": 32,
+    "fine_points": 274625,
+    "coarse_points": 35937,
+    "selected_points": 76630,
+    "selected_share": 0.27903504779244426,
+    "chunks": {
+      "fine_full": 68,
+      "coarse": 9,
+      "banded": 28
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}

@@ -1,0 +1,121 @@
+{
+  "field_dense_ms": 202.49,
+  "field_banded_ms": 94.49,
+  "field_speedup": 2.143,
+  "wall_dense_ms": 871.93,
+  "wall_banded_ms": 771.03,
+  "wall_speedup": 1.131,
+  "faces": {
+    "dense": [
+      22104,
+      24926,
+      30540
+    ],
+    "banded": [
+      24974,
+      31860
+    ]
+  },
+  "watertight": {
+    "dense": [
+      true
+    ],
+    "banded": [
+      true
+    ]
+  },
+  "runs": {
+    "dense": [
+      {
+        "wall_ms": 892.92,
+        "stages": {
+          "preprocess": 25.21,
+          "image_encoder": 96.02,
+          "diffusion_transformer": 535.03,
+          "vae_decoder": 13.4,
+          "field_and_marching_cubes": 220.05
+        },
+        "faces": 24926,
+        "vertices": 12463,
+        "watertight": true
+      },
+      {
+        "wall_ms": 867.92,
+        "stages": {
+          "preprocess": 18.97,
+          "image_encoder": 94.54,
+          "diffusion_transformer": 535.9,
+          "vae_decoder": 13.29,
+          "field_and_marching_cubes": 201.77
+        },
+        "faces": 30540,
+        "vertices": 15272,
+        "watertight": true
+      },
+      {
+        "wall_ms": 871.93,
+        "stages": {
+          "preprocess": 21.31,
+          "image_encoder": 94.36,
+          "diffusion_transformer": 536.5,
+          "vae_decoder": 13.3,
+          "field_and_marching_cubes": 202.49
+        },
+        "faces": 22104,
+        "vertices": 11052,
+        "watertight": true
+      }
+    ],
+    "banded": [
+      {
+        "wall_ms": 761.29,
+        "stages": {
+          "preprocess": 19.87,
+          "image_encoder": 100.43,
+          "diffusion_transformer": 531.12,
+          "vae_decoder": 13.62,
+          "field_and_marching_cubes": 92.46
+        },
+        "faces": 24974,
+        "vertices": 12487,
+        "watertight": true
+      },
+      {
+        "wall_ms": 771.03,
+        "stages": {
+          "preprocess": 19.31,
+          "image_encoder": 94.48,
+          "diffusion_transformer": 545.13,
+          "vae_decoder": 13.28,
+          "field_and_marching_cubes": 94.49
+        },
+        "faces": 24974,
+        "vertices": 12487,
+        "watertight": true
+      },
+      {
+        "wall_ms": 778.15,
+        "stages": {
+          "preprocess": 18.79,
+          "image_encoder": 98.23,
+          "diffusion_transformer": 537.96,
+          "vae_decoder": 15.3,
+          "field_and_marching_cubes": 104.21
+        },
+        "faces": 31860,
+        "vertices": 15950,
+        "watertight": true
+      }
+    ]
+  },
+  "settings": {
+    "image": "/project/assets/reference.png",
+    "seed": 42,
+    "steps": 6,
+    "resolution": 64,
+    "chunks": 4096,
+    "repeats": 3,
+    "output": "/project/reports/evidence/kernel-vs-launch/band_ab.json"
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}

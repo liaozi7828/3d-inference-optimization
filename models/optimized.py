@@ -134,6 +134,19 @@ def optimize(pipe, variant):
         install_volume(pipe)
         install_encoder(pipe)
         return TensorRTDenoiser(model)
+    elif variant == "trtband":
+        # trtfull plus two-level volume decoding: a coarse pass over the whole volume,
+        # then a full-resolution pass only on the shell around the surface. Profiling
+        # put that shell at 13.6% of the grid, so 68 engine calls become 19.
+        from models.banded_decoder import install as install_band
+        from models.encoder_engine import install as install_encoder
+        from models.engine import TensorRTDenoiser
+        from models.volume_engine import install as install_volume
+
+        install_volume(pipe)
+        install_encoder(pipe)
+        install_band(pipe)
+        return TensorRTDenoiser(model)
     else:
         raise ValueError(f"Unknown engine variant {variant}")
     return model

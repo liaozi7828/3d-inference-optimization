@@ -1,0 +1,38 @@
+{
+  "features": [
+    1,
+    512,
+    1024
+  ],
+  "kwargs": {
+    "bounds": 1.01,
+    "mc_level": 0.0,
+    "num_chunks": 4096,
+    "octree_resolution": 64,
+    "mc_algo": null,
+    "enable_pbar": false
+  },
+  "dense_decode_ms": 187.42,
+  "banded_decode_ms": 83.08,
+  "extract_ms": 5.95,
+  "extract_banded_grid_ms": 5.95,
+  "grid_max_abs_diff": 2.0263671875,
+  "grid_mean_abs_diff": 0.004136866889894009,
+  "sign_disagreement_points": 512,
+  "grid_points": 274625,
+  "decode_speedup": 2.256,
+  "stats": {
+    "resolution": 64,
+    "coarse_resolution": 32,
+    "fine_points": 274625,
+    "coarse_points": 35937,
+    "selected_points": 76630,
+    "selected_share": 0.27903504779244426,
+    "chunks": {
+      "fine_full": 68,
+      "coarse": 9,
+      "banded": 28
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}
