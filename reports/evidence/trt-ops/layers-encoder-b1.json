@@ -1,0 +1,3379 @@
+{
+  "engine": "encoder-b1",
+  "plan": ".engine-cache/3d-encoder/encoder-c3-h518-w518.fp16.engine",
+  "engine_bytes": 2278344908,
+  "input_shapes": {
+    "pixel_values": {
+      "shape": [
+        1,
+        3,
+        518,
+        518
+      ],
+      "dtype": "HALF"
+    }
+  },
+  "warmup": 3,
+  "repeats": 8,
+  "profiler_report_count_per_repeat": [
+    365,
+    365,
+    365,
+    365,
+    365,
+    365,
+    365,
+    365
+  ],
+  "layer_sum_median_ms": 70.79047999926843,
+  "deserialize_ms": 20097.66741300001,
+  "layers": [
+    {
+      "name": "__mye42514+__mye42502_myl0_135",
+      "calls": 8,
+      "median_ms": 0.8840799927711487,
+      "mean_ms": 0.9563359916210175,
+      "p95_ms": 1.2106879949569702,
+      "share_of_layer_sum": 0.012488684817228037
+    },
+    {
+      "name": "__mye43762+__mye43750_myl0_351",
+      "calls": 8,
+      "median_ms": 0.8299840092658997,
+      "mean_ms": 0.8689719960093498,
+      "p95_ms": 1.204543948173523,
+      "share_of_layer_sum": 0.011724514500741865
+    },
+    {
+      "name": "__mye43034+__mye43022_myl0_225",
+      "calls": 8,
+      "median_ms": 0.6821599900722504,
+      "mean_ms": 0.8879599794745445,
+      "p95_ms": 1.2201600074768066,
+      "share_of_layer_sum": 0.00963632384014489
+    },
+    {
+      "name": "__mye42046+__mye42034_myl0_54",
+      "calls": 8,
+      "median_ms": 0.5864000022411346,
+      "mean_ms": 0.7329199984669685,
+      "p95_ms": 1.033471941947937,
+      "share_of_layer_sum": 0.00828359974741229
+    },
+    {
+      "name": "__mye43502+__mye43490_myl0_306",
+      "calls": 8,
+      "median_ms": 0.5840480029582977,
+      "mean_ms": 0.7898000106215477,
+      "p95_ms": 1.1932480335235596,
+      "share_of_layer_sum": 0.008250374951043325
+    },
+    {
+      "name": "__mye42878+__mye42866_myl0_198",
+      "calls": 8,
+      "median_ms": 0.5828000009059906,
+      "mean_ms": 0.7135200127959251,
+      "p95_ms": 1.0499520301818848,
+      "share_of_layer_sum": 0.008232745432888907
+    },
+    {
+      "name": "__mye42826+__mye42814_myl0_189",
+      "calls": 8,
+      "median_ms": 0.5802879929542542,
+      "mean_ms": 0.7794240042567253,
+      "p95_ms": 1.1059199571609497,
+      "share_of_layer_sum": 0.008197260323143041
+    },
+    {
+      "name": "__mye42774+__mye42762_myl0_180",
+      "calls": 8,
+      "median_ms": 0.5787680149078369,
+      "mean_ms": 0.9539440125226974,
+      "p95_ms": 1.792415976524353,
+      "share_of_layer_sum": 0.008175788819539268
+    },
+    {
+      "name": "__mye43138+__mye43126_myl0_243",
+      "calls": 8,
+      "median_ms": 0.5769919753074646,
+      "mean_ms": 0.653436005115509,
+      "p95_ms": 0.7440000176429749,
+      "share_of_layer_sum": 0.008150700140943068
+    },
+    {
+      "name": "__mye42254+__mye42242_myl0_90",
+      "calls": 8,
+      "median_ms": 0.5763199925422668,
+      "mean_ms": 0.8203680068254471,
+      "p95_ms": 1.196992039680481,
+      "share_of_layer_sum": 0.008141207582548144
+    },
+    {
+      "name": "__mye43398+__mye43386_myl0_288",
+      "calls": 8,
+      "median_ms": 0.5749120116233826,
+      "mean_ms": 0.652028001844883,
+      "p95_ms": 0.5994880199432373,
+      "share_of_layer_sum": 0.00812131817201019
+    },
+    {
+      "name": "/tower/encoder/layer.5/mlp/weights_out/MatMul_myl0_56",
+      "calls": 8,
+      "median_ms": 0.5748959928750992,
+      "mean_ms": 0.5850079953670502,
+      "p95_ms": 0.8420159816741943,
+      "share_of_layer_sum": 0.00812109188807648
+    },
+    {
+      "name": "__mye43554+__mye43542_myl0_315",
+      "calls": 8,
+      "median_ms": 0.5742560029029846,
+      "mean_ms": 0.710659995675087,
+      "p95_ms": 1.071679949760437,
+      "share_of_layer_sum": 0.008112051266058927
+    },
+    {
+      "name": "__mye42618+__mye42606_myl0_153",
+      "calls": 8,
+      "median_ms": 0.5731199979782104,
+      "mean_ms": 0.6930680051445961,
+      "p95_ms": 1.0409599542617798,
+      "share_of_layer_sum": 0.008096003840970329
+    },
+    {
+      "name": "__mye43658+__mye43646_myl0_333",
+      "calls": 8,
+      "median_ms": 0.5726720094680786,
+      "mean_ms": 0.871083989739418,
+      "p95_ms": 1.245695948600769,
+      "share_of_layer_sum": 0.008089675468707046
+    },
+    {
+      "name": "__mye43606+__mye43594_myl0_324",
+      "calls": 8,
+      "median_ms": 0.5724959969520569,
+      "mean_ms": 0.7259280011057854,
+      "p95_ms": 1.174015998840332,
+      "share_of_layer_sum": 0.008087189081893119
+    },
+    {
+      "name": "__mye43294+__mye43282_myl0_270",
+      "calls": 8,
+      "median_ms": 0.5721920132637024,
+      "mean_ms": 0.6746839955449104,
+      "p95_ms": 0.7926719784736633,
+      "share_of_layer_sum": 0.008082894949569711
+    },
+    {
+      "name": "__mye43710+__mye43698_myl0_342",
+      "calls": 8,
+      "median_ms": 0.5712479948997498,
+      "mean_ms": 0.7118040025234222,
+      "p95_ms": 1.101088047027588,
+      "share_of_layer_sum": 0.0080695595637387
+    },
+    {
+      "name": "__mye42306+__mye42294_myl0_99",
+      "calls": 8,
+      "median_ms": 0.5704799890518188,
+      "mean_ms": 0.7036439925432205,
+      "p95_ms": 1.0512319803237915,
+      "share_of_layer_sum": 0.008058710564721617
+    },
+    {
+      "name": "__mye42566+__mye42554_myl0_144",
+      "calls": 8,
+      "median_ms": 0.5703519880771637,
+      "mean_ms": 0.6302599906921387,
+      "p95_ms": 0.5804479718208313,
+      "share_of_layer_sum": 0.00805690239821877
+    },
+    {
+      "name": "__mye41838+__mye41826_myl0_18",
+      "calls": 8,
+      "median_ms": 0.5695840120315552,
+      "mean_ms": 0.6988319978117943,
+      "p95_ms": 1.0021120309829712,
+      "share_of_layer_sum": 0.008046053820195052
+    },
+    {
+      "name": "__mye43814+__mye43802_myl0_360",
+      "calls": 8,
+      "median_ms": 0.5688959956169128,
+      "mean_ms": 0.5719079971313477,
+      "p95_ms": 0.5759999752044678,
+      "share_of_layer_sum": 0.008036334767369736
+    },
+    {
+      "name": "__mye43086+__mye43074_myl0_234",
+      "calls": 8,
+      "median_ms": 0.5686559975147247,
+      "mean_ms": 0.6488839909434319,
+      "p95_ms": 0.6005439758300781,
+      "share_of_layer_sum": 0.008032944507801069
+    },
+    {
+      "name": "__mye41786+__mye41774_myl0_9",
+      "calls": 8,
+      "median_ms": 0.568591982126236,
+      "mean_ms": 0.8199039921164513,
+      "p95_ms": 1.194591999053955,
+      "share_of_layer_sum": 0.008032040214052964
+    },
+    {
+      "name": "__mye42202+__mye42190_myl0_81",
+      "calls": 8,
+      "median_ms": 0.5684159994125366,
+      "mean_ms": 0.72393599152565,
+      "p95_ms": 0.5796480178833008,
+      "share_of_layer_sum": 0.008029554248232401
+    },
+    {
+      "name": "__mye42410+__mye42398_myl0_117",
+      "calls": 8,
+      "median_ms": 0.5681599974632263,
+      "mean_ms": 0.6325559914112091,
+      "p95_ms": 0.5750399827957153,
+      "share_of_layer_sum": 0.008025937915226707
+    },
+    {
+      "name": "__mye42150+__mye42138_myl0_72",
+      "calls": 8,
+      "median_ms": 0.5681439936161041,
+      "mean_ms": 0.72308000177145,
+      "p95_ms": 0.5782080292701721,
+      "share_of_layer_sum": 0.008025711841789681
+    },
+    {
+      "name": "__mye41890+__mye41878_myl0_27",
+      "calls": 8,
+      "median_ms": 0.5680799782276154,
+      "mean_ms": 0.7266999930143356,
+      "p95_ms": 0.5906239748001099,
+      "share_of_layer_sum": 0.008024807548041574
+    },
+    {
+      "name": "__mye42098+__mye42086_myl0_63",
+      "calls": 8,
+      "median_ms": 0.5679839849472046,
+      "mean_ms": 0.7070959880948067,
+      "p95_ms": 1.0712640285491943,
+      "share_of_layer_sum": 0.00802345152841278
+    },
+    {
+      "name": "__mye41942+__mye41930_myl0_36",
+      "calls": 8,
+      "median_ms": 0.5677919983863831,
+      "mean_ms": 0.7471000030636787,
+      "p95_ms": 0.7399359941482544,
+      "share_of_layer_sum": 0.008020739489155191
+    },
+    {
+      "name": "__mye43450+__mye43438_myl0_297",
+      "calls": 8,
+      "median_ms": 0.5676479935646057,
+      "mean_ms": 0.632715992629528,
+      "p95_ms": 0.6071680188179016,
+      "share_of_layer_sum": 0.008018705249215318
+    },
+    {
+      "name": "__mye42722+__mye42710_myl0_171",
+      "calls": 8,
+      "median_ms": 0.5675039887428284,
+      "mean_ms": 0.6650279983878136,
+      "p95_ms": 0.7462400197982788,
+      "share_of_layer_sum": 0.008016671009275445
+    },
+    {
+      "name": "__mye43242+__mye43230_myl0_261",
+      "calls": 8,
+      "median_ms": 0.5664960145950317,
+      "mean_ms": 0.7858520075678825,
+      "p95_ms": 1.1063040494918823,
+      "share_of_layer_sum": 0.008002432171683059
+    },
+    {
+      "name": "__mye42930+__mye42918_myl0_207",
+      "calls": 8,
+      "median_ms": 0.56632000207901,
+      "mean_ms": 0.5709720030426979,
+      "p95_ms": 0.579584002494812,
+      "share_of_layer_sum": 0.007999945784869131
+    },
+    {
+      "name": "__mye42358+__mye42346_myl0_108",
+      "calls": 8,
+      "median_ms": 0.5662560164928436,
+      "mean_ms": 0.7771879881620407,
+      "p95_ms": 1.0696640014648438,
+      "share_of_layer_sum": 0.007999041912114391
+    },
+    {
+      "name": "__mye41994+__mye41982_myl0_45",
+      "calls": 8,
+      "median_ms": 0.5661599934101105,
+      "mean_ms": 0.7393920049071312,
+      "p95_ms": 0.688480019569397,
+      "share_of_layer_sum": 0.007997685471492232
+    },
+    {
+      "name": "__mye42982+__mye42970_myl0_216",
+      "calls": 8,
+      "median_ms": 0.5654079914093018,
+      "mean_ms": 0.733364000916481,
+      "p95_ms": 1.1780799627304077,
+      "share_of_layer_sum": 0.007987062545912174
+    },
+    {
+      "name": "__mye42670+__mye42658_myl0_162",
+      "calls": 8,
+      "median_ms": 0.5650880038738251,
+      "mean_ms": 0.7145280167460442,
+      "p95_ms": 0.5783680081367493,
+      "share_of_layer_sum": 0.007982542340151739
+    },
+    {
+      "name": "__mye43190+__mye43178_myl0_252",
+      "calls": 8,
+      "median_ms": 0.5650080144405365,
+      "mean_ms": 0.78940000385046,
+      "p95_ms": 1.0645760297775269,
+      "share_of_layer_sum": 0.00798141239395997
+    },
+    {
+      "name": "__mye43346+__mye43334_myl0_279",
+      "calls": 8,
+      "median_ms": 0.5649759769439697,
+      "mean_ms": 0.7207639887928963,
+      "p95_ms": 0.6008960008621216,
+      "share_of_layer_sum": 0.007980959826092553
+    },
+    {
+      "name": "__mye42462+__mye42450_myl0_126",
+      "calls": 8,
+      "median_ms": 0.5625600218772888,
+      "mean_ms": 0.6291360035538673,
+      "p95_ms": 0.5791040062904358,
+      "share_of_layer_sum": 0.007946831577962212
+    },
+    {
+      "name": "/tower/encoder/layer.10/attention/attention/query/MatMul+/tower/encoder/layer.10/attention/attention/value/MatMul+/tower/encoder/layer.10/attention/attention/key/MatMul_myl0_94",
+      "calls": 8,
+      "median_ms": 0.42958401143550873,
+      "mean_ms": 0.5904479958117008,
+      "p95_ms": 0.9728639721870422,
+      "share_of_layer_sum": 0.006068386758218735
+    },
+    {
+      "name": "/tower/encoder/layer.0/attention/attention/query/MatMul+/tower/encoder/layer.0/attention/attention/value/MatMul+/tower/encoder/layer.0/attention/attention/key/MatMul_myl0_4",
+      "calls": 8,
+      "median_ms": 0.3550240099430084,
+      "mean_ms": 0.42689600586891174,
+      "p95_ms": 0.3632639944553375,
+      "share_of_layer_sum": 0.005015137769184181
+    },
+    {
+      "name": "/tower/encoder/layer.34/attention/attention/query/MatMul+/tower/encoder/layer.34/attention/attention/value/MatMul+/tower/encoder/layer.34/attention/attention/key/MatMul_myl0_310",
+      "calls": 8,
+      "median_ms": 0.35414399206638336,
+      "mean_ms": 0.5230719968676567,
+      "p95_ms": 0.9604799747467041,
+      "share_of_layer_sum": 0.005002706466604594
+    },
+    {
+      "name": "/tower/encoder/layer.21/attention/attention/query/MatMul+/tower/encoder/layer.21/attention/attention/value/MatMul+/tower/encoder/layer.21/attention/attention/key/MatMul_myl0_193",
+      "calls": 8,
+      "median_ms": 0.35412800312042236,
+      "mean_ms": 0.5140639953315258,
+      "p95_ms": 0.8873599767684937,
+      "share_of_layer_sum": 0.005002480603664251
+    },
+    {
+      "name": "/tower/encoder/layer.29/attention/attention/query/MatMul+/tower/encoder/layer.29/attention/attention/value/MatMul+/tower/encoder/layer.29/attention/attention/key/MatMul_myl0_265",
+      "calls": 8,
+      "median_ms": 0.353520005941391,
+      "mean_ms": 0.563887994736433,
+      "p95_ms": 0.9662079811096191,
+      "share_of_layer_sum": 0.004993891918024068
+    },
+    {
+      "name": "/tower/encoder/layer.39/attention/attention/query/MatMul+/tower/encoder/layer.39/attention/attention/value/MatMul+/tower/encoder/layer.39/attention/attention/key/MatMul_myl0_355",
+      "calls": 8,
+      "median_ms": 0.3526879996061325,
+      "mean_ms": 0.5415239967405796,
+      "p95_ms": 0.8535680174827576,
+      "share_of_layer_sum": 0.004982138835755561
+    },
+    {
+      "name": "/tower/encoder/layer.5/attention/attention/query/MatMul+/tower/encoder/layer.5/attention/attention/value/MatMul+/tower/encoder/layer.5/attention/attention/key/MatMul_myl0_49",
+      "calls": 8,
+      "median_ms": 0.352400004863739,
+      "mean_ms": 0.5030440017580986,
+      "p95_ms": 0.951744019985199,
+      "share_of_layer_sum": 0.004978070566372496
+    },
+    {
+      "name": "/tower/encoder/layer.1/attention/attention/query/MatMul+/tower/encoder/layer.1/attention/attention/value/MatMul+/tower/encoder/layer.1/attention/attention/key/MatMul_myl0_13",
+      "calls": 8,
+      "median_ms": 0.3518720120191574,
+      "mean_ms": 0.44559600204229355,
+      "p95_ms": 0.4975680112838745,
+      "share_of_layer_sum": 0.004970612037420763
+    },
+    {
+      "name": "/tower/encoder/layer.36/attention/attention/query/MatMul+/tower/encoder/layer.36/attention/attention/value/MatMul+/tower/encoder/layer.36/attention/attention/key/MatMul_myl0_328",
+      "calls": 8,
+      "median_ms": 0.34966398775577545,
+      "mean_ms": 0.42093199491500854,
+      "p95_ms": 0.3624959886074066,
+      "share_of_layer_sum": 0.004939421059998308
+    },
+    {
+      "name": "/tower/encoder/layer.27/attention/attention/query/MatMul+/tower/encoder/layer.27/attention/attention/value/MatMul+/tower/encoder/layer.27/attention/attention/key/MatMul_myl0_247",
+      "calls": 8,
+      "median_ms": 0.34942400455474854,
+      "mean_ms": 0.48739999532699585,
+      "p95_ms": 0.8422719836235046,
+      "share_of_layer_sum": 0.004936031010926322
+    },
+    {
+      "name": "/tower/encoder/layer.16/attention/attention/query/MatMul+/tower/encoder/layer.16/attention/attention/value/MatMul+/tower/encoder/layer.16/attention/attention/key/MatMul_myl0_148",
+      "calls": 8,
+      "median_ms": 0.3490559905767441,
+      "mean_ms": 0.4991519972681999,
+      "p95_ms": 0.9558079838752747,
+      "share_of_layer_sum": 0.004930832374358125
+    },
+    {
+      "name": "/tower/encoder/layer.35/attention/attention/query/MatMul+/tower/encoder/layer.35/attention/attention/value/MatMul+/tower/encoder/layer.35/attention/attention/key/MatMul_myl0_319",
+      "calls": 8,
+      "median_ms": 0.34883199632167816,
+      "mean_ms": 0.4476400092244148,
+      "p95_ms": 0.5144960284233093,
+      "share_of_layer_sum": 0.0049276681882264835
+    },
+    {
+      "name": "/tower/encoder/layer.24/attention/attention/query/MatMul+/tower/encoder/layer.24/attention/attention/value/MatMul+/tower/encoder/layer.24/attention/attention/key/MatMul_myl0_220",
+      "calls": 8,
+      "median_ms": 0.34864000976085663,
+      "mean_ms": 0.49418000131845474,
+      "p95_ms": 0.9047039747238159,
+      "share_of_layer_sum": 0.004924956148968895
+    },
+    {
+      "name": "/tower/encoder/layer.31/attention/attention/query/MatMul+/tower/encoder/layer.31/attention/attention/value/MatMul+/tower/encoder/layer.31/attention/attention/key/MatMul_myl0_283",
+      "calls": 8,
+      "median_ms": 0.3484479933977127,
+      "mean_ms": 0.42618799582123756,
+      "p95_ms": 0.3603839874267578,
+      "share_of_layer_sum": 0.004922243688717942
+    },
+    {
+      "name": "/tower/encoder/layer.15/attention/attention/query/MatMul+/tower/encoder/layer.15/attention/attention/value/MatMul+/tower/encoder/layer.15/attention/attention/key/MatMul_myl0_139",
+      "calls": 8,
+      "median_ms": 0.3482239991426468,
+      "mean_ms": 0.5074920058250427,
+      "p95_ms": 0.8443520069122314,
+      "share_of_layer_sum": 0.0049190795025863005
+    },
+    {
+      "name": "/tower/encoder/layer.37/attention/attention/query/MatMul+/tower/encoder/layer.37/attention/attention/value/MatMul+/tower/encoder/layer.37/attention/attention/key/MatMul_myl0_337",
+      "calls": 8,
+      "median_ms": 0.34800000488758087,
+      "mean_ms": 0.3492080084979534,
+      "p95_ms": 0.35414400696754456,
+      "share_of_layer_sum": 0.004915915316454659
+    },
+    {
+      "name": "/tower/encoder/layer.33/attention/attention/query/MatMul+/tower/encoder/layer.33/attention/attention/value/MatMul+/tower/encoder/layer.33/attention/attention/key/MatMul_myl0_301",
+      "calls": 8,
+      "median_ms": 0.34784001111984253,
+      "mean_ms": 0.48961200565099716,
+      "p95_ms": 0.8677440285682678,
+      "share_of_layer_sum": 0.004913655213574441
+    },
+    {
+      "name": "/tower/encoder/layer.12/attention/attention/query/MatMul+/tower/encoder/layer.12/attention/attention/value/MatMul+/tower/encoder/layer.12/attention/attention/key/MatMul_myl0_112",
+      "calls": 8,
+      "median_ms": 0.34756799042224884,
+      "mean_ms": 0.42298399284482,
+      "p95_ms": 0.3503359854221344,
+      "share_of_layer_sum": 0.004909812596635038
+    },
+    {
+      "name": "/tower/encoder/layer.4/attention/attention/query/MatMul+/tower/encoder/layer.4/attention/attention/value/MatMul+/tower/encoder/layer.4/attention/attention/key/MatMul_myl0_40",
+      "calls": 8,
+      "median_ms": 0.34755200147628784,
+      "mean_ms": 0.3704320006072521,
+      "p95_ms": 0.3591040074825287,
+      "share_of_layer_sum": 0.004909586733694694
+    },
+    {
+      "name": "/tower/encoder/layer.32/attention/attention/query/MatMul+/tower/encoder/layer.32/attention/attention/value/MatMul+/tower/encoder/layer.32/attention/attention/key/MatMul_myl0_292",
+      "calls": 8,
+      "median_ms": 0.34751999378204346,
+      "mean_ms": 0.49680400267243385,
+      "p95_ms": 0.9102720022201538,
+      "share_of_layer_sum": 0.004909134586820641
+    },
+    {
+      "name": "/tower/encoder/layer.3/attention/attention/query/MatMul+/tower/encoder/layer.3/attention/attention/value/MatMul+/tower/encoder/layer.3/attention/attention/key/MatMul_myl0_31",
+      "calls": 8,
+      "median_ms": 0.347120001912117,
+      "mean_ms": 0.3691200017929077,
+      "p95_ms": 0.3560959994792938,
+      "share_of_layer_sum": 0.004903484224371755
+    },
+    {
+      "name": "/tower/encoder/layer.38/attention/attention/query/MatMul+/tower/encoder/layer.38/attention/attention/value/MatMul+/tower/encoder/layer.38/attention/attention/key/MatMul_myl0_346",
+      "calls": 8,
+      "median_ms": 0.34702400863170624,
+      "mean_ms": 0.5001360028982162,
+      "p95_ms": 0.9529600143432617,
+      "share_of_layer_sum": 0.004902128204742961
+    },
+    {
+      "name": "/tower/encoder/layer.2/attention/attention/query/MatMul+/tower/encoder/layer.2/attention/attention/value/MatMul+/tower/encoder/layer.2/attention/attention/key/MatMul_myl0_22",
+      "calls": 8,
+      "median_ms": 0.3467840105295181,
+      "mean_ms": 0.40883199870586395,
+      "p95_ms": 0.3571839928627014,
+      "share_of_layer_sum": 0.004898737945174293
+    },
+    {
+      "name": "/tower/encoder/layer.7/attention/attention/query/MatMul+/tower/encoder/layer.7/attention/attention/value/MatMul+/tower/encoder/layer.7/attention/attention/key/MatMul_myl0_67",
+      "calls": 8,
+      "median_ms": 0.3465760052204132,
+      "mean_ms": 0.41774000227451324,
+      "p95_ms": 0.35283198952674866,
+      "share_of_layer_sum": 0.004895799621982996
+    },
+    {
+      "name": "/tower/encoder/layer.11/attention/attention/query/MatMul+/tower/encoder/layer.11/attention/attention/value/MatMul+/tower/encoder/layer.11/attention/attention/key/MatMul_myl0_103",
+      "calls": 8,
+      "median_ms": 0.3463200032711029,
+      "mean_ms": 0.4183560013771057,
+      "p95_ms": 0.3517119884490967,
+      "share_of_layer_sum": 0.004892183288977302
+    },
+    {
+      "name": "/tower/encoder/layer.30/attention/attention/query/MatMul+/tower/encoder/layer.30/attention/attention/value/MatMul+/tower/encoder/layer.30/attention/attention/key/MatMul_myl0_274",
+      "calls": 8,
+      "median_ms": 0.34598399698734283,
+      "mean_ms": 0.408355999737978,
+      "p95_ms": 0.3603520095348358,
+      "share_of_layer_sum": 0.004887436799283157
+    },
+    {
+      "name": "/tower/encoder/layer.28/attention/attention/query/MatMul+/tower/encoder/layer.28/attention/attention/value/MatMul+/tower/encoder/layer.28/attention/attention/key/MatMul_myl0_256",
+      "calls": 8,
+      "median_ms": 0.34596800804138184,
+      "mean_ms": 0.3721400015056133,
+      "p95_ms": 0.35411199927330017,
+      "share_of_layer_sum": 0.0048872109363428135
+    },
+    {
+      "name": "/tower/encoder/layer.8/attention/attention/query/MatMul+/tower/encoder/layer.8/attention/attention/value/MatMul+/tower/encoder/layer.8/attention/attention/key/MatMul_myl0_76",
+      "calls": 8,
+      "median_ms": 0.3457920104265213,
+      "mean_ms": 0.3461720012128353,
+      "p95_ms": 0.3481599986553192,
+      "share_of_layer_sum": 0.0048847247600255685
+    },
+    {
+      "name": "/tower/encoder/layer.9/attention/attention/query/MatMul+/tower/encoder/layer.9/attention/attention/value/MatMul+/tower/encoder/layer.9/attention/attention/key/MatMul_myl0_85",
+      "calls": 8,
+      "median_ms": 0.34518399834632874,
+      "mean_ms": 0.3459800034761429,
+      "p95_ms": 0.3489600121974945,
+      "share_of_layer_sum": 0.004876135863888704
+    },
+    {
+      "name": "/tower/encoder/layer.13/attention/attention/query/MatMul+/tower/encoder/layer.13/attention/attention/value/MatMul+/tower/encoder/layer.13/attention/attention/key/MatMul_myl0_121",
+      "calls": 8,
+      "median_ms": 0.3450399935245514,
+      "mean_ms": 0.4230719991028309,
+      "p95_ms": 0.3529919981956482,
+      "share_of_layer_sum": 0.00487410162394883
+    },
+    {
+      "name": "/tower/encoder/layer.6/attention/attention/query/MatMul+/tower/encoder/layer.6/attention/attention/value/MatMul+/tower/encoder/layer.6/attention/attention/key/MatMul_myl0_58",
+      "calls": 8,
+      "median_ms": 0.3449920117855072,
+      "mean_ms": 0.34590400010347366,
+      "p95_ms": 0.3493439853191376,
+      "share_of_layer_sum": 0.004873423824631115
+    },
+    {
+      "name": "/tower/encoder/layer.26/attention/attention/query/MatMul+/tower/encoder/layer.26/attention/attention/value/MatMul+/tower/encoder/layer.26/attention/attention/key/MatMul_myl0_238",
+      "calls": 8,
+      "median_ms": 0.34489600360393524,
+      "mean_ms": 0.4238159954547882,
+      "p95_ms": 0.3623040020465851,
+      "share_of_layer_sum": 0.004872067594505638
+    },
+    {
+      "name": "/tower/encoder/layer.19/attention/attention/query/MatMul+/tower/encoder/layer.19/attention/attention/value/MatMul+/tower/encoder/layer.19/attention/attention/key/MatMul_myl0_175",
+      "calls": 8,
+      "median_ms": 0.34460800886154175,
+      "mean_ms": 0.41336800158023834,
+      "p95_ms": 0.35315200686454773,
+      "share_of_layer_sum": 0.004867999325122573
+    },
+    {
+      "name": "/tower/encoder/layer.23/attention/attention/query/MatMul+/tower/encoder/layer.23/attention/attention/value/MatMul+/tower/encoder/layer.23/attention/attention/key/MatMul_myl0_211",
+      "calls": 8,
+      "median_ms": 0.3444639891386032,
+      "mean_ms": 0.42550399899482727,
+      "p95_ms": 0.3532480001449585,
+      "share_of_layer_sum": 0.004865964874686018
+    },
+    {
+      "name": "/tower/encoder/layer.18/attention/attention/query/MatMul+/tower/encoder/layer.18/attention/attention/value/MatMul+/tower/encoder/layer.18/attention/attention/key/MatMul_myl0_166",
+      "calls": 8,
+      "median_ms": 0.34403200447559357,
+      "mean_ms": 0.3663400001823902,
+      "p95_ms": 0.35500800609588623,
+      "share_of_layer_sum": 0.004859862575859761
+    },
+    {
+      "name": "/tower/encoder/layer.25/attention/attention/query/MatMul+/tower/encoder/layer.25/attention/attention/value/MatMul+/tower/encoder/layer.25/attention/attention/key/MatMul_myl0_229",
+      "calls": 8,
+      "median_ms": 0.3440160006284714,
+      "mean_ms": 0.40882399678230286,
+      "p95_ms": 0.3632960021495819,
+      "share_of_layer_sum": 0.004859636502422735
+    },
+    {
+      "name": "/tower/encoder/layer.17/attention/attention/query/MatMul+/tower/encoder/layer.17/attention/attention/value/MatMul+/tower/encoder/layer.17/attention/attention/key/MatMul_myl0_157",
+      "calls": 8,
+      "median_ms": 0.3439199924468994,
+      "mean_ms": 0.40743599832057953,
+      "p95_ms": 0.35414400696754456,
+      "share_of_layer_sum": 0.004858280272297258
+    },
+    {
+      "name": "/tower/encoder/layer.22/attention/attention/query/MatMul+/tower/encoder/layer.22/attention/attention/value/MatMul+/tower/encoder/layer.22/attention/attention/key/MatMul_myl0_202",
+      "calls": 8,
+      "median_ms": 0.34361599385738373,
+      "mean_ms": 0.422800000756979,
+      "p95_ms": 0.36243200302124023,
+      "share_of_layer_sum": 0.004853985929477167
+    },
+    {
+      "name": "/tower/encoder/layer.14/attention/attention/query/MatMul+/tower/encoder/layer.14/attention/attention/value/MatMul+/tower/encoder/layer.14/attention/attention/key/MatMul_myl0_130",
+      "calls": 8,
+      "median_ms": 0.3432160019874573,
+      "mean_ms": 0.34490400552749634,
+      "p95_ms": 0.35120001435279846,
+      "share_of_layer_sum": 0.004848335567028281
+    },
+    {
+      "name": "/tower/encoder/layer.20/attention/attention/query/MatMul+/tower/encoder/layer.20/attention/attention/value/MatMul+/tower/encoder/layer.20/attention/attention/key/MatMul_myl0_184",
+      "calls": 8,
+      "median_ms": 0.34272000193595886,
+      "mean_ms": 0.40466000512242317,
+      "p95_ms": 0.35206401348114014,
+      "share_of_layer_sum": 0.004841328974453918
+    },
+    {
+      "name": "/tower/encoder/layer.14/mlp/weights_out/MatMul_myl0_137",
+      "calls": 8,
+      "median_ms": 0.3320160061120987,
+      "mean_ms": 0.4908920042216778,
+      "p95_ms": 0.8714240193367004,
+      "share_of_layer_sum": 0.004690122261009247
+    },
+    {
+      "name": "/tower/encoder/layer.20/mlp/weights_out/MatMul_myl0_191",
+      "calls": 8,
+      "median_ms": 0.33183999359607697,
+      "mean_ms": 0.50136399269104,
+      "p95_ms": 0.9208319783210754,
+      "share_of_layer_sum": 0.00468763587419532
+    },
+    {
+      "name": "/tower/encoder/layer.9/mlp/weights_out/MatMul_myl0_92",
+      "calls": 8,
+      "median_ms": 0.33079999685287476,
+      "mean_ms": 0.5435479991137981,
+      "p95_ms": 0.9043840169906616,
+      "share_of_layer_sum": 0.004672944679232198
+    },
+    {
+      "name": "/tower/encoder/layer.0/mlp/weights_out/MatMul_myl0_11",
+      "calls": 8,
+      "median_ms": 0.3307039886713028,
+      "mean_ms": 0.39061999693512917,
+      "p95_ms": 0.4970560073852539,
+      "share_of_layer_sum": 0.004671588449106721
+    },
+    {
+      "name": "/tower/encoder/layer.38/mlp/weights_out/MatMul_myl0_353",
+      "calls": 8,
+      "median_ms": 0.3288320004940033,
+      "mean_ms": 0.42565999552607536,
+      "p95_ms": 0.49564799666404724,
+      "share_of_layer_sum": 0.004645144382371776
+    },
+    {
+      "name": "/tower/encoder/layer.39/mlp/weights_out/MatMul_myl0_362",
+      "calls": 8,
+      "median_ms": 0.3285119980573654,
+      "mean_ms": 0.4668879918754101,
+      "p95_ms": 0.8264639973640442,
+      "share_of_layer_sum": 0.004640623966114658
+    },
+    {
+      "name": "/tower/encoder/layer.31/mlp/weights_out/MatMul_myl0_290",
+      "calls": 8,
+      "median_ms": 0.32816000282764435,
+      "mean_ms": 0.5452199950814247,
+      "p95_ms": 0.9443519711494446,
+      "share_of_layer_sum": 0.00463565161348017
+    },
+    {
+      "name": "/tower/encoder/layer.3/mlp/weights_out/MatMul_myl0_38",
+      "calls": 8,
+      "median_ms": 0.3278080075979233,
+      "mean_ms": 0.4241360016167164,
+      "p95_ms": 0.488864004611969,
+      "share_of_layer_sum": 0.0046306792608456805
+    },
+    {
+      "name": "/tower/encoder/layer.15/mlp/weights_out/MatMul_myl0_146",
+      "calls": 8,
+      "median_ms": 0.32761599123477936,
+      "mean_ms": 0.483875997364521,
+      "p95_ms": 0.830560028553009,
+      "share_of_layer_sum": 0.0046279668005947275
+    },
+    {
+      "name": "/tower/encoder/layer.4/mlp/weights_out/MatMul_myl0_47",
+      "calls": 8,
+      "median_ms": 0.32758399844169617,
+      "mean_ms": 0.5504560023546219,
+      "p95_ms": 0.94377601146698,
+      "share_of_layer_sum": 0.004627514864217357
+    },
+    {
+      "name": "/tower/encoder/layer.25/mlp/weights_out/MatMul_myl0_236",
+      "calls": 8,
+      "median_ms": 0.32736000418663025,
+      "mean_ms": 0.4756599999964237,
+      "p95_ms": 0.9120000004768372,
+      "share_of_layer_sum": 0.004624350678085715
+    },
+    {
+      "name": "/tower/encoder/layer.1/mlp/weights_out/MatMul_myl0_20",
+      "calls": 8,
+      "median_ms": 0.32704000174999237,
+      "mean_ms": 0.34537599980831146,
+      "p95_ms": 0.33270400762557983,
+      "share_of_layer_sum": 0.004619830261828598
+    },
+    {
+      "name": "/tower/encoder/layer.33/mlp/weights_out/MatMul_myl0_308",
+      "calls": 8,
+      "median_ms": 0.32659199833869934,
+      "mean_ms": 0.4053960032761097,
+      "p95_ms": 0.3370560109615326,
+      "share_of_layer_sum": 0.004613501679068633
+    },
+    {
+      "name": "/tower/encoder/layer.34/mlp/weights_out/MatMul_myl0_317",
+      "calls": 8,
+      "median_ms": 0.3264959901571274,
+      "mean_ms": 0.44525599852204323,
+      "p95_ms": 0.7882239818572998,
+      "share_of_layer_sum": 0.004612145448943156
+    },
+    {
+      "name": "/tower/encoder/layer.23/mlp/weights_out/MatMul_myl0_218",
+      "calls": 8,
+      "median_ms": 0.3264639973640442,
+      "mean_ms": 0.4796999879181385,
+      "p95_ms": 0.9374079704284668,
+      "share_of_layer_sum": 0.004611693512565785
+    },
+    {
+      "name": "/tower/encoder/layer.36/mlp/weights_out/MatMul_myl0_335",
+      "calls": 8,
+      "median_ms": 0.3261600136756897,
+      "mean_ms": 0.42166800051927567,
+      "p95_ms": 0.532480001449585,
+      "share_of_layer_sum": 0.0046073993802423765
+    },
+    {
+      "name": "/tower/encoder/layer.7/mlp/weights_out/MatMul_myl0_74",
+      "calls": 8,
+      "median_ms": 0.3261440098285675,
+      "mean_ms": 0.34636399522423744,
+      "p95_ms": 0.32927998900413513,
+      "share_of_layer_sum": 0.00460717330680535
+    },
+    {
+      "name": "/tower/encoder/layer.28/mlp/weights_out/MatMul_myl0_263",
+      "calls": 8,
+      "median_ms": 0.32606400549411774,
+      "mean_ms": 0.4779280014336109,
+      "p95_ms": 0.9274880290031433,
+      "share_of_layer_sum": 0.0046060431501169
+    },
+    {
+      "name": "/tower/encoder/layer.37/mlp/weights_out/MatMul_myl0_344",
+      "calls": 8,
+      "median_ms": 0.3259200006723404,
+      "mean_ms": 0.40369999781250954,
+      "p95_ms": 0.337119996547699,
+      "share_of_layer_sum": 0.004604008910177026
+    },
+    {
+      "name": "/tower/encoder/layer.2/mlp/weights_out/MatMul_myl0_29",
+      "calls": 8,
+      "median_ms": 0.3258400112390518,
+      "mean_ms": 0.4662800095975399,
+      "p95_ms": 0.8256000280380249,
+      "share_of_layer_sum": 0.004602878963985258
+    },
+    {
+      "name": "/tower/encoder/layer.10/mlp/weights_out/MatMul_myl0_101",
+      "calls": 8,
+      "median_ms": 0.3258399963378906,
+      "mean_ms": 0.4630279950797558,
+      "p95_ms": 0.8204799890518188,
+      "share_of_layer_sum": 0.004602878753488576
+    },
+    {
+      "name": "/tower/encoder/layer.11/mlp/weights_out/MatMul_myl0_110",
+      "calls": 8,
+      "median_ms": 0.32580800354480743,
+      "mean_ms": 0.40013600140810013,
+      "p95_ms": 0.32896000146865845,
+      "share_of_layer_sum": 0.004602426817111206
+    },
+    {
+      "name": "/tower/encoder/layer.24/mlp/weights_out/MatMul_myl0_227",
+      "calls": 8,
+      "median_ms": 0.32550400495529175,
+      "mean_ms": 0.35036400333046913,
+      "p95_ms": 0.3384000062942505,
+      "share_of_layer_sum": 0.004598132474291114
+    },
+    {
+      "name": "/tower/encoder/layer.35/mlp/weights_out/MatMul_myl0_326",
+      "calls": 8,
+      "median_ms": 0.3253440111875534,
+      "mean_ms": 0.4650760032236576,
+      "p95_ms": 0.8194559812545776,
+      "share_of_layer_sum": 0.004595872371410896
+    },
+    {
+      "name": "/tower/encoder/layer.32/mlp/weights_out/MatMul_myl0_299",
+      "calls": 8,
+      "median_ms": 0.32523199915885925,
+      "mean_ms": 0.40334800258278847,
+      "p95_ms": 0.3380480110645294,
+      "share_of_layer_sum": 0.004594290067848393
+    },
+    {
+      "name": "/tower/encoder/layer.19/mlp/weights_out/MatMul_myl0_182",
+      "calls": 8,
+      "median_ms": 0.3251199871301651,
+      "mean_ms": 0.4168439991772175,
+      "p95_ms": 0.4781759977340698,
+      "share_of_layer_sum": 0.0045927077642858895
+    },
+    {
+      "name": "/tower/encoder/layer.30/mlp/weights_out/MatMul_myl0_281",
+      "calls": 8,
+      "median_ms": 0.32502399384975433,
+      "mean_ms": 0.3264999985694885,
+      "p95_ms": 0.32943999767303467,
+      "share_of_layer_sum": 0.004591351744657096
+    },
+    {
+      "name": "/tower/encoder/layer.27/mlp/weights_out/MatMul_myl0_254",
+      "calls": 8,
+      "median_ms": 0.32495999336242676,
+      "mean_ms": 0.40461600199341774,
+      "p95_ms": 0.33024001121520996,
+      "share_of_layer_sum": 0.0045904476614056725
+    },
+    {
+      "name": "/tower/encoder/layer.26/mlp/weights_out/MatMul_myl0_245",
+      "calls": 8,
+      "median_ms": 0.324864000082016,
+      "mean_ms": 0.4030960015952587,
+      "p95_ms": 0.3401600122451782,
+      "share_of_layer_sum": 0.004589091641776878
+    },
+    {
+      "name": "/tower/encoder/layer.16/mlp/weights_out/MatMul_myl0_155",
+      "calls": 8,
+      "median_ms": 0.32446400821208954,
+      "mean_ms": 0.3246999979019165,
+      "p95_ms": 0.32918399572372437,
+      "share_of_layer_sum": 0.004583441279327993
+    },
+    {
+      "name": "/tower/encoder/layer.8/mlp/weights_out/MatMul_myl0_83",
+      "calls": 8,
+      "median_ms": 0.32414399087429047,
+      "mean_ms": 0.3453359976410866,
+      "p95_ms": 0.331712007522583,
+      "share_of_layer_sum": 0.004578920652574192
+    },
+    {
+      "name": "/tower/encoder/layer.12/mlp/weights_out/MatMul_myl0_119",
+      "calls": 8,
+      "median_ms": 0.3240960091352463,
+      "mean_ms": 0.40380000323057175,
+      "p95_ms": 0.33155199885368347,
+      "share_of_layer_sum": 0.004578242853256477
+    },
+    {
+      "name": "/tower/encoder/layer.22/mlp/weights_out/MatMul_myl0_209",
+      "calls": 8,
+      "median_ms": 0.3240479975938797,
+      "mean_ms": 0.46550799161195755,
+      "p95_ms": 0.8112639784812927,
+      "share_of_layer_sum": 0.004577564632945398
+    },
+    {
+      "name": "/tower/encoder/layer.6/mlp/weights_out/MatMul_myl0_65",
+      "calls": 8,
+      "median_ms": 0.32387199997901917,
+      "mean_ms": 0.40102000534534454,
+      "p95_ms": 0.3337920010089874,
+      "share_of_layer_sum": 0.0045750784566281535
+    },
+    {
+      "name": "/tower/encoder/layer.13/mlp/weights_out/MatMul_myl0_128",
+      "calls": 8,
+      "median_ms": 0.3238399922847748,
+      "mean_ms": 0.32471999526023865,
+      "p95_ms": 0.3301120102405548,
+      "share_of_layer_sum": 0.0045746263097541
+    },
+    {
+      "name": "/tower/encoder/layer.21/mlp/weights_out/MatMul_myl0_200",
+      "calls": 8,
+      "median_ms": 0.32363200187683105,
+      "mean_ms": 0.4009360000491142,
+      "p95_ms": 0.34035199880599976,
+      "share_of_layer_sum": 0.004571688197059486
+    },
+    {
+      "name": "/tower/encoder/layer.29/mlp/weights_out/MatMul_myl0_272",
+      "calls": 8,
+      "median_ms": 0.32260799407958984,
+      "mean_ms": 0.38771599903702736,
+      "p95_ms": 0.3373759984970093,
+      "share_of_layer_sum": 0.004557222865036708
+    },
+    {
+      "name": "/tower/encoder/layer.18/mlp/weights_out/MatMul_myl0_173",
+      "calls": 8,
+      "median_ms": 0.3223839998245239,
+      "mean_ms": 0.32463599741458893,
+      "p95_ms": 0.3298240005970001,
+      "share_of_layer_sum": 0.004554058678905066
+    },
+    {
+      "name": "/tower/encoder/layer.17/mlp/weights_out/MatMul_myl0_164",
+      "calls": 8,
+      "median_ms": 0.32204800844192505,
+      "mean_ms": 0.32323599979281425,
+      "p95_ms": 0.3294079899787903,
+      "share_of_layer_sum": 0.0045493123997076045
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_51",
+      "calls": 8,
+      "median_ms": 0.26414400339126587,
+      "mean_ms": 0.4564479999244213,
+      "p95_ms": 0.8288959860801697,
+      "share_of_layer_sum": 0.0037313492350100693
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_267",
+      "calls": 8,
+      "median_ms": 0.26233598589897156,
+      "mean_ms": 0.3352680020034313,
+      "p95_ms": 0.2691200077533722,
+      "share_of_layer_sum": 0.0037058088305331823
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_222",
+      "calls": 8,
+      "median_ms": 0.26228800415992737,
+      "mean_ms": 0.48319199681282043,
+      "p95_ms": 0.8543999791145325,
+      "share_of_layer_sum": 0.0037051310312154677
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_195",
+      "calls": 8,
+      "median_ms": 0.2592160105705261,
+      "mean_ms": 0.3783240020275116,
+      "p95_ms": 0.6748480200767517,
+      "share_of_layer_sum": 0.0036617354561405
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_348",
+      "calls": 8,
+      "median_ms": 0.2582719922065735,
+      "mean_ms": 0.35537999868392944,
+      "p95_ms": 0.42371198534965515,
+      "share_of_layer_sum": 0.00364840007030949
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_285",
+      "calls": 8,
+      "median_ms": 0.25785599648952484,
+      "mean_ms": 0.3922719955444336,
+      "p95_ms": 0.7311679720878601,
+      "share_of_layer_sum": 0.003642523634423578
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_177",
+      "calls": 8,
+      "median_ms": 0.25761599838733673,
+      "mean_ms": 0.464667996391654,
+      "p95_ms": 0.8442559838294983,
+      "share_of_layer_sum": 0.0036391333748549103
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_141",
+      "calls": 8,
+      "median_ms": 0.257423996925354,
+      "mean_ms": 0.3356560003012419,
+      "p95_ms": 0.42524799704551697,
+      "share_of_layer_sum": 0.0036364211251006394
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_321",
+      "calls": 8,
+      "median_ms": 0.2569440007209778,
+      "mean_ms": 0.33581599220633507,
+      "p95_ms": 0.26707199215888977,
+      "share_of_layer_sum": 0.003629640605963304
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_339",
+      "calls": 8,
+      "median_ms": 0.25620798766613007,
+      "mean_ms": 0.3171039931476116,
+      "p95_ms": 0.2640640139579773,
+      "share_of_layer_sum": 0.003619243543323591
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_312",
+      "calls": 8,
+      "median_ms": 0.2560480087995529,
+      "mean_ms": 0.35567600280046463,
+      "p95_ms": 0.43699198961257935,
+      "share_of_layer_sum": 0.003616983650940056
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_96",
+      "calls": 8,
+      "median_ms": 0.2557920068502426,
+      "mean_ms": 0.40114400163292885,
+      "p95_ms": 0.8034240007400513,
+      "share_of_layer_sum": 0.0036133673179343613
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_294",
+      "calls": 8,
+      "median_ms": 0.25569599866867065,
+      "mean_ms": 0.33527999743819237,
+      "p95_ms": 0.25705599784851074,
+      "share_of_layer_sum": 0.0036120110878088848
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_357",
+      "calls": 8,
+      "median_ms": 0.25512000918388367,
+      "mean_ms": 0.25605199858546257,
+      "p95_ms": 0.25679999589920044,
+      "share_of_layer_sum": 0.003603874549042755
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_240",
+      "calls": 8,
+      "median_ms": 0.25492800772190094,
+      "mean_ms": 0.3255319967865944,
+      "p95_ms": 0.26927998661994934,
+      "share_of_layer_sum": 0.003601162299288484
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_330",
+      "calls": 8,
+      "median_ms": 0.254735991358757,
+      "mean_ms": 0.33462800085544586,
+      "p95_ms": 0.25996801257133484,
+      "share_of_layer_sum": 0.003598449839037531
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_150",
+      "calls": 8,
+      "median_ms": 0.254720002412796,
+      "mean_ms": 0.32434799708426,
+      "p95_ms": 0.26102399826049805,
+      "share_of_layer_sum": 0.003598223976097187
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_69",
+      "calls": 8,
+      "median_ms": 0.25463999807834625,
+      "mean_ms": 0.3304159976541996,
+      "p95_ms": 0.2582719922065735,
+      "share_of_layer_sum": 0.0035970938194087366
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_276",
+      "calls": 8,
+      "median_ms": 0.25460799038410187,
+      "mean_ms": 0.39674799144268036,
+      "p95_ms": 0.7669439911842346,
+      "share_of_layer_sum": 0.0035966416725346836
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_303",
+      "calls": 8,
+      "median_ms": 0.2545759975910187,
+      "mean_ms": 0.32701999694108963,
+      "p95_ms": 0.2690559923648834,
+      "share_of_layer_sum": 0.003596189736157313
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_249",
+      "calls": 8,
+      "median_ms": 0.2545599937438965,
+      "mean_ms": 0.32363199815154076,
+      "p95_ms": 0.2691200077533722,
+      "share_of_layer_sum": 0.0035959636627202864
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_78",
+      "calls": 8,
+      "median_ms": 0.2545440047979355,
+      "mean_ms": 0.38957200199365616,
+      "p95_ms": 0.7258880138397217,
+      "share_of_layer_sum": 0.0035957377997799427
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_105",
+      "calls": 8,
+      "median_ms": 0.2544640004634857,
+      "mean_ms": 0.3299640044569969,
+      "p95_ms": 0.25996801257133484,
+      "share_of_layer_sum": 0.0035946076430914925
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_42",
+      "calls": 8,
+      "median_ms": 0.254287987947464,
+      "mean_ms": 0.25506799668073654,
+      "p95_ms": 0.25679999589920044,
+      "share_of_layer_sum": 0.0035921212562775658
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_114",
+      "calls": 8,
+      "median_ms": 0.25406400859355927,
+      "mean_ms": 0.32347600907087326,
+      "p95_ms": 0.258976012468338,
+      "share_of_layer_sum": 0.003588957280642607
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_132",
+      "calls": 8,
+      "median_ms": 0.2540000081062317,
+      "mean_ms": 0.3307400029152632,
+      "p95_ms": 0.26073598861694336,
+      "share_of_layer_sum": 0.003588053197391183
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_6",
+      "calls": 8,
+      "median_ms": 0.25385600328445435,
+      "mean_ms": 0.32544799894094467,
+      "p95_ms": 0.2593599855899811,
+      "share_of_layer_sum": 0.0035860189574513095
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_204",
+      "calls": 8,
+      "median_ms": 0.25385598838329315,
+      "mean_ms": 0.2558319941163063,
+      "p95_ms": 0.25891199707984924,
+      "share_of_layer_sum": 0.003586018746954627
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_258",
+      "calls": 8,
+      "median_ms": 0.25382401049137115,
+      "mean_ms": 0.331908006221056,
+      "p95_ms": 0.26895999908447266,
+      "share_of_layer_sum": 0.003585567021073939
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_159",
+      "calls": 8,
+      "median_ms": 0.25382399559020996,
+      "mean_ms": 0.3292079959064722,
+      "p95_ms": 0.25968000292778015,
+      "share_of_layer_sum": 0.0035855668105772565
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_24",
+      "calls": 8,
+      "median_ms": 0.25380800664424896,
+      "mean_ms": 0.3335079997777939,
+      "p95_ms": 0.26371198892593384,
+      "share_of_layer_sum": 0.0035853409476369123
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_15",
+      "calls": 8,
+      "median_ms": 0.2537759989500046,
+      "mean_ms": 0.33146800100803375,
+      "p95_ms": 0.26470398902893066,
+      "share_of_layer_sum": 0.0035848888007628593
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_60",
+      "calls": 8,
+      "median_ms": 0.2537759989500046,
+      "mean_ms": 0.25362799875438213,
+      "p95_ms": 0.25494399666786194,
+      "share_of_layer_sum": 0.0035848888007628593
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_87",
+      "calls": 8,
+      "median_ms": 0.2536640018224716,
+      "mean_ms": 0.3148680031299591,
+      "p95_ms": 0.25884801149368286,
+      "share_of_layer_sum": 0.0035833067076970386
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_33",
+      "calls": 8,
+      "median_ms": 0.25361600518226624,
+      "mean_ms": 0.2552359998226166,
+      "p95_ms": 0.25887998938560486,
+      "share_of_layer_sum": 0.0035826286978826415
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_213",
+      "calls": 8,
+      "median_ms": 0.25331199169158936,
+      "mean_ms": 0.3334279954433441,
+      "p95_ms": 0.2579199969768524,
+      "share_of_layer_sum": 0.003578334144565868
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_123",
+      "calls": 8,
+      "median_ms": 0.25329600274562836,
+      "mean_ms": 0.3304000049829483,
+      "p95_ms": 0.258976012468338,
+      "share_of_layer_sum": 0.0035781082816255237
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_168",
+      "calls": 8,
+      "median_ms": 0.25275200605392456,
+      "mean_ms": 0.33016400039196014,
+      "p95_ms": 0.258976012468338,
+      "share_of_layer_sum": 0.0035704236792367646
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_186",
+      "calls": 8,
+      "median_ms": 0.2524000108242035,
+      "mean_ms": 0.3316759951412678,
+      "p95_ms": 0.25887998938560486,
+      "share_of_layer_sum": 0.003565451326602276
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_231",
+      "calls": 8,
+      "median_ms": 0.25222399830818176,
+      "mean_ms": 0.3159879967570305,
+      "p95_ms": 0.2685759961605072,
+      "share_of_layer_sum": 0.003562964939788349
+    },
+    {
+      "name": "/tower/embeddings/patch_embeddings/projection/Conv_myl0_2",
+      "calls": 8,
+      "median_ms": 0.1385279968380928,
+      "mean_ms": 0.14777999930083752,
+      "p95_ms": 0.1542080044746399,
+      "share_of_layer_sum": 0.001956873252441916
+    },
+    {
+      "name": "/tower/encoder/layer.29/attention/output/dense/MatMul_myl0_268",
+      "calls": 8,
+      "median_ms": 0.13251199573278427,
+      "mean_ms": 0.3027479965239763,
+      "p95_ms": 0.7244799733161926,
+      "share_of_layer_sum": 0.0018718900582981454
+    },
+    {
+      "name": "/tower/encoder/layer.24/attention/output/dense/MatMul_myl0_223",
+      "calls": 8,
+      "median_ms": 0.1316640004515648,
+      "mean_ms": 0.13155199959874153,
+      "p95_ms": 0.1358720064163208,
+      "share_of_layer_sum": 0.0018599111130892946
+    },
+    {
+      "name": "/tower/encoder/layer.5/attention/output/dense/MatMul_myl0_52",
+      "calls": 8,
+      "median_ms": 0.13140799850225449,
+      "mean_ms": 0.20639599859714508,
+      "p95_ms": 0.1343040019273758,
+      "share_of_layer_sum": 0.0018562947800836002
+    },
+    {
+      "name": "/tower/encoder/layer.38/attention/output/dense/MatMul_myl0_349",
+      "calls": 8,
+      "median_ms": 0.1311199963092804,
+      "mean_ms": 0.28083199821412563,
+      "p95_ms": 0.7316799759864807,
+      "share_of_layer_sum": 0.001852226405452194
+    },
+    {
+      "name": "/tower/encoder/layer.19/attention/output/dense/MatMul_myl0_178",
+      "calls": 8,
+      "median_ms": 0.13099200278520584,
+      "mean_ms": 0.13105599954724312,
+      "p95_ms": 0.1350719928741455,
+      "share_of_layer_sum": 0.001850418344197688
+    },
+    {
+      "name": "/tower/encoder/layer.12/attention/output/dense/MatMul_myl0_115",
+      "calls": 8,
+      "median_ms": 0.13096000254154205,
+      "mean_ms": 0.19021199829876423,
+      "p95_ms": 0.13516800105571747,
+      "share_of_layer_sum": 0.0018499663025719764
+    },
+    {
+      "name": "/tower/encoder/layer.35/attention/output/dense/MatMul_myl0_322",
+      "calls": 8,
+      "median_ms": 0.13092800229787827,
+      "mean_ms": 0.1309760008007288,
+      "p95_ms": 0.13395200669765472,
+      "share_of_layer_sum": 0.0018495142609462646
+    },
+    {
+      "name": "/tower/encoder/layer.15/attention/output/dense/MatMul_myl0_142",
+      "calls": 8,
+      "median_ms": 0.13044799864292145,
+      "mean_ms": 0.12999599892646074,
+      "p95_ms": 0.133215993642807,
+      "share_of_layer_sum": 0.0018427336365605875
+    },
+    {
+      "name": "/tower/encoder/layer.33/attention/output/dense/MatMul_myl0_304",
+      "calls": 8,
+      "median_ms": 0.13036800175905228,
+      "mean_ms": 0.19968000054359436,
+      "p95_ms": 0.1351040005683899,
+      "share_of_layer_sum": 0.0018416035851204786
+    },
+    {
+      "name": "/tower/encoder/layer.14/attention/output/dense/MatMul_myl0_133",
+      "calls": 8,
+      "median_ms": 0.1303199976682663,
+      "mean_ms": 0.12975999899208546,
+      "p95_ms": 0.13177600502967834,
+      "share_of_layer_sum": 0.0018409254700577403
+    },
+    {
+      "name": "/tower/encoder/layer.31/attention/output/dense/MatMul_myl0_286",
+      "calls": 8,
+      "median_ms": 0.13019199669361115,
+      "mean_ms": 0.14983599819242954,
+      "p95_ms": 0.1377599984407425,
+      "share_of_layer_sum": 0.0018391173035548932
+    },
+    {
+      "name": "/tower/encoder/layer.8/attention/output/dense/MatMul_myl0_79",
+      "calls": 8,
+      "median_ms": 0.13015999644994736,
+      "mean_ms": 0.13011599890887737,
+      "p95_ms": 0.13196800649166107,
+      "share_of_layer_sum": 0.0018386652619291814
+    },
+    {
+      "name": "/tower/encoder/layer.28/attention/output/dense/MatMul_myl0_259",
+      "calls": 8,
+      "median_ms": 0.13009600341320038,
+      "mean_ms": 0.13078400306403637,
+      "p95_ms": 0.13398399949073792,
+      "share_of_layer_sum": 0.001837761283926099
+    },
+    {
+      "name": "/tower/encoder/layer.34/attention/output/dense/MatMul_myl0_313",
+      "calls": 8,
+      "median_ms": 0.1300479993224144,
+      "mean_ms": 0.13115200027823448,
+      "p95_ms": 0.13398399949073792,
+      "share_of_layer_sum": 0.0018370831688633608
+    },
+    {
+      "name": "/tower/encoder/layer.27/attention/output/dense/MatMul_myl0_250",
+      "calls": 8,
+      "median_ms": 0.12993600219488144,
+      "mean_ms": 0.13039600104093552,
+      "p95_ms": 0.13334399461746216,
+      "share_of_layer_sum": 0.00183550107579754
+    },
+    {
+      "name": "/tower/encoder/layer.0/attention/output/dense/MatMul_myl0_7",
+      "calls": 8,
+      "median_ms": 0.12987200170755386,
+      "mean_ms": 0.25972799956798553,
+      "p95_ms": 0.5545600056648254,
+      "share_of_layer_sum": 0.0018345969925461164
+    },
+    {
+      "name": "/tower/encoder/layer.37/attention/output/dense/MatMul_myl0_340",
+      "calls": 8,
+      "median_ms": 0.1297440007328987,
+      "mean_ms": 0.13076000101864338,
+      "p95_ms": 0.1337279975414276,
+      "share_of_layer_sum": 0.0018327888260432693
+    },
+    {
+      "name": "/tower/encoder/layer.26/attention/output/dense/MatMul_myl0_241",
+      "calls": 8,
+      "median_ms": 0.12971200048923492,
+      "mean_ms": 0.12995200045406818,
+      "p95_ms": 0.13497599959373474,
+      "share_of_layer_sum": 0.0018323367844175573
+    },
+    {
+      "name": "/tower/encoder/layer.9/attention/output/dense/MatMul_myl0_88",
+      "calls": 8,
+      "median_ms": 0.12961599975824356,
+      "mean_ms": 0.14886399917304516,
+      "p95_ms": 0.13603200018405914,
+      "share_of_layer_sum": 0.0018309806595404221
+    },
+    {
+      "name": "/tower/encoder/layer.17/attention/output/dense/MatMul_myl0_160",
+      "calls": 8,
+      "median_ms": 0.1295199990272522,
+      "mean_ms": 0.12954399921000004,
+      "p95_ms": 0.13177600502967834,
+      "share_of_layer_sum": 0.0018296245346632867
+    },
+    {
+      "name": "/tower/encoder/layer.2/attention/output/dense/MatMul_myl0_25",
+      "calls": 8,
+      "median_ms": 0.12944000214338303,
+      "mean_ms": 0.12983200326561928,
+      "p95_ms": 0.13363200426101685,
+      "share_of_layer_sum": 0.0018284944832231778
+    },
+    {
+      "name": "/tower/encoder/layer.1/attention/output/dense/MatMul_myl0_16",
+      "calls": 8,
+      "median_ms": 0.12940800189971924,
+      "mean_ms": 0.21040400303900242,
+      "p95_ms": 0.2881599962711334,
+      "share_of_layer_sum": 0.001828042441597466
+    },
+    {
+      "name": "/tower/encoder/layer.7/attention/output/dense/MatMul_myl0_70",
+      "calls": 8,
+      "median_ms": 0.12940800189971924,
+      "mean_ms": 0.12982800044119358,
+      "p95_ms": 0.13100799918174744,
+      "share_of_layer_sum": 0.001828042441597466
+    },
+    {
+      "name": "/tower/encoder/layer.39/attention/output/dense/MatMul_myl0_358",
+      "calls": 8,
+      "median_ms": 0.12940800189971924,
+      "mean_ms": 0.13031999953091145,
+      "p95_ms": 0.13104000687599182,
+      "share_of_layer_sum": 0.001828042441597466
+    },
+    {
+      "name": "/tower/encoder/layer.36/attention/output/dense/MatMul_myl0_331",
+      "calls": 8,
+      "median_ms": 0.12937600165605545,
+      "mean_ms": 0.20563199929893017,
+      "p95_ms": 0.1311360001564026,
+      "share_of_layer_sum": 0.001827590399971754
+    },
+    {
+      "name": "/tower/encoder/layer.4/attention/output/dense/MatMul_myl0_43",
+      "calls": 8,
+      "median_ms": 0.12929600477218628,
+      "mean_ms": 0.13014000095427036,
+      "p95_ms": 0.13152000308036804,
+      "share_of_layer_sum": 0.0018264603485316454
+    },
+    {
+      "name": "/tower/encoder/layer.22/attention/output/dense/MatMul_myl0_205",
+      "calls": 8,
+      "median_ms": 0.1292480006814003,
+      "mean_ms": 0.19630800001323223,
+      "p95_ms": 0.13551999628543854,
+      "share_of_layer_sum": 0.001825782233468907
+    },
+    {
+      "name": "/tower/encoder/layer.32/attention/output/dense/MatMul_myl0_295",
+      "calls": 8,
+      "median_ms": 0.1292480006814003,
+      "mean_ms": 0.14873599819839,
+      "p95_ms": 0.1297599971294403,
+      "share_of_layer_sum": 0.001825782233468907
+    },
+    {
+      "name": "/tower/encoder/layer.16/attention/output/dense/MatMul_myl0_151",
+      "calls": 8,
+      "median_ms": 0.12913599610328674,
+      "mean_ms": 0.1977479960769415,
+      "p95_ms": 0.1329279989004135,
+      "share_of_layer_sum": 0.001824200035154745
+    },
+    {
+      "name": "/tower/encoder/layer.21/attention/output/dense/MatMul_myl0_196",
+      "calls": 8,
+      "median_ms": 0.12913599610328674,
+      "mean_ms": 0.1301840003579855,
+      "p95_ms": 0.13500800728797913,
+      "share_of_layer_sum": 0.001824200035154745
+    },
+    {
+      "name": "/tower/encoder/layer.10/attention/output/dense/MatMul_myl0_97",
+      "calls": 8,
+      "median_ms": 0.1289440020918846,
+      "mean_ms": 0.18704800121486187,
+      "p95_ms": 0.13577599823474884,
+      "share_of_layer_sum": 0.0018214878906488154
+    },
+    {
+      "name": "/tower/encoder/layer.23/attention/output/dense/MatMul_myl0_214",
+      "calls": 8,
+      "median_ms": 0.12892800569534302,
+      "mean_ms": 0.1302840020507574,
+      "p95_ms": 0.13129599392414093,
+      "share_of_layer_sum": 0.0018212619224601302
+    },
+    {
+      "name": "/tower/encoder/layer.3/attention/output/dense/MatMul_myl0_34",
+      "calls": 8,
+      "median_ms": 0.12848000228405,
+      "mean_ms": 0.12902400270104408,
+      "p95_ms": 0.13065600395202637,
+      "share_of_layer_sum": 0.001814933339700165
+    },
+    {
+      "name": "/tower/encoder/layer.25/attention/output/dense/MatMul_myl0_232",
+      "calls": 8,
+      "median_ms": 0.128431998193264,
+      "mean_ms": 0.20603600330650806,
+      "p95_ms": 0.13766400516033173,
+      "share_of_layer_sum": 0.0018142552246374268
+    },
+    {
+      "name": "/tower/encoder/layer.30/attention/output/dense/MatMul_myl0_277",
+      "calls": 8,
+      "median_ms": 0.128431998193264,
+      "mean_ms": 0.13037200085818768,
+      "p95_ms": 0.1351040005683899,
+      "share_of_layer_sum": 0.0018142552246374268
+    },
+    {
+      "name": "/tower/encoder/layer.6/attention/output/dense/MatMul_myl0_61",
+      "calls": 8,
+      "median_ms": 0.12801599502563477,
+      "mean_ms": 0.12841999903321266,
+      "p95_ms": 0.12950399518013,
+      "share_of_layer_sum": 0.0018083786835031734
+    },
+    {
+      "name": "/tower/encoder/layer.11/attention/output/dense/MatMul_myl0_106",
+      "calls": 8,
+      "median_ms": 0.12771199643611908,
+      "mean_ms": 0.1282920017838478,
+      "p95_ms": 0.13104000687599182,
+      "share_of_layer_sum": 0.0018040843406830819
+    },
+    {
+      "name": "/tower/encoder/layer.20/attention/output/dense/MatMul_myl0_187",
+      "calls": 8,
+      "median_ms": 0.1273759976029396,
+      "mean_ms": 0.12859599851071835,
+      "p95_ms": 0.13075199723243713,
+      "share_of_layer_sum": 0.0017993379562372786
+    },
+    {
+      "name": "/tower/encoder/layer.13/attention/output/dense/MatMul_myl0_124",
+      "calls": 8,
+      "median_ms": 0.12727999687194824,
+      "mean_ms": 0.14772000163793564,
+      "p95_ms": 0.13104000687599182,
+      "share_of_layer_sum": 0.0017979818313601432
+    },
+    {
+      "name": "/tower/encoder/layer.18/attention/output/dense/MatMul_myl0_169",
+      "calls": 8,
+      "median_ms": 0.1271039992570877,
+      "mean_ms": 0.188163997605443,
+      "p95_ms": 0.13391999900341034,
+      "share_of_layer_sum": 0.001795495655042899
+    },
+    {
+      "name": "__myl_SiluMul_myl0_190",
+      "calls": 8,
+      "median_ms": 0.055776000022888184,
+      "mean_ms": 0.05735999997705221,
+      "p95_ms": 0.06022400036454201,
+      "share_of_layer_sum": 0.0007879025544602126
+    },
+    {
+      "name": "__myl_SiluMul_myl0_181",
+      "calls": 8,
+      "median_ms": 0.05567999929189682,
+      "mean_ms": 0.0608320003375411,
+      "p95_ms": 0.0639680027961731,
+      "share_of_layer_sum": 0.0007865464295830772
+    },
+    {
+      "name": "__myl_SiluMul_myl0_226",
+      "calls": 8,
+      "median_ms": 0.05532800033688545,
+      "mean_ms": 0.05846800049766898,
+      "p95_ms": 0.058240000158548355,
+      "share_of_layer_sum": 0.0007815740243244181
+    },
+    {
+      "name": "__myl_SiluMul_myl0_10",
+      "calls": 8,
+      "median_ms": 0.05526399984955788,
+      "mean_ms": 0.2012879946269095,
+      "p95_ms": 0.550495982170105,
+      "share_of_layer_sum": 0.0007806699410729945
+    },
+    {
+      "name": "__myl_SiluMul_myl0_262",
+      "calls": 8,
+      "median_ms": 0.055056000128388405,
+      "mean_ms": 0.13790399953722954,
+      "p95_ms": 0.08268799632787704,
+      "share_of_layer_sum": 0.0007777316968179531
+    },
+    {
+      "name": "__myl_SiluMul_myl0_19",
+      "calls": 8,
+      "median_ms": 0.05494399927556515,
+      "mean_ms": 0.131139999255538,
+      "p95_ms": 0.05817599967122078,
+      "share_of_layer_sum": 0.0007761495511279618
+    },
+    {
+      "name": "__myl_SiluMul_myl0_280",
+      "calls": 8,
+      "median_ms": 0.05488000065088272,
+      "mean_ms": 0.1338879973627627,
+      "p95_ms": 0.06163199990987778,
+      "share_of_layer_sum": 0.0007752454941886235
+    },
+    {
+      "name": "__myl_SiluMul_myl0_298",
+      "calls": 8,
+      "median_ms": 0.05484800040721893,
+      "mean_ms": 0.056120000313967466,
+      "p95_ms": 0.055904000997543335,
+      "share_of_layer_sum": 0.0007747934525629117
+    },
+    {
+      "name": "__myl_SiluMul_myl0_136",
+      "calls": 8,
+      "median_ms": 0.054816000163555145,
+      "mean_ms": 0.13267199788242579,
+      "p95_ms": 0.06425599753856659,
+      "share_of_layer_sum": 0.0007743414109372
+    },
+    {
+      "name": "__myl_SiluMul_myl0_253",
+      "calls": 8,
+      "median_ms": 0.054656000807881355,
+      "mean_ms": 0.05564400088042021,
+      "p95_ms": 0.060256000608205795,
+      "share_of_layer_sum": 0.0007720812291207263
+    },
+    {
+      "name": "__myl_SiluMul_myl0_343",
+      "calls": 8,
+      "median_ms": 0.05462400056421757,
+      "mean_ms": 0.05546399997547269,
+      "p95_ms": 0.05571199953556061,
+      "share_of_layer_sum": 0.0007716291874950144
+    },
+    {
+      "name": "__myl_SiluMul_myl0_271",
+      "calls": 8,
+      "median_ms": 0.05456000007688999,
+      "mean_ms": 0.05439999978989363,
+      "p95_ms": 0.05593600124120712,
+      "share_of_layer_sum": 0.0007707251042435909
+    },
+    {
+      "name": "__myl_SiluMul_myl0_244",
+      "calls": 8,
+      "median_ms": 0.05451200157403946,
+      "mean_ms": 0.05696400022134185,
+      "p95_ms": 0.05769599974155426,
+      "share_of_layer_sum": 0.0007700470681171085
+    },
+    {
+      "name": "__myl_SiluMul_myl0_352",
+      "calls": 8,
+      "median_ms": 0.054495999589562416,
+      "mean_ms": 0.0723159983754158,
+      "p95_ms": 0.08892799913883209,
+      "share_of_layer_sum": 0.0007698210209921673
+    },
+    {
+      "name": "__myl_SiluMul_myl0_289",
+      "calls": 8,
+      "median_ms": 0.05435200035572052,
+      "mean_ms": 0.056348000187426805,
+      "p95_ms": 0.05503999814391136,
+      "share_of_layer_sum": 0.0007677868599885495
+    },
+    {
+      "name": "__myl_SiluMul_myl0_163",
+      "calls": 8,
+      "median_ms": 0.05433599837124348,
+      "mean_ms": 0.05925200041383505,
+      "p95_ms": 0.05571199953556061,
+      "share_of_layer_sum": 0.0007675608128636083
+    },
+    {
+      "name": "__myl_SiluMul_myl0_73",
+      "calls": 8,
+      "median_ms": 0.054287999868392944,
+      "mean_ms": 0.11203200044110417,
+      "p95_ms": 0.07462400197982788,
+      "share_of_layer_sum": 0.0007668827767371259
+    },
+    {
+      "name": "__myl_SiluMul_myl0_28",
+      "calls": 8,
+      "median_ms": 0.05423999950289726,
+      "mean_ms": 0.056047999300062656,
+      "p95_ms": 0.059967998415231705,
+      "share_of_layer_sum": 0.0007662047142985582
+    },
+    {
+      "name": "__myl_SiluMul_myl0_118",
+      "calls": 8,
+      "median_ms": 0.054207999259233475,
+      "mean_ms": 0.11536799790337682,
+      "p95_ms": 0.06239999830722809,
+      "share_of_layer_sum": 0.0007657526726728464
+    },
+    {
+      "name": "__myl_SiluMul_myl0_334",
+      "calls": 8,
+      "median_ms": 0.054207999259233475,
+      "mean_ms": 0.05400000000372529,
+      "p95_ms": 0.055904000997543335,
+      "share_of_layer_sum": 0.0007657526726728464
+    },
+    {
+      "name": "__myl_SiluMul_myl0_55",
+      "calls": 8,
+      "median_ms": 0.0541439987719059,
+      "mean_ms": 0.05622399924322963,
+      "p95_ms": 0.05564799904823303,
+      "share_of_layer_sum": 0.0007648485894214227
+    },
+    {
+      "name": "__myl_SiluMul_myl0_37",
+      "calls": 8,
+      "median_ms": 0.054127998650074005,
+      "mean_ms": 0.10641200141981244,
+      "p95_ms": 0.05820799991488457,
+      "share_of_layer_sum": 0.0007646225686085669
+    },
+    {
+      "name": "__myl_SiluMul_myl0_46",
+      "calls": 8,
+      "median_ms": 0.054096000269055367,
+      "mean_ms": 0.05592400021851063,
+      "p95_ms": 0.05632000043988228,
+      "share_of_layer_sum": 0.0007641705532949404
+    },
+    {
+      "name": "__myl_SiluMul_myl0_100",
+      "calls": 8,
+      "median_ms": 0.05408000014722347,
+      "mean_ms": 0.05826399987563491,
+      "p95_ms": 0.06860800087451935,
+      "share_of_layer_sum": 0.0007639445324820845
+    },
+    {
+      "name": "__myl_SiluMul_myl0_109",
+      "calls": 8,
+      "median_ms": 0.054016001522541046,
+      "mean_ms": 0.05827599996700883,
+      "p95_ms": 0.056543998420238495,
+      "share_of_layer_sum": 0.0007630404755427462
+    },
+    {
+      "name": "__myl_SiluMul_myl0_172",
+      "calls": 8,
+      "median_ms": 0.054016001522541046,
+      "mean_ms": 0.13142400095239282,
+      "p95_ms": 0.056063998490571976,
+      "share_of_layer_sum": 0.0007630404755427462
+    },
+    {
+      "name": "__myl_SiluMul_myl0_145",
+      "calls": 8,
+      "median_ms": 0.05398400127887726,
+      "mean_ms": 0.05363200046122074,
+      "p95_ms": 0.056063998490571976,
+      "share_of_layer_sum": 0.0007625884339170344
+    },
+    {
+      "name": "__myl_SiluMul_myl0_316",
+      "calls": 8,
+      "median_ms": 0.053968001157045364,
+      "mean_ms": 0.05188799975439906,
+      "p95_ms": 0.05417599901556969,
+      "share_of_layer_sum": 0.0007623624131041785
+    },
+    {
+      "name": "__myl_SiluMul_myl0_64",
+      "calls": 8,
+      "median_ms": 0.053888000547885895,
+      "mean_ms": 0.054924000054597855,
+      "p95_ms": 0.057792000472545624,
+      "share_of_layer_sum": 0.0007612323090398991
+    },
+    {
+      "name": "__myl_SiluMul_myl0_361",
+      "calls": 8,
+      "median_ms": 0.053888000547885895,
+      "mean_ms": 0.05354000022634864,
+      "p95_ms": 0.054368000477552414,
+      "share_of_layer_sum": 0.0007612323090398991
+    },
+    {
+      "name": "__myl_SiluMul_myl0_307",
+      "calls": 8,
+      "median_ms": 0.05385600030422211,
+      "mean_ms": 0.13316399790346622,
+      "p95_ms": 0.06864000111818314,
+      "share_of_layer_sum": 0.0007607802674141872
+    },
+    {
+      "name": "__myl_SiluMul_myl0_325",
+      "calls": 8,
+      "median_ms": 0.05374399945139885,
+      "mean_ms": 0.05281999986618757,
+      "p95_ms": 0.054336000233888626,
+      "share_of_layer_sum": 0.0007591981217241959
+    },
+    {
+      "name": "__myl_SiluMul_myl0_154",
+      "calls": 8,
+      "median_ms": 0.053727999329566956,
+      "mean_ms": 0.05524799972772598,
+      "p95_ms": 0.05766399949789047,
+      "share_of_layer_sum": 0.0007589721009113401
+    },
+    {
+      "name": "__myl_SiluMul_myl0_208",
+      "calls": 8,
+      "median_ms": 0.05371199920773506,
+      "mean_ms": 0.05340000009164214,
+      "p95_ms": 0.054048001766204834,
+      "share_of_layer_sum": 0.0007587460800984842
+    },
+    {
+      "name": "__myl_SiluMul_myl0_82",
+      "calls": 8,
+      "median_ms": 0.05363200046122074,
+      "mean_ms": 0.054588000290095806,
+      "p95_ms": 0.05571199953556061,
+      "share_of_layer_sum": 0.00075761600234629
+    },
+    {
+      "name": "__myl_SiluMul_myl0_91",
+      "calls": 8,
+      "median_ms": 0.053567999973893166,
+      "mean_ms": 0.12349599972367287,
+      "p95_ms": 0.07046400010585785,
+      "share_of_layer_sum": 0.0007567119190948664
+    },
+    {
+      "name": "__myl_SiluMul_myl0_217",
+      "calls": 8,
+      "median_ms": 0.05345600098371506,
+      "mean_ms": 0.056712000630795956,
+      "p95_ms": 0.06233600154519081,
+      "share_of_layer_sum": 0.0007551297997169604
+    },
+    {
+      "name": "__myl_SiluMul_myl0_199",
+      "calls": 8,
+      "median_ms": 0.05321599915623665,
+      "mean_ms": 0.0539679997600615,
+      "p95_ms": 0.055743999779224396,
+      "share_of_layer_sum": 0.0007517394875241218
+    },
+    {
+      "name": "__myl_SiluMul_myl0_235",
+      "calls": 8,
+      "median_ms": 0.05305599980056286,
+      "mean_ms": 0.052936000283807516,
+      "p95_ms": 0.05452800169587135,
+      "share_of_layer_sum": 0.0007494793057076483
+    },
+    {
+      "name": "__myl_SiluMul_myl0_127",
+      "calls": 8,
+      "median_ms": 0.052271999418735504,
+      "mean_ms": 0.05229600006714463,
+      "p95_ms": 0.05350400134921074,
+      "share_of_layer_sum": 0.0007384043648139651
+    },
+    {
+      "name": "__myl_ConcMove_myl0_1",
+      "calls": 8,
+      "median_ms": 0.03969600051641464,
+      "mean_ms": 0.03528800024650991,
+      "p95_ms": 0.04320000112056732,
+      "share_of_layer_sum": 0.0005607533741376647
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_48",
+      "calls": 8,
+      "median_ms": 0.030063999816775322,
+      "mean_ms": 0.10937600280158222,
+      "p95_ms": 0.14000000059604645,
+      "share_of_layer_sum": 0.00042468987096974073
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_53",
+      "calls": 8,
+      "median_ms": 0.0279359994456172,
+      "mean_ms": 0.13803200121037662,
+      "p95_ms": 0.18691200017929077,
+      "share_of_layer_sum": 0.00039462932651263135
+    },
+    {
+      "name": "__myl_PowCastReshTranMulReshMove_myl0_5",
+      "calls": 8,
+      "median_ms": 0.024911999702453613,
+      "mean_ms": 0.026836000150069594,
+      "p95_ms": 0.025728000327944756,
+      "share_of_layer_sum": 0.00035191172178393286
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_318",
+      "calls": 8,
+      "median_ms": 0.02470399998128414,
+      "mean_ms": 0.02609599963761866,
+      "p95_ms": 0.03161599859595299,
+      "share_of_layer_sum": 0.00034897347752889146
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_12",
+      "calls": 8,
+      "median_ms": 0.023440000601112843,
+      "mean_ms": 0.024344000034034252,
+      "p95_ms": 0.027295999228954315,
+      "share_of_layer_sum": 0.00033111797802974467
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_255",
+      "calls": 8,
+      "median_ms": 0.02340799942612648,
+      "mean_ms": 0.02375999977812171,
+      "p95_ms": 0.024800000712275505,
+      "share_of_layer_sum": 0.0003306659232479902
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_291",
+      "calls": 8,
+      "median_ms": 0.023280000314116478,
+      "mean_ms": 0.023763999808579683,
+      "p95_ms": 0.025087999179959297,
+      "share_of_layer_sum": 0.0003288577830572283
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_39",
+      "calls": 8,
+      "median_ms": 0.023279999382793903,
+      "mean_ms": 0.023467999882996082,
+      "p95_ms": 0.02470399998128414,
+      "share_of_layer_sum": 0.00032885776990118566
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_57",
+      "calls": 8,
+      "median_ms": 0.023231999948620796,
+      "mean_ms": 0.023927999893203378,
+      "p95_ms": 0.026623999699950218,
+      "share_of_layer_sum": 0.0003281797206186606
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_237",
+      "calls": 8,
+      "median_ms": 0.023231999948620796,
+      "mean_ms": 0.02488400018773973,
+      "p95_ms": 0.023711999878287315,
+      "share_of_layer_sum": 0.0003281797206186606
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_30",
+      "calls": 8,
+      "median_ms": 0.023200000636279583,
+      "mean_ms": 0.024471999844536185,
+      "p95_ms": 0.027168000116944313,
+      "share_of_layer_sum": 0.0003277276921489915
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_93",
+      "calls": 8,
+      "median_ms": 0.023168000392615795,
+      "mean_ms": 0.024807999841868877,
+      "p95_ms": 0.024639999493956566,
+      "share_of_layer_sum": 0.0003272756505232797
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_246",
+      "calls": 8,
+      "median_ms": 0.023168000392615795,
+      "mean_ms": 0.02310399990528822,
+      "p95_ms": 0.023423999547958374,
+      "share_of_layer_sum": 0.0003272756505232797
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_264",
+      "calls": 8,
+      "median_ms": 0.023151999339461327,
+      "mean_ms": 0.025396000128239393,
+      "p95_ms": 0.0315839983522892,
+      "share_of_layer_sum": 0.00032704961655438116
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_147",
+      "calls": 8,
+      "median_ms": 0.02310399990528822,
+      "mean_ms": 0.024123999755829573,
+      "p95_ms": 0.027327999472618103,
+      "share_of_layer_sum": 0.0003263715672718561
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_273",
+      "calls": 8,
+      "median_ms": 0.02310399990528822,
+      "mean_ms": 0.02330400003120303,
+      "p95_ms": 0.024000000208616257,
+      "share_of_layer_sum": 0.0003263715672718561
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_75",
+      "calls": 8,
+      "median_ms": 0.0230880007147789,
+      "mean_ms": 0.02359200012870133,
+      "p95_ms": 0.023903999477624893,
+      "share_of_layer_sum": 0.00032614555961504285
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_129",
+      "calls": 8,
+      "median_ms": 0.023072000592947006,
+      "mean_ms": 0.022739999927580357,
+      "p95_ms": 0.023391999304294586,
+      "share_of_layer_sum": 0.000325919538802187
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_21",
+      "calls": 8,
+      "median_ms": 0.02302399929612875,
+      "mean_ms": 0.09109199629165232,
+      "p95_ms": 0.02348800003528595,
+      "share_of_layer_sum": 0.0003252414632075766
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_300",
+      "calls": 8,
+      "median_ms": 0.02300800010561943,
+      "mean_ms": 0.024256000062450767,
+      "p95_ms": 0.024927999824285507,
+      "share_of_layer_sum": 0.00032501545555076335
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_111",
+      "calls": 8,
+      "median_ms": 0.022991999983787537,
+      "mean_ms": 0.024483999935910106,
+      "p95_ms": 0.023455999791622162,
+      "share_of_layer_sum": 0.0003247894347379075
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_336",
+      "calls": 8,
+      "median_ms": 0.022991999983787537,
+      "mean_ms": 0.023076000157743692,
+      "p95_ms": 0.02348800003528595,
+      "share_of_layer_sum": 0.0003247894347379075
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_165",
+      "calls": 8,
+      "median_ms": 0.02295999974012375,
+      "mean_ms": 0.02303999988362193,
+      "p95_ms": 0.023391999304294586,
+      "share_of_layer_sum": 0.0003243373931121957
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_201",
+      "calls": 8,
+      "median_ms": 0.02294400054961443,
+      "mean_ms": 0.02440000046044588,
+      "p95_ms": 0.023104000836610794,
+      "share_of_layer_sum": 0.00032411138545538243
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_219",
+      "calls": 8,
+      "median_ms": 0.022928000427782536,
+      "mean_ms": 0.024387999903410673,
+      "p95_ms": 0.025439999997615814,
+      "share_of_layer_sum": 0.0003238853646425265
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_228",
+      "calls": 8,
+      "median_ms": 0.022895999252796173,
+      "mean_ms": 0.022831999929621816,
+      "p95_ms": 0.023360000923275948,
+      "share_of_layer_sum": 0.00032343330986077206
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_84",
+      "calls": 8,
+      "median_ms": 0.022880000062286854,
+      "mean_ms": 0.023151999805122614,
+      "p95_ms": 0.023391999304294586,
+      "share_of_layer_sum": 0.00032320730220395885
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_174",
+      "calls": 8,
+      "median_ms": 0.02286399994045496,
+      "mean_ms": 0.022459999890998006,
+      "p95_ms": 0.023391999304294586,
+      "share_of_layer_sum": 0.0003229812813911029
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_327",
+      "calls": 8,
+      "median_ms": 0.02286399994045496,
+      "mean_ms": 0.02321600029245019,
+      "p95_ms": 0.023423999547958374,
+      "share_of_layer_sum": 0.0003229812813911029
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_102",
+      "calls": 8,
+      "median_ms": 0.022847999818623066,
+      "mean_ms": 0.024151999969035387,
+      "p95_ms": 0.027168000116944313,
+      "share_of_layer_sum": 0.000322755260578247
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_354",
+      "calls": 8,
+      "median_ms": 0.02280000038444996,
+      "mean_ms": 0.023899999912828207,
+      "p95_ms": 0.023391999304294586,
+      "share_of_layer_sum": 0.000322077211295722
+    },
+    {
+      "name": "__myl_TranConcAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_3",
+      "calls": 8,
+      "median_ms": 0.022784000262618065,
+      "mean_ms": 0.02290799980983138,
+      "p95_ms": 0.02300800010561943,
+      "share_of_layer_sum": 0.0003218511904828661
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_120",
+      "calls": 8,
+      "median_ms": 0.022784000262618065,
+      "mean_ms": 0.022496000165119767,
+      "p95_ms": 0.02319999970495701,
+      "share_of_layer_sum": 0.0003218511904828661
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_210",
+      "calls": 8,
+      "median_ms": 0.022784000262618065,
+      "mean_ms": 0.023628000169992447,
+      "p95_ms": 0.023455999791622162,
+      "share_of_layer_sum": 0.0003218511904828661
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_138",
+      "calls": 8,
+      "median_ms": 0.02276800014078617,
+      "mean_ms": 0.10272800293751061,
+      "p95_ms": 0.023296000435948372,
+      "share_of_layer_sum": 0.0003216251696700102
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_8",
+      "calls": 8,
+      "median_ms": 0.022752000018954277,
+      "mean_ms": 0.02290000021457672,
+      "p95_ms": 0.022943999618291855,
+      "share_of_layer_sum": 0.0003213991488571543
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_183",
+      "calls": 8,
+      "median_ms": 0.022752000018954277,
+      "mean_ms": 0.023539999732747674,
+      "p95_ms": 0.02505600079894066,
+      "share_of_layer_sum": 0.0003213991488571543
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_309",
+      "calls": 8,
+      "median_ms": 0.022752000018954277,
+      "mean_ms": 0.023784000193700194,
+      "p95_ms": 0.024671999737620354,
+      "share_of_layer_sum": 0.0003213991488571543
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_345",
+      "calls": 8,
+      "median_ms": 0.022752000018954277,
+      "mean_ms": 0.023375999880954623,
+      "p95_ms": 0.02316799946129322,
+      "share_of_layer_sum": 0.0003213991488571543
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_66",
+      "calls": 8,
+      "median_ms": 0.022735999897122383,
+      "mean_ms": 0.02302399999462068,
+      "p95_ms": 0.022975999861955643,
+      "share_of_layer_sum": 0.00032117312804429837
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_192",
+      "calls": 8,
+      "median_ms": 0.022735999897122383,
+      "mean_ms": 0.023795999819412827,
+      "p95_ms": 0.022943999618291855,
+      "share_of_layer_sum": 0.00032117312804429837
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_156",
+      "calls": 8,
+      "median_ms": 0.022688000462949276,
+      "mean_ms": 0.022256000200286508,
+      "p95_ms": 0.022816000506281853,
+      "share_of_layer_sum": 0.0003204950787617734
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_282",
+      "calls": 8,
+      "median_ms": 0.022463999688625336,
+      "mean_ms": 0.0223599998280406,
+      "p95_ms": 0.023264000192284584,
+      "share_of_layer_sum": 0.0003173308005378334
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_152",
+      "calls": 8,
+      "median_ms": 0.022016000002622604,
+      "mean_ms": 0.022176000056788325,
+      "p95_ms": 0.02332800067961216,
+      "share_of_layer_sum": 0.00031100227040203887
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_251",
+      "calls": 8,
+      "median_ms": 0.021712000481784344,
+      "mean_ms": 0.021836000261828303,
+      "p95_ms": 0.023104000836610794,
+      "share_of_layer_sum": 0.00030670791442590476
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_116",
+      "calls": 8,
+      "median_ms": 0.021551999263465405,
+      "mean_ms": 0.02283999975770712,
+      "p95_ms": 0.026784000918269157,
+      "share_of_layer_sum": 0.00030444770629734576
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_224",
+      "calls": 8,
+      "median_ms": 0.02137599978595972,
+      "mean_ms": 0.10156399640254676,
+      "p95_ms": 0.028960000723600388,
+      "share_of_layer_sum": 0.0003019615036680162
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_350",
+      "calls": 8,
+      "median_ms": 0.021200000308454037,
+      "mean_ms": 0.02270799968391657,
+      "p95_ms": 0.027135999873280525,
+      "share_of_layer_sum": 0.0002994753010386866
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_26",
+      "calls": 8,
+      "median_ms": 0.021184000186622143,
+      "mean_ms": 0.03837999911047518,
+      "p95_ms": 0.021407999098300934,
+      "share_of_layer_sum": 0.00029924928022583073
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_170",
+      "calls": 8,
+      "median_ms": 0.021184000186622143,
+      "mean_ms": 0.10129600297659636,
+      "p95_ms": 0.029664000496268272,
+      "share_of_layer_sum": 0.00029924928022583073
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_134",
+      "calls": 8,
+      "median_ms": 0.021183999255299568,
+      "mean_ms": 0.10018000169657171,
+      "p95_ms": 0.023072000592947006,
+      "share_of_layer_sum": 0.00029924926706978807
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_206",
+      "calls": 8,
+      "median_ms": 0.021183999255299568,
+      "mean_ms": 0.022551999893039465,
+      "p95_ms": 0.022624000906944275,
+      "share_of_layer_sum": 0.00029924926706978807
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_296",
+      "calls": 8,
+      "median_ms": 0.021151999942958355,
+      "mean_ms": 0.021299999672919512,
+      "p95_ms": 0.021695999428629875,
+      "share_of_layer_sum": 0.00029879723860011894
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_71",
+      "calls": 8,
+      "median_ms": 0.02113599982112646,
+      "mean_ms": 0.02143200021237135,
+      "p95_ms": 0.0225600004196167,
+      "share_of_layer_sum": 0.000298571217787263
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_125",
+      "calls": 8,
+      "median_ms": 0.02113599982112646,
+      "mean_ms": 0.021051999647170305,
+      "p95_ms": 0.021407999098300934,
+      "share_of_layer_sum": 0.000298571217787263
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_305",
+      "calls": 8,
+      "median_ms": 0.021103999577462673,
+      "mean_ms": 0.02143999980762601,
+      "p95_ms": 0.02300800010561943,
+      "share_of_layer_sum": 0.00029811917616155123
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_332",
+      "calls": 8,
+      "median_ms": 0.021023999899625778,
+      "mean_ms": 0.0225079997908324,
+      "p95_ms": 0.021407999098300934,
+      "share_of_layer_sum": 0.0002969890852533144
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_62",
+      "calls": 8,
+      "median_ms": 0.021007999777793884,
+      "mean_ms": 0.021203999873250723,
+      "p95_ms": 0.021344000473618507,
+      "share_of_layer_sum": 0.00029676306444045847
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_363",
+      "calls": 8,
+      "median_ms": 0.021007999777793884,
+      "mean_ms": 0.0210359999909997,
+      "p95_ms": 0.021056000143289566,
+      "share_of_layer_sum": 0.00029676306444045847
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_89",
+      "calls": 8,
+      "median_ms": 0.02099199965596199,
+      "mean_ms": 0.02115199971012771,
+      "p95_ms": 0.021407999098300934,
+      "share_of_layer_sum": 0.0002965370436276026
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_44",
+      "calls": 8,
+      "median_ms": 0.020975999534130096,
+      "mean_ms": 0.021019999403506517,
+      "p95_ms": 0.021407999098300934,
+      "share_of_layer_sum": 0.0002963110228147467
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_233",
+      "calls": 8,
+      "median_ms": 0.0208959998562932,
+      "mean_ms": 0.08524000202305615,
+      "p95_ms": 0.02953599952161312,
+      "share_of_layer_sum": 0.00029518093190650984
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_107",
+      "calls": 8,
+      "median_ms": 0.020879999734461308,
+      "mean_ms": 0.021327999886125326,
+      "p95_ms": 0.02131200022995472,
+      "share_of_layer_sum": 0.00029495491109365397
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_161",
+      "calls": 8,
+      "median_ms": 0.020863999612629414,
+      "mean_ms": 0.021095999516546726,
+      "p95_ms": 0.021407999098300934,
+      "share_of_layer_sum": 0.00029472889028079804
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_188",
+      "calls": 8,
+      "median_ms": 0.020863999612629414,
+      "mean_ms": 0.10000800108537078,
+      "p95_ms": 0.021407999098300934,
+      "share_of_layer_sum": 0.00029472889028079804
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_314",
+      "calls": 8,
+      "median_ms": 0.020816000178456306,
+      "mean_ms": 0.020939999958500266,
+      "p95_ms": 0.02143999934196472,
+      "share_of_layer_sum": 0.000294050840998273
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_287",
+      "calls": 8,
+      "median_ms": 0.020800000056624413,
+      "mean_ms": 0.02106399997137487,
+      "p95_ms": 0.021376000717282295,
+      "share_of_layer_sum": 0.0002938248201854171
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_323",
+      "calls": 8,
+      "median_ms": 0.020767999812960625,
+      "mean_ms": 0.02085599978454411,
+      "p95_ms": 0.021183999255299568,
+      "share_of_layer_sum": 0.00029337277855970534
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_242",
+      "calls": 8,
+      "median_ms": 0.020735999569296837,
+      "mean_ms": 0.021531999576836824,
+      "p95_ms": 0.02099199965596199,
+      "share_of_layer_sum": 0.00029292073693399354
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_341",
+      "calls": 8,
+      "median_ms": 0.020735999569296837,
+      "mean_ms": 0.020995999919250607,
+      "p95_ms": 0.02112000063061714,
+      "share_of_layer_sum": 0.00029292073693399354
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_143",
+      "calls": 8,
+      "median_ms": 0.020719999447464943,
+      "mean_ms": 0.020771999610587955,
+      "p95_ms": 0.02099199965596199,
+      "share_of_layer_sum": 0.0002926947161211376
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_278",
+      "calls": 8,
+      "median_ms": 0.020719999447464943,
+      "mean_ms": 0.02158799977041781,
+      "p95_ms": 0.021503999829292297,
+      "share_of_layer_sum": 0.0002926947161211376
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_359",
+      "calls": 8,
+      "median_ms": 0.020719999447464943,
+      "mean_ms": 0.020747999660670757,
+      "p95_ms": 0.02131200022995472,
+      "share_of_layer_sum": 0.0002926947161211376
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_215",
+      "calls": 8,
+      "median_ms": 0.02070399932563305,
+      "mean_ms": 0.021215999964624643,
+      "p95_ms": 0.021344000473618507,
+      "share_of_layer_sum": 0.0002924686953082817
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_260",
+      "calls": 8,
+      "median_ms": 0.02070399932563305,
+      "mean_ms": 0.02120399964042008,
+      "p95_ms": 0.02115200087428093,
+      "share_of_layer_sum": 0.0002924686953082817
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_98",
+      "calls": 8,
+      "median_ms": 0.02068800013512373,
+      "mean_ms": 0.04109600046649575,
+      "p95_ms": 0.029184000566601753,
+      "share_of_layer_sum": 0.0002922426876514685
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_269",
+      "calls": 8,
+      "median_ms": 0.020687999203801155,
+      "mean_ms": 0.022831999696791172,
+      "p95_ms": 0.029472000896930695,
+      "share_of_layer_sum": 0.00029224267449542583
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_35",
+      "calls": 8,
+      "median_ms": 0.020672000013291836,
+      "mean_ms": 0.02066399995237589,
+      "p95_ms": 0.021088000386953354,
+      "share_of_layer_sum": 0.00029201666683861257
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_179",
+      "calls": 8,
+      "median_ms": 0.020672000013291836,
+      "mean_ms": 0.020819999976083636,
+      "p95_ms": 0.02112000063061714,
+      "share_of_layer_sum": 0.00029201666683861257
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_197",
+      "calls": 8,
+      "median_ms": 0.020672000013291836,
+      "mean_ms": 0.02056399965658784,
+      "p95_ms": 0.020735999569296837,
+      "share_of_layer_sum": 0.00029201666683861257
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_80",
+      "calls": 8,
+      "median_ms": 0.02067199908196926,
+      "mean_ms": 0.02140399976633489,
+      "p95_ms": 0.022752000018954277,
+      "share_of_layer_sum": 0.0002920166536825699
+    },
+    {
+      "name": "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_17",
+      "calls": 8,
+      "median_ms": 0.02059200033545494,
+      "mean_ms": 0.021395999938249588,
+      "p95_ms": 0.021183999255299568,
+      "share_of_layer_sum": 0.00029088657593037573
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_356",
+      "calls": 8,
+      "median_ms": 0.011056000366806984,
+      "mean_ms": 0.01295199990272522,
+      "p95_ms": 0.014495999552309513,
+      "share_of_layer_sum": 0.00015617919763958715
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_140",
+      "calls": 8,
+      "median_ms": 0.011039999779313803,
+      "mean_ms": 0.012371999793685973,
+      "p95_ms": 0.014911999925971031,
+      "share_of_layer_sum": 0.00015595317024870992
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_41",
+      "calls": 8,
+      "median_ms": 0.011024000123143196,
+      "mean_ms": 0.011663999990560114,
+      "p95_ms": 0.013344000093638897,
+      "share_of_layer_sum": 0.00015572715601387533
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_185",
+      "calls": 8,
+      "median_ms": 0.011024000123143196,
+      "mean_ms": 0.012160000042058527,
+      "p95_ms": 0.012575999833643436,
+      "share_of_layer_sum": 0.00015572715601387533
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_257",
+      "calls": 8,
+      "median_ms": 0.010960000101476908,
+      "mean_ms": 0.011512000113725662,
+      "p95_ms": 0.011103999800980091,
+      "share_of_layer_sum": 0.00015482307934047308
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_347",
+      "calls": 8,
+      "median_ms": 0.01095999963581562,
+      "mean_ms": 0.013383999932557344,
+      "p95_ms": 0.019648000597953796,
+      "share_of_layer_sum": 0.00015482307276245175
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_266",
+      "calls": 8,
+      "median_ms": 0.01092799985781312,
+      "mean_ms": 0.013171999948099256,
+      "p95_ms": 0.017152000218629837,
+      "share_of_layer_sum": 0.00015437103771476126
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_221",
+      "calls": 8,
+      "median_ms": 0.010912000201642513,
+      "mean_ms": 0.013072000117972493,
+      "p95_ms": 0.017152000218629837,
+      "share_of_layer_sum": 0.0001541450234799267
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_113",
+      "calls": 8,
+      "median_ms": 0.010863999836146832,
+      "mean_ms": 0.012008000165224075,
+      "p95_ms": 0.012512000277638435,
+      "share_of_layer_sum": 0.000153466961041359
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_275",
+      "calls": 8,
+      "median_ms": 0.010863999836146832,
+      "mean_ms": 0.011640000040642917,
+      "p95_ms": 0.01235199999064207,
+      "share_of_layer_sum": 0.000153466961041359
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_293",
+      "calls": 8,
+      "median_ms": 0.010847999714314938,
+      "mean_ms": 0.011555999866686761,
+      "p95_ms": 0.01283199992030859,
+      "share_of_layer_sum": 0.00015324094022850312
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_311",
+      "calls": 8,
+      "median_ms": 0.010832000058144331,
+      "mean_ms": 0.013615999836474657,
+      "p95_ms": 0.021407999098300934,
+      "share_of_layer_sum": 0.00015301492599366853
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_149",
+      "calls": 8,
+      "median_ms": 0.010815999936312437,
+      "mean_ms": 0.013043999904766679,
+      "p95_ms": 0.019007999449968338,
+      "share_of_layer_sum": 0.00015278890518081263
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_284",
+      "calls": 8,
+      "median_ms": 0.010799999814480543,
+      "mean_ms": 0.010799999930895865,
+      "p95_ms": 0.01104000024497509,
+      "share_of_layer_sum": 0.00015256288436795674
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_50",
+      "calls": 8,
+      "median_ms": 0.010768000036478043,
+      "mean_ms": 0.0804080021334812,
+      "p95_ms": 0.01696000061929226,
+      "share_of_layer_sum": 0.00015211084932026628
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_77",
+      "calls": 8,
+      "median_ms": 0.010735999792814255,
+      "mean_ms": 0.010688000009395182,
+      "p95_ms": 0.010847999714314938,
+      "share_of_layer_sum": 0.00015165880769455446
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_23",
+      "calls": 8,
+      "median_ms": 0.010720000136643648,
+      "mean_ms": 0.011632000096142292,
+      "p95_ms": 0.013504000380635262,
+      "share_of_layer_sum": 0.0001514327934597199
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_239",
+      "calls": 8,
+      "median_ms": 0.010720000136643648,
+      "mean_ms": 0.011660000076517463,
+      "p95_ms": 0.01119999960064888,
+      "share_of_layer_sum": 0.0001514327934597199
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_95",
+      "calls": 8,
+      "median_ms": 0.010704000014811754,
+      "mean_ms": 0.011475999839603901,
+      "p95_ms": 0.01283199992030859,
+      "share_of_layer_sum": 0.000151206772646864
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_176",
+      "calls": 8,
+      "median_ms": 0.010688000358641148,
+      "mean_ms": 0.010344000183977187,
+      "p95_ms": 0.010975999757647514,
+      "share_of_layer_sum": 0.00015098075841202943
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_122",
+      "calls": 8,
+      "median_ms": 0.010672000236809254,
+      "mean_ms": 0.010595999890938401,
+      "p95_ms": 0.01071999967098236,
+      "share_of_layer_sum": 0.00015075473759917354
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_329",
+      "calls": 8,
+      "median_ms": 0.01065600011497736,
+      "mean_ms": 0.010948000126518309,
+      "p95_ms": 0.011136000044643879,
+      "share_of_layer_sum": 0.00015052871678631762
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_68",
+      "calls": 8,
+      "median_ms": 0.010639999993145466,
+      "mean_ms": 0.011880000005476177,
+      "p95_ms": 0.011136000044643879,
+      "share_of_layer_sum": 0.00015030269597346172
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_167",
+      "calls": 8,
+      "median_ms": 0.010608000215142965,
+      "mean_ms": 0.010651999968104064,
+      "p95_ms": 0.010912000201642513,
+      "share_of_layer_sum": 0.00014985066092577126
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_302",
+      "calls": 8,
+      "median_ms": 0.010592000093311071,
+      "mean_ms": 0.012823999975807965,
+      "p95_ms": 0.01852799952030182,
+      "share_of_layer_sum": 0.00014962464011291537
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_203",
+      "calls": 8,
+      "median_ms": 0.010495999827980995,
+      "mean_ms": 0.011151999817229807,
+      "p95_ms": 0.010975999757647514,
+      "share_of_layer_sum": 0.0001482685218138013
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_212",
+      "calls": 8,
+      "median_ms": 0.010431999806314707,
+      "mean_ms": 0.011467999895103276,
+      "p95_ms": 0.010879999957978725,
+      "share_of_layer_sum": 0.00014736444514039902
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_14",
+      "calls": 8,
+      "median_ms": 0.0104160001501441,
+      "mean_ms": 0.011395999928936362,
+      "p95_ms": 0.011552000418305397,
+      "share_of_layer_sum": 0.00014713843090556446
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_158",
+      "calls": 8,
+      "median_ms": 0.010383999906480312,
+      "mean_ms": 0.010431999922730029,
+      "p95_ms": 0.010847999714314938,
+      "share_of_layer_sum": 0.00014668638927985267
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_59",
+      "calls": 8,
+      "median_ms": 0.010367999784648418,
+      "mean_ms": 0.010540000163018703,
+      "p95_ms": 0.011136000044643879,
+      "share_of_layer_sum": 0.00014646036846699677
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_86",
+      "calls": 8,
+      "median_ms": 0.010367999784648418,
+      "mean_ms": 0.010487999999895692,
+      "p95_ms": 0.010784000158309937,
+      "share_of_layer_sum": 0.00014646036846699677
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_248",
+      "calls": 8,
+      "median_ms": 0.010367999784648418,
+      "mean_ms": 0.010528000071644783,
+      "p95_ms": 0.010912000201642513,
+      "share_of_layer_sum": 0.00014646036846699677
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_194",
+      "calls": 8,
+      "median_ms": 0.010351999662816525,
+      "mean_ms": 0.010996000026352704,
+      "p95_ms": 0.012703999876976013,
+      "share_of_layer_sum": 0.00014623434765414085
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_32",
+      "calls": 8,
+      "median_ms": 0.010336000006645918,
+      "mean_ms": 0.010891999932937324,
+      "p95_ms": 0.012608000077307224,
+      "share_of_layer_sum": 0.00014600833341930629
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_131",
+      "calls": 8,
+      "median_ms": 0.01027199998497963,
+      "mean_ms": 0.010011999867856503,
+      "p95_ms": 0.01071999967098236,
+      "share_of_layer_sum": 0.00014510425674590404
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_320",
+      "calls": 8,
+      "median_ms": 0.009903999976813793,
+      "mean_ms": 0.011472000158391893,
+      "p95_ms": 0.012864000163972378,
+      "share_of_layer_sum": 0.00013990581751834632
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_338",
+      "calls": 8,
+      "median_ms": 0.00967999966815114,
+      "mean_ms": 0.00980799994431436,
+      "p95_ms": 0.010879999957978725,
+      "share_of_layer_sum": 0.0001367415458724277
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_230",
+      "calls": 8,
+      "median_ms": 0.009103999938815832,
+      "mean_ms": 0.009440000052563846,
+      "p95_ms": 0.01033599954098463,
+      "share_of_layer_sum": 0.00012860486238982862
+    },
+    {
+      "name": "__myl_TranMulReshMove_myl0_104",
+      "calls": 8,
+      "median_ms": 0.008911999873816967,
+      "mean_ms": 0.010808000108227134,
+      "p95_ms": 0.010304000228643417,
+      "share_of_layer_sum": 0.00012589263236962182
+    },
+    {
+      "name": "__mye60764_myl0_0",
+      "calls": 8,
+      "median_ms": 0.004560000030323863,
+      "mean_ms": 0.005956000066362321,
+      "p95_ms": 0.009824000298976898,
+      "share_of_layer_sum": 6.441544160134227e-05
+    },
+    {
+      "name": "__mye60766_myl0_364",
+      "calls": 8,
+      "median_ms": 0.0014720000326633453,
+      "mean_ms": 0.0014880000235280022,
+      "p95_ms": 0.0015360000543296337,
+      "share_of_layer_sum": 2.079375691023083e-05
+    }
+  ],
+  "engine_inspector": {
+    "Layers": [
+      "__mye60764_myl0_0",
+      "__myl_ConcMove_myl0_1",
+      "/tower/embeddings/patch_embeddings/projection/Conv_myl0_2",
+      "__myl_TranConcAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_3",
+      "/tower/encoder/layer.0/attention/attention/query/MatMul+/tower/encoder/layer.0/attention/attention/value/MatMul+/tower/encoder/layer.0/attention/attention/key/MatMul_myl0_4",
+      "__myl_PowCastReshTranMulReshMove_myl0_5",
+      "_gemm_mha_v2_myl0_6",
+      "/tower/encoder/layer.0/attention/output/dense/MatMul_myl0_7",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_8",
+      "__mye41786+__mye41774_myl0_9",
+      "__myl_SiluMul_myl0_10",
+      "/tower/encoder/layer.0/mlp/weights_out/MatMul_myl0_11",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_12",
+      "/tower/encoder/layer.1/attention/attention/query/MatMul+/tower/encoder/layer.1/attention/attention/value/MatMul+/tower/encoder/layer.1/attention/attention/key/MatMul_myl0_13",
+      "__myl_TranMulReshMove_myl0_14",
+      "_gemm_mha_v2_myl0_15",
+      "/tower/encoder/layer.1/attention/output/dense/MatMul_myl0_16",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_17",
+      "__mye41838+__mye41826_myl0_18",
+      "__myl_SiluMul_myl0_19",
+      "/tower/encoder/layer.1/mlp/weights_out/MatMul_myl0_20",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_21",
+      "/tower/encoder/layer.2/attention/attention/query/MatMul+/tower/encoder/layer.2/attention/attention/value/MatMul+/tower/encoder/layer.2/attention/attention/key/MatMul_myl0_22",
+      "__myl_TranMulReshMove_myl0_23",
+      "_gemm_mha_v2_myl0_24",
+      "/tower/encoder/layer.2/attention/output/dense/MatMul_myl0_25",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_26",
+      "__mye41890+__mye41878_myl0_27",
+      "__myl_SiluMul_myl0_28",
+      "/tower/encoder/layer.2/mlp/weights_out/MatMul_myl0_29",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_30",
+      "/tower/encoder/layer.3/attention/attention/query/MatMul+/tower/encoder/layer.3/attention/attention/value/MatMul+/tower/encoder/layer.3/attention/attention/key/MatMul_myl0_31",
+      "__myl_TranMulReshMove_myl0_32",
+      "_gemm_mha_v2_myl0_33",
+      "/tower/encoder/layer.3/attention/output/dense/MatMul_myl0_34",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_35",
+      "__mye41942+__mye41930_myl0_36",
+      "__myl_SiluMul_myl0_37",
+      "/tower/encoder/layer.3/mlp/weights_out/MatMul_myl0_38",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_39",
+      "/tower/encoder/layer.4/attention/attention/query/MatMul+/tower/encoder/layer.4/attention/attention/value/MatMul+/tower/encoder/layer.4/attention/attention/key/MatMul_myl0_40",
+      "__myl_TranMulReshMove_myl0_41",
+      "_gemm_mha_v2_myl0_42",
+      "/tower/encoder/layer.4/attention/output/dense/MatMul_myl0_43",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_44",
+      "__mye41994+__mye41982_myl0_45",
+      "__myl_SiluMul_myl0_46",
+      "/tower/encoder/layer.4/mlp/weights_out/MatMul_myl0_47",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_48",
+      "/tower/encoder/layer.5/attention/attention/query/MatMul+/tower/encoder/layer.5/attention/attention/value/MatMul+/tower/encoder/layer.5/attention/attention/key/MatMul_myl0_49",
+      "__myl_TranMulReshMove_myl0_50",
+      "_gemm_mha_v2_myl0_51",
+      "/tower/encoder/layer.5/attention/output/dense/MatMul_myl0_52",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_53",
+      "__mye42046+__mye42034_myl0_54",
+      "__myl_SiluMul_myl0_55",
+      "/tower/encoder/layer.5/mlp/weights_out/MatMul_myl0_56",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_57",
+      "/tower/encoder/layer.6/attention/attention/query/MatMul+/tower/encoder/layer.6/attention/attention/value/MatMul+/tower/encoder/layer.6/attention/attention/key/MatMul_myl0_58",
+      "__myl_TranMulReshMove_myl0_59",
+      "_gemm_mha_v2_myl0_60",
+      "/tower/encoder/layer.6/attention/output/dense/MatMul_myl0_61",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_62",
+      "__mye42098+__mye42086_myl0_63",
+      "__myl_SiluMul_myl0_64",
+      "/tower/encoder/layer.6/mlp/weights_out/MatMul_myl0_65",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_66",
+      "/tower/encoder/layer.7/attention/attention/query/MatMul+/tower/encoder/layer.7/attention/attention/value/MatMul+/tower/encoder/layer.7/attention/attention/key/MatMul_myl0_67",
+      "__myl_TranMulReshMove_myl0_68",
+      "_gemm_mha_v2_myl0_69",
+      "/tower/encoder/layer.7/attention/output/dense/MatMul_myl0_70",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_71",
+      "__mye42150+__mye42138_myl0_72",
+      "__myl_SiluMul_myl0_73",
+      "/tower/encoder/layer.7/mlp/weights_out/MatMul_myl0_74",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_75",
+      "/tower/encoder/layer.8/attention/attention/query/MatMul+/tower/encoder/layer.8/attention/attention/value/MatMul+/tower/encoder/layer.8/attention/attention/key/MatMul_myl0_76",
+      "__myl_TranMulReshMove_myl0_77",
+      "_gemm_mha_v2_myl0_78",
+      "/tower/encoder/layer.8/attention/output/dense/MatMul_myl0_79",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_80",
+      "__mye42202+__mye42190_myl0_81",
+      "__myl_SiluMul_myl0_82",
+      "/tower/encoder/layer.8/mlp/weights_out/MatMul_myl0_83",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_84",
+      "/tower/encoder/layer.9/attention/attention/query/MatMul+/tower/encoder/layer.9/attention/attention/value/MatMul+/tower/encoder/layer.9/attention/attention/key/MatMul_myl0_85",
+      "__myl_TranMulReshMove_myl0_86",
+      "_gemm_mha_v2_myl0_87",
+      "/tower/encoder/layer.9/attention/output/dense/MatMul_myl0_88",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_89",
+      "__mye42254+__mye42242_myl0_90",
+      "__myl_SiluMul_myl0_91",
+      "/tower/encoder/layer.9/mlp/weights_out/MatMul_myl0_92",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_93",
+      "/tower/encoder/layer.10/attention/attention/query/MatMul+/tower/encoder/layer.10/attention/attention/value/MatMul+/tower/encoder/layer.10/attention/attention/key/MatMul_myl0_94",
+      "__myl_TranMulReshMove_myl0_95",
+      "_gemm_mha_v2_myl0_96",
+      "/tower/encoder/layer.10/attention/output/dense/MatMul_myl0_97",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_98",
+      "__mye42306+__mye42294_myl0_99",
+      "__myl_SiluMul_myl0_100",
+      "/tower/encoder/layer.10/mlp/weights_out/MatMul_myl0_101",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_102",
+      "/tower/encoder/layer.11/attention/attention/query/MatMul+/tower/encoder/layer.11/attention/attention/value/MatMul+/tower/encoder/layer.11/attention/attention/key/MatMul_myl0_103",
+      "__myl_TranMulReshMove_myl0_104",
+      "_gemm_mha_v2_myl0_105",
+      "/tower/encoder/layer.11/attention/output/dense/MatMul_myl0_106",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_107",
+      "__mye42358+__mye42346_myl0_108",
+      "__myl_SiluMul_myl0_109",
+      "/tower/encoder/layer.11/mlp/weights_out/MatMul_myl0_110",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_111",
+      "/tower/encoder/layer.12/attention/attention/query/MatMul+/tower/encoder/layer.12/attention/attention/value/MatMul+/tower/encoder/layer.12/attention/attention/key/MatMul_myl0_112",
+      "__myl_TranMulReshMove_myl0_113",
+      "_gemm_mha_v2_myl0_114",
+      "/tower/encoder/layer.12/attention/output/dense/MatMul_myl0_115",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_116",
+      "__mye42410+__mye42398_myl0_117",
+      "__myl_SiluMul_myl0_118",
+      "/tower/encoder/layer.12/mlp/weights_out/MatMul_myl0_119",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_120",
+      "/tower/encoder/layer.13/attention/attention/query/MatMul+/tower/encoder/layer.13/attention/attention/value/MatMul+/tower/encoder/layer.13/attention/attention/key/MatMul_myl0_121",
+      "__myl_TranMulReshMove_myl0_122",
+      "_gemm_mha_v2_myl0_123",
+      "/tower/encoder/layer.13/attention/output/dense/MatMul_myl0_124",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_125",
+      "__mye42462+__mye42450_myl0_126",
+      "__myl_SiluMul_myl0_127",
+      "/tower/encoder/layer.13/mlp/weights_out/MatMul_myl0_128",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_129",
+      "/tower/encoder/layer.14/attention/attention/query/MatMul+/tower/encoder/layer.14/attention/attention/value/MatMul+/tower/encoder/layer.14/attention/attention/key/MatMul_myl0_130",
+      "__myl_TranMulReshMove_myl0_131",
+      "_gemm_mha_v2_myl0_132",
+      "/tower/encoder/layer.14/attention/output/dense/MatMul_myl0_133",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_134",
+      "__mye42514+__mye42502_myl0_135",
+      "__myl_SiluMul_myl0_136",
+      "/tower/encoder/layer.14/mlp/weights_out/MatMul_myl0_137",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_138",
+      "/tower/encoder/layer.15/attention/attention/query/MatMul+/tower/encoder/layer.15/attention/attention/value/MatMul+/tower/encoder/layer.15/attention/attention/key/MatMul_myl0_139",
+      "__myl_TranMulReshMove_myl0_140",
+      "_gemm_mha_v2_myl0_141",
+      "/tower/encoder/layer.15/attention/output/dense/MatMul_myl0_142",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_143",
+      "__mye42566+__mye42554_myl0_144",
+      "__myl_SiluMul_myl0_145",
+      "/tower/encoder/layer.15/mlp/weights_out/MatMul_myl0_146",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_147",
+      "/tower/encoder/layer.16/attention/attention/query/MatMul+/tower/encoder/layer.16/attention/attention/value/MatMul+/tower/encoder/layer.16/attention/attention/key/MatMul_myl0_148",
+      "__myl_TranMulReshMove_myl0_149",
+      "_gemm_mha_v2_myl0_150",
+      "/tower/encoder/layer.16/attention/output/dense/MatMul_myl0_151",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_152",
+      "__mye42618+__mye42606_myl0_153",
+      "__myl_SiluMul_myl0_154",
+      "/tower/encoder/layer.16/mlp/weights_out/MatMul_myl0_155",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_156",
+      "/tower/encoder/layer.17/attention/attention/query/MatMul+/tower/encoder/layer.17/attention/attention/value/MatMul+/tower/encoder/layer.17/attention/attention/key/MatMul_myl0_157",
+      "__myl_TranMulReshMove_myl0_158",
+      "_gemm_mha_v2_myl0_159",
+      "/tower/encoder/layer.17/attention/output/dense/MatMul_myl0_160",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_161",
+      "__mye42670+__mye42658_myl0_162",
+      "__myl_SiluMul_myl0_163",
+      "/tower/encoder/layer.17/mlp/weights_out/MatMul_myl0_164",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_165",
+      "/tower/encoder/layer.18/attention/attention/query/MatMul+/tower/encoder/layer.18/attention/attention/value/MatMul+/tower/encoder/layer.18/attention/attention/key/MatMul_myl0_166",
+      "__myl_TranMulReshMove_myl0_167",
+      "_gemm_mha_v2_myl0_168",
+      "/tower/encoder/layer.18/attention/output/dense/MatMul_myl0_169",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_170",
+      "__mye42722+__mye42710_myl0_171",
+      "__myl_SiluMul_myl0_172",
+      "/tower/encoder/layer.18/mlp/weights_out/MatMul_myl0_173",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_174",
+      "/tower/encoder/layer.19/attention/attention/query/MatMul+/tower/encoder/layer.19/attention/attention/value/MatMul+/tower/encoder/layer.19/attention/attention/key/MatMul_myl0_175",
+      "__myl_TranMulReshMove_myl0_176",
+      "_gemm_mha_v2_myl0_177",
+      "/tower/encoder/layer.19/attention/output/dense/MatMul_myl0_178",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_179",
+      "__mye42774+__mye42762_myl0_180",
+      "__myl_SiluMul_myl0_181",
+      "/tower/encoder/layer.19/mlp/weights_out/MatMul_myl0_182",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_183",
+      "/tower/encoder/layer.20/attention/attention/query/MatMul+/tower/encoder/layer.20/attention/attention/value/MatMul+/tower/encoder/layer.20/attention/attention/key/MatMul_myl0_184",
+      "__myl_TranMulReshMove_myl0_185",
+      "_gemm_mha_v2_myl0_186",
+      "/tower/encoder/layer.20/attention/output/dense/MatMul_myl0_187",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_188",
+      "__mye42826+__mye42814_myl0_189",
+      "__myl_SiluMul_myl0_190",
+      "/tower/encoder/layer.20/mlp/weights_out/MatMul_myl0_191",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_192",
+      "/tower/encoder/layer.21/attention/attention/query/MatMul+/tower/encoder/layer.21/attention/attention/value/MatMul+/tower/encoder/layer.21/attention/attention/key/MatMul_myl0_193",
+      "__myl_TranMulReshMove_myl0_194",
+      "_gemm_mha_v2_myl0_195",
+      "/tower/encoder/layer.21/attention/output/dense/MatMul_myl0_196",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_197",
+      "__mye42878+__mye42866_myl0_198",
+      "__myl_SiluMul_myl0_199",
+      "/tower/encoder/layer.21/mlp/weights_out/MatMul_myl0_200",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_201",
+      "/tower/encoder/layer.22/attention/attention/query/MatMul+/tower/encoder/layer.22/attention/attention/value/MatMul+/tower/encoder/layer.22/attention/attention/key/MatMul_myl0_202",
+      "__myl_TranMulReshMove_myl0_203",
+      "_gemm_mha_v2_myl0_204",
+      "/tower/encoder/layer.22/attention/output/dense/MatMul_myl0_205",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_206",
+      "__mye42930+__mye42918_myl0_207",
+      "__myl_SiluMul_myl0_208",
+      "/tower/encoder/layer.22/mlp/weights_out/MatMul_myl0_209",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_210",
+      "/tower/encoder/layer.23/attention/attention/query/MatMul+/tower/encoder/layer.23/attention/attention/value/MatMul+/tower/encoder/layer.23/attention/attention/key/MatMul_myl0_211",
+      "__myl_TranMulReshMove_myl0_212",
+      "_gemm_mha_v2_myl0_213",
+      "/tower/encoder/layer.23/attention/output/dense/MatMul_myl0_214",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_215",
+      "__mye42982+__mye42970_myl0_216",
+      "__myl_SiluMul_myl0_217",
+      "/tower/encoder/layer.23/mlp/weights_out/MatMul_myl0_218",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_219",
+      "/tower/encoder/layer.24/attention/attention/query/MatMul+/tower/encoder/layer.24/attention/attention/value/MatMul+/tower/encoder/layer.24/attention/attention/key/MatMul_myl0_220",
+      "__myl_TranMulReshMove_myl0_221",
+      "_gemm_mha_v2_myl0_222",
+      "/tower/encoder/layer.24/attention/output/dense/MatMul_myl0_223",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_224",
+      "__mye43034+__mye43022_myl0_225",
+      "__myl_SiluMul_myl0_226",
+      "/tower/encoder/layer.24/mlp/weights_out/MatMul_myl0_227",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_228",
+      "/tower/encoder/layer.25/attention/attention/query/MatMul+/tower/encoder/layer.25/attention/attention/value/MatMul+/tower/encoder/layer.25/attention/attention/key/MatMul_myl0_229",
+      "__myl_TranMulReshMove_myl0_230",
+      "_gemm_mha_v2_myl0_231",
+      "/tower/encoder/layer.25/attention/output/dense/MatMul_myl0_232",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_233",
+      "__mye43086+__mye43074_myl0_234",
+      "__myl_SiluMul_myl0_235",
+      "/tower/encoder/layer.25/mlp/weights_out/MatMul_myl0_236",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_237",
+      "/tower/encoder/layer.26/attention/attention/query/MatMul+/tower/encoder/layer.26/attention/attention/value/MatMul+/tower/encoder/layer.26/attention/attention/key/MatMul_myl0_238",
+      "__myl_TranMulReshMove_myl0_239",
+      "_gemm_mha_v2_myl0_240",
+      "/tower/encoder/layer.26/attention/output/dense/MatMul_myl0_241",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_242",
+      "__mye43138+__mye43126_myl0_243",
+      "__myl_SiluMul_myl0_244",
+      "/tower/encoder/layer.26/mlp/weights_out/MatMul_myl0_245",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_246",
+      "/tower/encoder/layer.27/attention/attention/query/MatMul+/tower/encoder/layer.27/attention/attention/value/MatMul+/tower/encoder/layer.27/attention/attention/key/MatMul_myl0_247",
+      "__myl_TranMulReshMove_myl0_248",
+      "_gemm_mha_v2_myl0_249",
+      "/tower/encoder/layer.27/attention/output/dense/MatMul_myl0_250",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_251",
+      "__mye43190+__mye43178_myl0_252",
+      "__myl_SiluMul_myl0_253",
+      "/tower/encoder/layer.27/mlp/weights_out/MatMul_myl0_254",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_255",
+      "/tower/encoder/layer.28/attention/attention/query/MatMul+/tower/encoder/layer.28/attention/attention/value/MatMul+/tower/encoder/layer.28/attention/attention/key/MatMul_myl0_256",
+      "__myl_TranMulReshMove_myl0_257",
+      "_gemm_mha_v2_myl0_258",
+      "/tower/encoder/layer.28/attention/output/dense/MatMul_myl0_259",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_260",
+      "__mye43242+__mye43230_myl0_261",
+      "__myl_SiluMul_myl0_262",
+      "/tower/encoder/layer.28/mlp/weights_out/MatMul_myl0_263",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_264",
+      "/tower/encoder/layer.29/attention/attention/query/MatMul+/tower/encoder/layer.29/attention/attention/value/MatMul+/tower/encoder/layer.29/attention/attention/key/MatMul_myl0_265",
+      "__myl_TranMulReshMove_myl0_266",
+      "_gemm_mha_v2_myl0_267",
+      "/tower/encoder/layer.29/attention/output/dense/MatMul_myl0_268",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_269",
+      "__mye43294+__mye43282_myl0_270",
+      "__myl_SiluMul_myl0_271",
+      "/tower/encoder/layer.29/mlp/weights_out/MatMul_myl0_272",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_273",
+      "/tower/encoder/layer.30/attention/attention/query/MatMul+/tower/encoder/layer.30/attention/attention/value/MatMul+/tower/encoder/layer.30/attention/attention/key/MatMul_myl0_274",
+      "__myl_TranMulReshMove_myl0_275",
+      "_gemm_mha_v2_myl0_276",
+      "/tower/encoder/layer.30/attention/output/dense/MatMul_myl0_277",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_278",
+      "__mye43346+__mye43334_myl0_279",
+      "__myl_SiluMul_myl0_280",
+      "/tower/encoder/layer.30/mlp/weights_out/MatMul_myl0_281",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_282",
+      "/tower/encoder/layer.31/attention/attention/query/MatMul+/tower/encoder/layer.31/attention/attention/value/MatMul+/tower/encoder/layer.31/attention/attention/key/MatMul_myl0_283",
+      "__myl_TranMulReshMove_myl0_284",
+      "_gemm_mha_v2_myl0_285",
+      "/tower/encoder/layer.31/attention/output/dense/MatMul_myl0_286",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_287",
+      "__mye43398+__mye43386_myl0_288",
+      "__myl_SiluMul_myl0_289",
+      "/tower/encoder/layer.31/mlp/weights_out/MatMul_myl0_290",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_291",
+      "/tower/encoder/layer.32/attention/attention/query/MatMul+/tower/encoder/layer.32/attention/attention/value/MatMul+/tower/encoder/layer.32/attention/attention/key/MatMul_myl0_292",
+      "__myl_TranMulReshMove_myl0_293",
+      "_gemm_mha_v2_myl0_294",
+      "/tower/encoder/layer.32/attention/output/dense/MatMul_myl0_295",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_296",
+      "__mye43450+__mye43438_myl0_297",
+      "__myl_SiluMul_myl0_298",
+      "/tower/encoder/layer.32/mlp/weights_out/MatMul_myl0_299",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_300",
+      "/tower/encoder/layer.33/attention/attention/query/MatMul+/tower/encoder/layer.33/attention/attention/value/MatMul+/tower/encoder/layer.33/attention/attention/key/MatMul_myl0_301",
+      "__myl_TranMulReshMove_myl0_302",
+      "_gemm_mha_v2_myl0_303",
+      "/tower/encoder/layer.33/attention/output/dense/MatMul_myl0_304",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_305",
+      "__mye43502+__mye43490_myl0_306",
+      "__myl_SiluMul_myl0_307",
+      "/tower/encoder/layer.33/mlp/weights_out/MatMul_myl0_308",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_309",
+      "/tower/encoder/layer.34/attention/attention/query/MatMul+/tower/encoder/layer.34/attention/attention/value/MatMul+/tower/encoder/layer.34/attention/attention/key/MatMul_myl0_310",
+      "__myl_TranMulReshMove_myl0_311",
+      "_gemm_mha_v2_myl0_312",
+      "/tower/encoder/layer.34/attention/output/dense/MatMul_myl0_313",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_314",
+      "__mye43554+__mye43542_myl0_315",
+      "__myl_SiluMul_myl0_316",
+      "/tower/encoder/layer.34/mlp/weights_out/MatMul_myl0_317",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_318",
+      "/tower/encoder/layer.35/attention/attention/query/MatMul+/tower/encoder/layer.35/attention/attention/value/MatMul+/tower/encoder/layer.35/attention/attention/key/MatMul_myl0_319",
+      "__myl_TranMulReshMove_myl0_320",
+      "_gemm_mha_v2_myl0_321",
+      "/tower/encoder/layer.35/attention/output/dense/MatMul_myl0_322",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_323",
+      "__mye43606+__mye43594_myl0_324",
+      "__myl_SiluMul_myl0_325",
+      "/tower/encoder/layer.35/mlp/weights_out/MatMul_myl0_326",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_327",
+      "/tower/encoder/layer.36/attention/attention/query/MatMul+/tower/encoder/layer.36/attention/attention/value/MatMul+/tower/encoder/layer.36/attention/attention/key/MatMul_myl0_328",
+      "__myl_TranMulReshMove_myl0_329",
+      "_gemm_mha_v2_myl0_330",
+      "/tower/encoder/layer.36/attention/output/dense/MatMul_myl0_331",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_332",
+      "__mye43658+__mye43646_myl0_333",
+      "__myl_SiluMul_myl0_334",
+      "/tower/encoder/layer.36/mlp/weights_out/MatMul_myl0_335",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_336",
+      "/tower/encoder/layer.37/attention/attention/query/MatMul+/tower/encoder/layer.37/attention/attention/value/MatMul+/tower/encoder/layer.37/attention/attention/key/MatMul_myl0_337",
+      "__myl_TranMulReshMove_myl0_338",
+      "_gemm_mha_v2_myl0_339",
+      "/tower/encoder/layer.37/attention/output/dense/MatMul_myl0_340",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_341",
+      "__mye43710+__mye43698_myl0_342",
+      "__myl_SiluMul_myl0_343",
+      "/tower/encoder/layer.37/mlp/weights_out/MatMul_myl0_344",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_345",
+      "/tower/encoder/layer.38/attention/attention/query/MatMul+/tower/encoder/layer.38/attention/attention/value/MatMul+/tower/encoder/layer.38/attention/attention/key/MatMul_myl0_346",
+      "__myl_TranMulReshMove_myl0_347",
+      "_gemm_mha_v2_myl0_348",
+      "/tower/encoder/layer.38/attention/output/dense/MatMul_myl0_349",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_350",
+      "__mye43762+__mye43750_myl0_351",
+      "__myl_SiluMul_myl0_352",
+      "/tower/encoder/layer.38/mlp/weights_out/MatMul_myl0_353",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_354",
+      "/tower/encoder/layer.39/attention/attention/query/MatMul+/tower/encoder/layer.39/attention/attention/value/MatMul+/tower/encoder/layer.39/attention/attention/key/MatMul_myl0_355",
+      "__myl_TranMulReshMove_myl0_356",
+      "_gemm_mha_v2_myl0_357",
+      "/tower/encoder/layer.39/attention/output/dense/MatMul_myl0_358",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_359",
+      "__mye43814+__mye43802_myl0_360",
+      "__myl_SiluMul_myl0_361",
+      "/tower/encoder/layer.39/mlp/weights_out/MatMul_myl0_362",
+      "__myl_MulAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_363",
+      "__mye60766_myl0_364"
+    ],
+    "I/O Tensors": [
+      {
+        "Name": "pixel_values",
+        "IOMode": "Input",
+        "DataType": "Half",
+        "Dimensions": [
+          1,
+          3,
+          518,
+          518
+        ],
+        "Location": "Device",
+        "IsShapeInferenceIO": false,
+        "ProfileInfo": [
+          {
+            "MinShape": [
+              1,
+              3,
+              518,
+              518
+            ],
+            "OptShape": [
+              1,
+              3,
+              518,
+              518
+            ],
+            "MaxShape": [
+              1,
+              3,
+              518,
+              518
+            ],
+            "Format": "Row major linear FP16 format (kLINEAR)"
+          }
+        ]
+      },
+      {
+        "Name": "last_hidden_state",
+        "IOMode": "Output",
+        "DataType": "Half",
+        "Dimensions": [
+          1,
+          1370,
+          1536
+        ],
+        "Location": "Device",
+        "IsShapeInferenceIO": false,
+        "ProfileInfo": [
+          {
+            "Format": "Row major linear FP16 format (kLINEAR)"
+          }
+        ]
+      }
+    ],
+    "Engine Metadata": {
+      "Multi-Device": "Disabled"
+    }
+  }
+}

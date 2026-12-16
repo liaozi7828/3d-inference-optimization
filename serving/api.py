@@ -26,11 +26,21 @@ OUTPUT = Path(os.environ.get("MESH_OUTPUT", "runs/service-assets"))
 
 @asynccontextmanager
 async def lifespan(app):
-    budget = MemoryBudget(limit_mib=int(os.environ.get("GPU_BUDGET_MIB", "5600")))
-    app.state.scheduler = Scheduler(budget, limit=int(os.environ.get("QUEUE_LIMIT", "8")))
+    variant = os.environ.get("MODEL_VARIANT", "baseline")
+    max_batch = int(os.environ.get("MAX_BATCH_SIZE", "1"))
+    if max_batch < 1:
+        raise ValueError("MAX_BATCH_SIZE must be positive")
+    if variant.startswith("trt") and max_batch != 1:
+        raise ValueError("TensorRT serving requires MAX_BATCH_SIZE=1 for its resident static engine")
+    wait_ms = float(os.environ.get("BATCH_WAIT_MS", "15"))
+    if not 0 <= wait_ms <= 1000:
+        raise ValueError("BATCH_WAIT_MS must be between 0 and 1000")
+    budget = MemoryBudget(limit_mib=int(os.environ.get("GPU_BUDGET_MIB", "5600")), max_batch=max_batch)
+    app.state.scheduler = Scheduler(budget, limit=int(os.environ.get("QUEUE_LIMIT", "8")), wait_s=wait_ms / 1000)
     loop = asyncio.get_running_loop()
     with ThreadPoolExecutor(max_workers=1) as executor:
-        worker = await loop.run_in_executor(executor, Worker, os.environ.get("MODEL_VARIANT", "baseline"), OUTPUT)
+        worker = await loop.run_in_executor(executor, Worker, variant, OUTPUT)
+        app.state.worker = worker
         task = asyncio.create_task(worker.run(app.state.scheduler, executor))
         try:
             yield

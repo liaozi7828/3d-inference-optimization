@@ -1,0 +1,750 @@
+{
+  "run_id": "991219c2-f42c-489c-a3f7-f78544575c56",
+  "pid": 1,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "device_total_mib": 8150,
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "image_sha256": "6d08caba0671ffee9a683c5b3ca101b272cec71d3eb9e93b6e8d2b65ddd417fc",
+  "settings": {
+    "steps": 6,
+    "resolution": 64,
+    "chunks": 4096,
+    "guidance": 5.0
+  },
+  "seed_start": 42,
+  "rows": [
+    {
+      "arm": "baseline",
+      "batch": 1,
+      "round": 0,
+      "wall_ms": 1445.2985620009713,
+      "assets_per_s": 0.6918985642769414,
+      "memory": {
+        "allocated_mib": 3915.74,
+        "reserved_mib": 4338.0,
+        "peak_allocated_mib": 4075.03,
+        "peak_reserved_mib": 4338.0,
+        "inactive_split_mib": 180.26,
+        "inactive_split_peak_mib": 245.85,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      },
+      "cuda_free_before_mib": 2560,
+      "cuda_free_after_mib": 2560,
+      "telemetry": {
+        "samples": 7,
+        "device_used_max_mib": 7332,
+        "gpu_active_median_pct": 98,
+        "memory_active_median_pct": 34,
+        "sm_clock_median_mhz": 990,
+        "temperature_max_c": 66
+      },
+      "watertight": 1,
+      "experiment": "graph",
+      "engine_calls": {
+        "dit": [
+          0,
+          0
+        ],
+        "encoder": [
+          0,
+          0
+        ],
+        "field": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "arm": "graph",
+      "batch": 1,
+      "round": 0,
+      "wall_ms": 1287.3459360016568,
+      "assets_per_s": 0.7767919811095073,
+      "memory": {
+        "allocated_mib": 3933.02,
+        "reserved_mib": 4544.0,
+        "peak_allocated_mib": 4023.54,
+        "peak_reserved_mib": 4544.0,
+        "inactive_split_mib": 200.98,
+        "inactive_split_peak_mib": 213.38,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      },
+      "cuda_free_before_mib": 2350,
+      "cuda_free_after_mib": 2350,
+      "telemetry": {
+        "samples": 7,
+        "device_used_max_mib": 7661,
+        "gpu_active_median_pct": 99,
+        "memory_active_median_pct": 29,
+        "sm_clock_median_mhz": 682,
+        "temperature_max_c": 67
+      },
+      "watertight": 1,
+      "experiment": "graph",
+      "engine_calls": {
+        "dit": [
+          0,
+          0
+        ],
+        "encoder": [
+          0,
+          0
+        ],
+        "field": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "arm": "graph",
+      "batch": 1,
+      "round": 1,
+      "wall_ms": 1190.034683999329,
+      "assets_per_s": 0.8403116425475241,
+      "memory": {
+        "allocated_mib": 3942.15,
+        "reserved_mib": 4566.0,
+        "peak_allocated_mib": 4032.66,
+        "peak_reserved_mib": 4566.0,
+        "inactive_split_mib": 213.85,
+        "inactive_split_peak_mib": 226.25,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      },
+      "cuda_free_before_mib": 2328,
+      "cuda_free_after_mib": 2328,
+      "telemetry": {
+        "samples": 6,
+        "device_used_max_mib": 7617,
+        "gpu_active_median_pct": 99.0,
+        "memory_active_median_pct": 28.5,
+        "sm_clock_median_mhz": 682.0,
+        "temperature_max_c": 68
+      },
+      "watertight": 1,
+      "experiment": "graph",
+      "engine_calls": {
+        "dit": [
+          0,
+          0
+        ],
+        "encoder": [
+          0,
+          0
+        ],
+        "field": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "arm": "baseline",
+      "batch": 1,
+      "round": 1,
+      "wall_ms": 1217.3078510004416,
+      "assets_per_s": 0.821484885009287,
+      "memory": {
+        "allocated_mib": 3933.99,
+        "reserved_mib": 4406.0,
+        "peak_allocated_mib": 4093.87,
+        "peak_reserved_mib": 4406.0,
+        "inactive_split_mib": 186.01,
+        "inactive_split_peak_mib": 234.25,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      },
+      "cuda_free_before_mib": 2488,
+      "cuda_free_after_mib": 2488,
+      "telemetry": {
+        "samples": 6,
+        "device_used_max_mib": 7196,
+        "gpu_active_median_pct": 98.0,
+        "memory_active_median_pct": 25.5,
+        "sm_clock_median_mhz": 682.0,
+        "temperature_max_c": 68
+      },
+      "watertight": 1,
+      "experiment": "graph",
+      "engine_calls": {
+        "dit": [
+          0,
+          0
+        ],
+        "encoder": [
+          0,
+          0
+        ],
+        "field": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "arm": "baseline",
+      "batch": 1,
+      "round": 2,
+      "wall_ms": 7547.537075999571,
+      "assets_per_s": 0.1324935525232333,
+      "memory": {
+        "allocated_mib": 3933.99,
+        "reserved_mib": 4406.0,
+        "peak_allocated_mib": 4093.87,
+        "peak_reserved_mib": 4406.0,
+        "inactive_split_mib": 186.01,
+        "inactive_split_peak_mib": 234.25,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      },
+      "cuda_free_before_mib": 2488,
+      "cuda_free_after_mib": 2488,
+      "telemetry": {
+        "samples": 37,
+        "device_used_max_mib": 7782,
+        "gpu_active_median_pct": 96,
+        "memory_active_median_pct": 5,
+        "sm_clock_median_mhz": 457,
+        "temperature_max_c": 68
+      },
+      "watertight": 1,
+      "experiment": "graph",
+      "engine_calls": {
+        "dit": [
+          0,
+          0
+        ],
+        "encoder": [
+          0,
+          0
+        ],
+        "field": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "arm": "graph",
+      "batch": 1,
+      "round": 2,
+      "wall_ms": 1435.2189330002147,
+      "assets_per_s": 0.6967578095625989,
+      "memory": {
+        "allocated_mib": 3951.27,
+        "reserved_mib": 4588.0,
+        "peak_allocated_mib": 4041.79,
+        "peak_reserved_mib": 4588.0,
+        "inactive_split_mib": 226.73,
+        "inactive_split_peak_mib": 239.13,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      },
+      "cuda_free_before_mib": 2306,
+      "cuda_free_after_mib": 2306,
+      "telemetry": {
+        "samples": 8,
+        "device_used_max_mib": 7433,
+        "gpu_active_median_pct": 99.0,
+        "memory_active_median_pct": 33.5,
+        "sm_clock_median_mhz": 723.5,
+        "temperature_max_c": 64
+      },
+      "watertight": 1,
+      "experiment": "graph",
+      "engine_calls": {
+        "dit": [
+          0,
+          0
+        ],
+        "encoder": [
+          0,
+          0
+        ],
+        "field": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "arm": "baseline",
+      "batch": 1,
+      "round": 0,
+      "wall_ms": 1439.6357079986046,
+      "assets_per_s": 0.6946201698415841,
+      "memory": {
+        "allocated_mib": 3943.12,
+        "reserved_mib": 4428.0,
+        "peak_allocated_mib": 4103.0,
+        "peak_reserved_mib": 4428.0,
+        "inactive_split_mib": 198.88,
+        "inactive_split_peak_mib": 247.12,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      },
+      "cuda_free_before_mib": 2466,
+      "cuda_free_after_mib": 2466,
+      "telemetry": {
+        "samples": 7,
+        "device_used_max_mib": 7273,
+        "gpu_active_median_pct": 99,
+        "memory_active_median_pct": 34,
+        "sm_clock_median_mhz": 682,
+        "temperature_max_c": 66
+      },
+      "watertight": 1,
+      "experiment": "trtfull",
+      "engine_calls": {
+        "dit": [
+          0,
+          0
+        ],
+        "encoder": [
+          0,
+          0
+        ],
+        "field": [
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "profile": {
+    "stages": {
+      "preprocess": {
+        "ms": 7.41,
+        "allocated_mib": 3869.84,
+        "reserved_mib": 4284.0,
+        "peak_allocated_mib": 3869.84,
+        "peak_reserved_mib": 4284.0,
+        "inactive_split_mib": 114.16,
+        "inactive_split_peak_mib": 114.16,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      },
+      "image_encoder": {
+        "ms": 244.56,
+        "allocated_mib": 3879.87,
+        "reserved_mib": 4284.0,
+        "peak_allocated_mib": 3941.33,
+        "peak_reserved_mib": 4284.0,
+        "inactive_split_mib": 104.13,
+        "inactive_split_peak_mib": 138.11,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      },
+      "diffusion_transformer": {
+        "ms": 1484.74,
+        "allocated_mib": 3880.37,
+        "reserved_mib": 4284.0,
+        "peak_allocated_mib": 4041.25,
+        "peak_reserved_mib": 4284.0,
+        "inactive_split_mib": 105.63,
+        "inactive_split_peak_mib": 165.52,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      },
+      "vae_decoder": {
+        "ms": 15.54,
+        "allocated_mib": 3881.37,
+        "reserved_mib": 4284.0,
+        "peak_allocated_mib": 3892.43,
+        "peak_reserved_mib": 4284.0,
+        "inactive_split_mib": 106.63,
+        "inactive_split_peak_mib": 106.63,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      },
+      "field_and_marching_cubes": {
+        "ms": 524.73,
+        "allocated_mib": 3883.37,
+        "reserved_mib": 4284.0,
+        "peak_allocated_mib": 3971.88,
+        "peak_reserved_mib": 4284.0,
+        "inactive_split_mib": 104.63,
+        "inactive_split_peak_mib": 138.63,
+        "alloc_retries_total": 0,
+        "oom_total": 0
+      }
+    },
+    "wall_ms": 2280.35,
+    "field_split_ms": {
+      "volume_decode": 513.7540089999675,
+      "surface_extraction": 6.570937001015409
+    },
+    "launch_proxy": {
+      "iterations": 2500,
+      "repeats": 3,
+      "empty_loop_us": 0.012,
+      "per_size_us": {
+        "1": 9.925,
+        "256": 10.384
+      }
+    },
+    "hotspots": {
+      "DINOv2 tower": {
+        "graph": {
+          "pairs_ms": [
+            {
+              "eager": 151.368644666339,
+              "replay": 152.41056033361625
+            },
+            {
+              "replay": 153.57740900011171,
+              "eager": 153.38032900035614
+            },
+            {
+              "eager": 156.78260599997884,
+              "replay": 153.34627466654638
+            },
+            {
+              "replay": 154.82808266642678,
+              "eager": 154.22451699972348
+            },
+            {
+              "eager": 155.37587666646382,
+              "replay": 153.13710866636634
+            },
+            {
+              "replay": 156.0106053329946,
+              "eager": 155.30694933295308
+            }
+          ],
+          "eager_ms": 154.7657331663383,
+          "replay_ms": 153.46184183332906,
+          "paired_speedup": 0.9974092212659385
+        },
+        "cupti": {
+          "kernels": 0,
+          "launch_calls": 0,
+          "launch_api_ms": 0.0,
+          "kernel_busy_ms": 0.0,
+          "profiled_wall_ms": 163.737016,
+          "top_kernels_total_us": []
+        },
+        "aten_calls": 1010,
+        "top_aten_spans": [
+          {
+            "op": "aten::linear",
+            "n": 240,
+            "ms": 115.50236822664738
+          },
+          {
+            "op": "aten::scaled_dot_product_attention",
+            "n": 40,
+            "ms": 21.493759989738464
+          },
+          {
+            "op": "aten::layer_norm",
+            "n": 81,
+            "ms": 2.886591950431466
+          }
+        ]
+      },
+      "DiT step": {
+        "graph_error": "Cannot copy between CPU and CUDA tensors during CUDA graph capture unless the CPU tensor is pinned. Please use tensor.pin_memory() or allocate the tensor with pin_memory=True.",
+        "cupti": {
+          "kernels": 0,
+          "launch_calls": 0,
+          "launch_api_ms": 0.0,
+          "kernel_busy_ms": 0.0,
+          "profiled_wall_ms": 158.027821,
+          "top_kernels_total_us": []
+        },
+        "aten_calls": 1392,
+        "top_aten_spans": [
+          {
+            "op": "aten::linear",
+            "n": 134,
+            "ms": 93.09680012520403
+          },
+          {
+            "op": "aten::scaled_dot_product_attention",
+            "n": 24,
+            "ms": 26.561695992946625
+          },
+          {
+            "op": "aten::gelu",
+            "n": 32,
+            "ms": 6.0478400234133005
+          },
+          {
+            "op": "aten::layer_norm",
+            "n": 49,
+            "ms": 1.5917760087177157
+          }
+        ]
+      },
+      "field decoder chunk": {
+        "graph": {
+          "pairs_ms": [
+            {
+              "eager": 5.178096666592562,
+              "replay": 4.566953333172326
+            },
+            {
+              "replay": 4.372498999752376,
+              "eager": 5.484610333345093
+            },
+            {
+              "eager": 4.500003333305358,
+              "replay": 4.440364333277103
+            },
+            {
+              "replay": 5.02641633283929,
+              "eager": 4.588313999799236
+            },
+            {
+              "eager": 4.519226333286497,
+              "replay": 4.860552666893152
+            },
+            {
+              "replay": 4.690113000227332,
+              "eager": 4.530237333407665
+            }
+          ],
+          "eager_ms": 4.55927566660345,
+          "replay_ms": 4.628533166699829,
+          "paired_speedup": 0.9896716490420245
+        },
+        "cupti": {
+          "kernels": 0,
+          "launch_calls": 0,
+          "launch_api_ms": 0.0,
+          "kernel_busy_ms": 0.0,
+          "profiled_wall_ms": 5.940344,
+          "top_kernels_total_us": []
+        },
+        "aten_calls": 32,
+        "top_aten_spans": [
+          {
+            "op": "aten::linear",
+            "n": 7,
+            "ms": 2.7715519834309816
+          },
+          {
+            "op": "aten::layer_norm",
+            "n": 6,
+            "ms": 0.5640639923512936
+          },
+          {
+            "op": "aten::scaled_dot_product_attention",
+            "n": 1,
+            "ms": 0.25644800066947937
+          },
+          {
+            "op": "aten::gelu",
+            "n": 1,
+            "ms": 0.17235200107097626
+          }
+        ]
+      }
+    }
+  },
+  "paired_stages": {
+    "graph-b1": {
+      "baseline": {
+        "preprocess": {
+          "ms": 9.97,
+          "allocated_mib": 3906.34,
+          "reserved_mib": 4338.0,
+          "peak_allocated_mib": 3906.34,
+          "peak_reserved_mib": 4338.0,
+          "inactive_split_mib": 165.66,
+          "inactive_split_peak_mib": 165.66,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "image_encoder": {
+          "ms": 154.47,
+          "allocated_mib": 3914.37,
+          "reserved_mib": 4338.0,
+          "peak_allocated_mib": 3977.83,
+          "peak_reserved_mib": 4338.0,
+          "inactive_split_mib": 177.63,
+          "inactive_split_peak_mib": 185.61,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "diffusion_transformer": {
+          "ms": 940.53,
+          "allocated_mib": 3914.74,
+          "reserved_mib": 4338.0,
+          "peak_allocated_mib": 4075.03,
+          "peak_reserved_mib": 4338.0,
+          "inactive_split_mib": 179.26,
+          "inactive_split_peak_mib": 245.85,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "vae_decoder": {
+          "ms": 12.28,
+          "allocated_mib": 3915.74,
+          "reserved_mib": 4338.0,
+          "peak_allocated_mib": 3926.8,
+          "peak_reserved_mib": 4338.0,
+          "inactive_split_mib": 180.26,
+          "inactive_split_peak_mib": 180.26,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "field_and_marching_cubes": {
+          "ms": 326.13,
+          "allocated_mib": 3915.74,
+          "reserved_mib": 4338.0,
+          "peak_allocated_mib": 4006.26,
+          "peak_reserved_mib": 4338.0,
+          "inactive_split_mib": 180.26,
+          "inactive_split_peak_mib": 190.25,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        }
+      },
+      "graph": {
+        "preprocess": {
+          "ms": 10.67,
+          "allocated_mib": 3923.74,
+          "reserved_mib": 4544.0,
+          "peak_allocated_mib": 3923.74,
+          "peak_reserved_mib": 4544.0,
+          "inactive_split_mib": 188.26,
+          "inactive_split_peak_mib": 188.26,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "image_encoder": {
+          "ms": 154.3,
+          "allocated_mib": 3931.77,
+          "reserved_mib": 4544.0,
+          "peak_allocated_mib": 3994.64,
+          "peak_reserved_mib": 4544.0,
+          "inactive_split_mib": 200.23,
+          "inactive_split_peak_mib": 213.38,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "diffusion_transformer": {
+          "ms": 738.59,
+          "allocated_mib": 3932.02,
+          "reserved_mib": 4544.0,
+          "peak_allocated_mib": 3932.33,
+          "peak_reserved_mib": 4544.0,
+          "inactive_split_mib": 199.98,
+          "inactive_split_peak_mib": 200.23,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "vae_decoder": {
+          "ms": 11.53,
+          "allocated_mib": 3933.02,
+          "reserved_mib": 4544.0,
+          "peak_allocated_mib": 3944.08,
+          "peak_reserved_mib": 4544.0,
+          "inactive_split_mib": 200.98,
+          "inactive_split_peak_mib": 200.98,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "field_and_marching_cubes": {
+          "ms": 276.59,
+          "allocated_mib": 3933.02,
+          "reserved_mib": 4544.0,
+          "peak_allocated_mib": 4023.54,
+          "peak_reserved_mib": 4544.0,
+          "inactive_split_mib": 200.98,
+          "inactive_split_peak_mib": 210.97,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        }
+      }
+    },
+    "trtfull-b1": {
+      "baseline": {
+        "preprocess": {
+          "ms": 7.79,
+          "allocated_mib": 3933.71,
+          "reserved_mib": 4428.0,
+          "peak_allocated_mib": 3933.71,
+          "peak_reserved_mib": 4428.0,
+          "inactive_split_mib": 204.29,
+          "inactive_split_peak_mib": 204.29,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "image_encoder": {
+          "ms": 153.37,
+          "allocated_mib": 3941.74,
+          "reserved_mib": 4428.0,
+          "peak_allocated_mib": 4005.2,
+          "peak_reserved_mib": 4428.0,
+          "inactive_split_mib": 196.26,
+          "inactive_split_peak_mib": 220.23,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "diffusion_transformer": {
+          "ms": 931.38,
+          "allocated_mib": 3942.12,
+          "reserved_mib": 4428.0,
+          "peak_allocated_mib": 4103.0,
+          "peak_reserved_mib": 4428.0,
+          "inactive_split_mib": 197.88,
+          "inactive_split_peak_mib": 247.12,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "vae_decoder": {
+          "ms": 12.12,
+          "allocated_mib": 3943.12,
+          "reserved_mib": 4428.0,
+          "peak_allocated_mib": 3954.18,
+          "peak_reserved_mib": 4428.0,
+          "inactive_split_mib": 198.88,
+          "inactive_split_peak_mib": 198.88,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        },
+        "field_and_marching_cubes": {
+          "ms": 329.34,
+          "allocated_mib": 3943.12,
+          "reserved_mib": 4428.0,
+          "peak_allocated_mib": 4033.63,
+          "peak_reserved_mib": 4428.0,
+          "inactive_split_mib": 198.88,
+          "inactive_split_peak_mib": 230.88,
+          "alloc_retries_total": 0,
+          "oom_total": 0
+        }
+      }
+    }
+  },
+  "pairs": {
+    "graph-b1": [
+      1.1226963332714566,
+      1.0229179597601779,
+      5.258805400665964
+    ]
+  },
+  "quality": {
+    "graph-b1": [
+      {
+        "normalized_symmetric_surface_distance": 0.0,
+        "surface_f_score_at_2pct": 1.0,
+        "candidate_watertight": true,
+        "candidate_faces": 24876,
+        "candidate_extent": [
+          1.7011781930923462,
+          1.9625602960586548,
+          1.1679851412773132
+        ]
+      }
+    ]
+  }
+}

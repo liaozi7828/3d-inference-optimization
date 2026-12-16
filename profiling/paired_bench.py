@@ -35,7 +35,7 @@ import torch
 from inference.pipeline import Generator, Settings, load_image, save_mesh
 from models.baseline import DEFAULTS, DTYPES, ROOT
 
-VARIANTS = ("baseline", "compile", "trt", "trtvol", "trtfull", "trtband")
+VARIANTS = ("baseline", "graph", "compile", "trt", "trtvol", "trtfull", "trtband")
 # Arms whose denoiser is a TensorRT engine: the torch DiT can be parked on the
 # CPU while they run. ``compile`` is deliberately absent: it wraps that module.
 ENGINE_ARMS = {"trt", "trtvol", "trtfull", "trtband"}
@@ -85,7 +85,7 @@ class Harness:
             "denoiser": self.pipe.model,
         }
 
-    def _write(self, slots, *, park_model=False):
+    def _write(self, slots, *, park_model=False, move=True):
         self.pipe.conditioner = slots["conditioner"]
         self.pipe.vae.geo_decoder = slots["geo_decoder"]
         self.pipe.vae.volume_decoder = slots["volume_decoder"]
@@ -100,7 +100,7 @@ class Harness:
         # ``park_model`` frees the 1.1 GB torch DiT while an engine arm runs: the
         # engine does not need it, only the baseline arm does. Without this a
         # paired baseline-vs-trtband run sits at 7.8 GB of 8 GB and crawls.
-        if self.pipe.low_memory:
+        if self.pipe.low_memory or not move:
             return
         for module in (self.pipe.conditioner, self.pipe.vae):
             if isinstance(module, torch.nn.Module):
@@ -143,11 +143,12 @@ class Harness:
         self._write(self.engine, park_model=name in ENGINE_ARMS)
 
     def release(self):
-        self._write(self.base)
-        # Drop the engine references; the TRT contexts free with them.
+        self._write(self.base, move=False)
+        # Free execution contexts before moving the eager weights back.
         self.engine = None
         gc.collect()
         torch.cuda.empty_cache()
+        self._write(self.base)
 
 
 def ratio_table(rows, names):

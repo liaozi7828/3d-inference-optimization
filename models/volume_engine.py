@@ -151,7 +151,7 @@ class GeoDecoderEngine(torch.nn.Module):
         serialized = builder.build_serialized_network(network, config)
         if serialized is None:
             raise RuntimeError("TensorRT 构建失败，见上方日志")
-        self.engine_path.write_bytes(bytes(serialized))
+        self.engine_path.write_bytes(serialized)
 
     def _load(self):
         trt = self.trt

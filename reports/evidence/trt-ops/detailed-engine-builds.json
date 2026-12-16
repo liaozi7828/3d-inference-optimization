@@ -1,0 +1,23 @@
+{
+  "dit-b1": {
+    "source": ".engine-cache/3d-dit/dit.onnx",
+    "plan": "runs/trt-detailed/dit-b1-detailed.engine",
+    "build_ms": 0.0,
+    "plan_bytes": 1124431268,
+    "profiling_verbosity": "DETAILED"
+  },
+  "encoder-b1": {
+    "source": ".engine-cache/3d-encoder/encoder-c3-h518-w518.onnx",
+    "plan": "runs/trt-detailed/encoder-b1-detailed.engine",
+    "build_ms": 41343.61,
+    "plan_bytes": 2278349948,
+    "profiling_verbosity": "DETAILED"
+  },
+  "field-b1": {
+    "source": ".engine-cache/3d-volume/volume-q4096_b1.onnx",
+    "plan": "runs/trt-detailed/field-b1-detailed.engine",
+    "build_ms": 20476.91,
+    "plan_bytes": 25845452,
+    "profiling_verbosity": "DETAILED"
+  }
+}

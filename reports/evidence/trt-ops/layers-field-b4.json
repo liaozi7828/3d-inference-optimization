@@ -1,0 +1,417 @@
+{
+  "engine": "field-b4",
+  "plan": ".engine-cache/3d-volume/volume-q4096_b4.fp16.engine",
+  "engine_bytes": 26035636,
+  "input_shapes": {
+    "queries": {
+      "shape": [
+        4,
+        4096,
+        3
+      ],
+      "dtype": "HALF"
+    },
+    "latents": {
+      "shape": [
+        4,
+        512,
+        1024
+      ],
+      "dtype": "HALF"
+    }
+  },
+  "warmup": 3,
+  "repeats": 8,
+  "profiler_report_count_per_repeat": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+  ],
+  "layer_sum_median_ms": 12.565615894040093,
+  "deserialize_ms": 355.53898799997796,
+  "layers": [
+    {
+      "name": "/decoder/cross_attn_decoder/mlp/c_proj/MatMul_myl0_27",
+      "calls": 8,
+      "median_ms": 2.7067359685897827,
+      "mean_ms": 2.845663994550705,
+      "p95_ms": 3.790560007095337,
+      "share_of_layer_sum": 0.2154081416632825
+    },
+    {
+      "name": "__myl_Fc_myl0_26",
+      "calls": 8,
+      "median_ms": 2.5692319869995117,
+      "mean_ms": 2.7495239973068237,
+      "p95_ms": 2.916735887527466,
+      "share_of_layer_sum": 0.20446526526551762
+    },
+    {
+      "name": "/decoder/cross_attn_decoder/attn/c_q/MatMul_myl0_8",
+      "calls": 8,
+      "median_ms": 1.1702879667282104,
+      "mean_ms": 1.1076119914650917,
+      "p95_ms": 1.3599679470062256,
+      "share_of_layer_sum": 0.09313415089214062
+    },
+    {
+      "name": "/decoder/cross_attn_decoder/attn/c_proj/MatMul_myl0_24",
+      "calls": 8,
+      "median_ms": 0.793999969959259,
+      "mean_ms": 0.8605719953775406,
+      "p95_ms": 1.1966400146484375,
+      "share_of_layer_sum": 0.06318830502656503
+    },
+    {
+      "name": "_gemm_mha_v2_myl0_23",
+      "calls": 8,
+      "median_ms": 0.7507520020008087,
+      "mean_ms": 1.0565560013055801,
+      "p95_ms": 1.9658880233764648,
+      "share_of_layer_sum": 0.05974653437854109
+    },
+    {
+      "name": "/decoder/cross_attn_decoder/attn/c_kv/MatMul_myl0_12",
+      "calls": 8,
+      "median_ms": 0.5935679972171783,
+      "mean_ms": 0.6746720001101494,
+      "p95_ms": 1.0266239643096924,
+      "share_of_layer_sum": 0.04723747743226095
+    },
+    {
+      "name": "__myl_SlicCastMeanSubMulMean_myl0_14",
+      "calls": 8,
+      "median_ms": 0.5631200075149536,
+      "mean_ms": 0.6666640117764473,
+      "p95_ms": 0.94377601146698,
+      "share_of_layer_sum": 0.04481435786860579
+    },
+    {
+      "name": "__myl_SlicTranReshMove_myl0_19",
+      "calls": 8,
+      "median_ms": 0.5383999943733215,
+      "mean_ms": 0.6486799977719784,
+      "p95_ms": 0.939903974533081,
+      "share_of_layer_sum": 0.04284708357420715
+    },
+    {
+      "name": "__myl_TranReshAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_25",
+      "calls": 8,
+      "median_ms": 0.48071999847888947,
+      "mean_ms": 0.5652879998087883,
+      "p95_ms": 0.9035519957542419,
+      "share_of_layer_sum": 0.03825677965430221
+    },
+    {
+      "name": "__myl_CastMeanSubMulMean_myl0_9",
+      "calls": 8,
+      "median_ms": 0.45555199682712555,
+      "mean_ms": 0.6493000015616417,
+      "p95_ms": 1.0205440521240234,
+      "share_of_layer_sum": 0.036253853425775584
+    },
+    {
+      "name": "__myl_ReshMove_myl0_16",
+      "calls": 8,
+      "median_ms": 0.4535039961338043,
+      "mean_ms": 0.6178480014204979,
+      "p95_ms": 1.0477440357208252,
+      "share_of_layer_sum": 0.036090868920233554
+    },
+    {
+      "name": "__myl_AddSqrtDivMulCastMulAddTranMulReshMove_myl0_10",
+      "calls": 8,
+      "median_ms": 0.4296160042285919,
+      "mean_ms": 0.5280239954590797,
+      "p95_ms": 0.8533759713172913,
+      "share_of_layer_sum": 0.03418980874883817
+    },
+    {
+      "name": "__myl_AddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_28",
+      "calls": 8,
+      "median_ms": 0.33404800295829773,
+      "mean_ms": 0.492064006626606,
+      "p95_ms": 0.8324800133705139,
+      "share_of_layer_sum": 0.026584292069339606
+    },
+    {
+      "name": "__myl_CastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_7",
+      "calls": 8,
+      "median_ms": 0.2454719990491867,
+      "mean_ms": 0.22523199953138828,
+      "p95_ms": 0.2494720071554184,
+      "share_of_layer_sum": 0.01953521427991562
+    },
+    {
+      "name": "/decoder/output_proj/MatMul_myl0_29",
+      "calls": 8,
+      "median_ms": 0.17692799866199493,
+      "mean_ms": 0.18212400190532207,
+      "p95_ms": 0.20412799715995789,
+      "share_of_layer_sum": 0.014080328425916026
+    },
+    {
+      "name": "/decoder/query_proj/MatMul_myl0_6",
+      "calls": 8,
+      "median_ms": 0.133200004696846,
+      "mean_ms": 0.13280000165104866,
+      "p95_ms": 0.14739200472831726,
+      "share_of_layer_sum": 0.01060035622766594
+    },
+    {
+      "name": "__myl_CastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_11",
+      "calls": 8,
+      "median_ms": 0.0679359994828701,
+      "mean_ms": 0.08718000072985888,
+      "p95_ms": 0.11497599631547928,
+      "share_of_layer_sum": 0.005406499773329244
+    },
+    {
+      "name": "__myl_AddSqrtDivMulCastMulAddTranMul_myl0_15",
+      "calls": 8,
+      "median_ms": 0.04312000051140785,
+      "mean_ms": 0.17608399782329798,
+      "p95_ms": 0.4398399889469147,
+      "share_of_layer_sum": 0.0034315867105137116
+    },
+    {
+      "name": "__myl_MoveReshMulReshCosSinConc_myl0_4",
+      "calls": 8,
+      "median_ms": 0.030671999789774418,
+      "mean_ms": 0.03533599991351366,
+      "p95_ms": 0.03961599990725517,
+      "share_of_layer_sum": 0.0024409467907038473
+    },
+    {
+      "name": "__myl_MoveConc_myl0_5",
+      "calls": 8,
+      "median_ms": 0.014671999961137772,
+      "mean_ms": 0.028544000000692904,
+      "p95_ms": 0.06467200070619583,
+      "share_of_layer_sum": 0.0011676307858572012
+    },
+    {
+      "name": "__mye2315_myl0_0",
+      "calls": 8,
+      "median_ms": 0.00791999977082014,
+      "mean_ms": 0.008659999875817448,
+      "p95_ms": 0.013663999736309052,
+      "share_of_layer_sum": 0.000630291410910994
+    },
+    {
+      "name": "__myl_AddReshTran_myl0_30",
+      "calls": 8,
+      "median_ms": 0.004720000084489584,
+      "mean_ms": 0.004660000035073608,
+      "p95_ms": 0.004767999984323978,
+      "share_of_layer_sum": 0.0003756282321766889
+    },
+    {
+      "name": "__mye2317_myl0_31",
+      "calls": 8,
+      "median_ms": 0.0014400000218302011,
+      "mean_ms": 0.001460000014049001,
+      "p95_ms": 0.0014720000326633453,
+      "share_of_layer_sum": 0.00011459844340086801
+    },
+    {
+      "name": "entry^bb^signal^1_myl0_1",
+      "calls": 8,
+      "median_ms": 0.0,
+      "mean_ms": 0.0,
+      "p95_ms": 0.0,
+      "share_of_layer_sum": 0.0
+    },
+    {
+      "name": "entry^bb^wait^2_myl0_2",
+      "calls": 8,
+      "median_ms": 0.0,
+      "mean_ms": 0.0,
+      "p95_ms": 0.0,
+      "share_of_layer_sum": 0.0
+    },
+    {
+      "name": "entry^bb^wait^1_myl0_3",
+      "calls": 8,
+      "median_ms": 0.0,
+      "mean_ms": 0.0,
+      "p95_ms": 0.0,
+      "share_of_layer_sum": 0.0
+    },
+    {
+      "name": "__mye2221_myl0_13",
+      "calls": 8,
+      "median_ms": 0.0,
+      "mean_ms": 0.0,
+      "p95_ms": 0.0,
+      "share_of_layer_sum": 0.0
+    },
+    {
+      "name": "__mye2225_myl0_17",
+      "calls": 8,
+      "median_ms": 0.0,
+      "mean_ms": 0.0,
+      "p95_ms": 0.0,
+      "share_of_layer_sum": 0.0
+    },
+    {
+      "name": "__mye2223_myl0_18",
+      "calls": 8,
+      "median_ms": 0.0,
+      "mean_ms": 0.0,
+      "p95_ms": 0.0,
+      "share_of_layer_sum": 0.0
+    },
+    {
+      "name": "__mye2229_myl0_20",
+      "calls": 8,
+      "median_ms": 0.0,
+      "mean_ms": 0.0,
+      "p95_ms": 0.0,
+      "share_of_layer_sum": 0.0
+    },
+    {
+      "name": "__mye2227_myl0_21",
+      "calls": 8,
+      "median_ms": 0.0,
+      "mean_ms": 0.0,
+      "p95_ms": 0.0,
+      "share_of_layer_sum": 0.0
+    },
+    {
+      "name": "__mye2231_myl0_22",
+      "calls": 8,
+      "median_ms": 0.0,
+      "mean_ms": 0.0,
+      "p95_ms": 0.0,
+      "share_of_layer_sum": 0.0
+    }
+  ],
+  "engine_inspector": {
+    "Layers": [
+      "__mye2315_myl0_0",
+      "entry^bb^signal^1_myl0_1",
+      "entry^bb^wait^2_myl0_2",
+      "entry^bb^wait^1_myl0_3",
+      "__myl_MoveReshMulReshCosSinConc_myl0_4",
+      "__myl_MoveConc_myl0_5",
+      "/decoder/query_proj/MatMul_myl0_6",
+      "__myl_CastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_7",
+      "/decoder/cross_attn_decoder/attn/c_q/MatMul_myl0_8",
+      "__myl_CastMeanSubMulMean_myl0_9",
+      "__myl_AddSqrtDivMulCastMulAddTranMulReshMove_myl0_10",
+      "__myl_CastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_11",
+      "/decoder/cross_attn_decoder/attn/c_kv/MatMul_myl0_12",
+      "__mye2221_myl0_13",
+      "__myl_SlicCastMeanSubMulMean_myl0_14",
+      "__myl_AddSqrtDivMulCastMulAddTranMul_myl0_15",
+      "__myl_ReshMove_myl0_16",
+      "__mye2225_myl0_17",
+      "__mye2223_myl0_18",
+      "__myl_SlicTranReshMove_myl0_19",
+      "__mye2229_myl0_20",
+      "__mye2227_myl0_21",
+      "__mye2231_myl0_22",
+      "_gemm_mha_v2_myl0_23",
+      "/decoder/cross_attn_decoder/attn/c_proj/MatMul_myl0_24",
+      "__myl_TranReshAddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_25",
+      "__myl_Fc_myl0_26",
+      "/decoder/cross_attn_decoder/mlp/c_proj/MatMul_myl0_27",
+      "__myl_AddCastMeanSubMulMeanAddSqrtDivMulCastMulAdd_myl0_28",
+      "/decoder/output_proj/MatMul_myl0_29",
+      "__myl_AddReshTran_myl0_30",
+      "__mye2317_myl0_31"
+    ],
+    "I/O Tensors": [
+      {
+        "Name": "queries",
+        "IOMode": "Input",
+        "DataType": "Half",
+        "Dimensions": [
+          4,
+          4096,
+          3
+        ],
+        "Location": "Device",
+        "IsShapeInferenceIO": false,
+        "ProfileInfo": [
+          {
+            "MinShape": [
+              4,
+              4096,
+              3
+            ],
+            "OptShape": [
+              4,
+              4096,
+              3
+            ],
+            "MaxShape": [
+              4,
+              4096,
+              3
+            ],
+            "Format": "Row major linear FP16 format (kLINEAR)"
+          }
+        ]
+      },
+      {
+        "Name": "latents",
+        "IOMode": "Input",
+        "DataType": "Half",
+        "Dimensions": [
+          4,
+          512,
+          1024
+        ],
+        "Location": "Device",
+        "IsShapeInferenceIO": false,
+        "ProfileInfo": [
+          {
+            "MinShape": [
+              4,
+              512,
+              1024
+            ],
+            "OptShape": [
+              4,
+              512,
+              1024
+            ],
+            "MaxShape": [
+              4,
+              512,
+              1024
+            ],
+            "Format": "Row major linear FP16 format (kLINEAR)"
+          }
+        ]
+      },
+      {
+        "Name": "occ",
+        "IOMode": "Output",
+        "DataType": "Half",
+        "Dimensions": [
+          4,
+          4096,
+          1
+        ],
+        "Location": "Device",
+        "IsShapeInferenceIO": false,
+        "ProfileInfo": [
+          {
+            "Format": "Row major linear FP16 format (kLINEAR)"
+          }
+        ]
+      }
+    ],
+    "Engine Metadata": {
+      "Multi-Device": "Disabled"
+    }
+  }
+}

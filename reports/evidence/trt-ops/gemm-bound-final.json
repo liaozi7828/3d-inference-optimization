@@ -1,0 +1,86 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "tensorrt": "11.4.0.106",
+  "scopes": {
+    "dit-single-linear2": {
+      "shape": {
+        "m": 3764,
+        "k": 5120,
+        "n": 1024,
+        "dtype": "float16",
+        "bias_epilogue": true
+      },
+      "eager_addmm_median_ms": 1.1550848007202148,
+      "cudagraph_addmm_median_ms": 1.1527199745178223,
+      "cudagraph_lower_bound_speedup_vs_engine": null,
+      "effective_tflops_graph": 34.239365598318415,
+      "samples": {
+        "eager_ms": [
+          1.1051712036132812,
+          1.1266271591186523,
+          1.1601408004760743,
+          1.1550848007202148,
+          1.1572575569152832,
+          1.159011173248291,
+          1.1539392471313477
+        ],
+        "graph_ms": [
+          1.0942751884460449,
+          1.0948512077331543,
+          1.1497183799743653,
+          1.1527199745178223,
+          1.1963583946228027,
+          1.1555007934570312,
+          1.153548812866211
+        ]
+      },
+      "engine_layer_name": "/single_blocks.4/linear2/MatMul_myl0_226",
+      "engine_tactic": "sm80_xmma_gemm_f16f16_f16f16_f16_tn_n_tilesize128x128x32_stage4_warpsize2x2x1_tensor16x8x16",
+      "engine_layer_before_ms": 0.6992320120334625,
+      "engine_layer_after_ms": 0.6928960084915161,
+      "engine_layer_paired_median_ms": 0.6960640102624893,
+      "trt_speedup_vs_same_shape_cublas_graph": 1.6560545546423606
+    },
+    "dit-double-qkv": {
+      "shape": {
+        "m": 1024,
+        "k": 1024,
+        "n": 3072,
+        "dtype": "float16",
+        "bias_epilogue": true
+      },
+      "eager_addmm_median_ms": 0.19288959503173828,
+      "cudagraph_addmm_median_ms": 0.18600959777832032,
+      "cudagraph_lower_bound_speedup_vs_engine": null,
+      "effective_tflops_graph": 34.635045830688185,
+      "samples": {
+        "eager_ms": [
+          0.19410879611968995,
+          0.18782080411911012,
+          0.18944319486618041,
+          0.19288959503173828,
+          0.18715519905090333,
+          0.2569472074508667,
+          0.21320960521697999
+        ],
+        "graph_ms": [
+          0.18472319841384888,
+          0.18602240085601807,
+          0.18559679985046387,
+          0.1855296015739441,
+          0.20812480449676513,
+          0.18600959777832032,
+          0.18628480434417724
+        ]
+      },
+      "engine_layer_name": "/double_blocks.0/qkv/MatMul_myl0_12",
+      "engine_tactic": "sm80_xmma_gemm_f16f16_f16f16_f16_nn_n_tilesize128x256x32_stage3_warpsize2x4x1_tensor16x8x16",
+      "engine_layer_before_ms": 0.1210240013897419,
+      "engine_layer_after_ms": 0.11720000207424164,
+      "engine_layer_paired_median_ms": 0.11911200173199177,
+      "trt_speedup_vs_same_shape_cublas_graph": 1.561636065833665
+    }
+  }
+}

@@ -1,0 +1,196 @@
+Loading FP16 model, pid 1
+2026-12-11 08:26:40,744 - hy3dgen.shapgen - INFO - Loading model from /project/.assets/weights/model.fp16.safetensors
+PointCrossAttentionEncoder INFO: pc_sharpedge_size is given, using pc_size=5120, pc_sharpedge_size=5120
+/usr/local/lib/python3.12/site-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+WARNING:2026-12-11 08:27:12 1:1 init.cpp:116] function cbapi->getCuptiStatus() failed with error CUPTI_ERROR_INVALID_DEVICE (2)
+WARNING:2026-12-11 08:27:12 1:1 init.cpp:117] CUPTI initialization failed - CUDA profiler activities will be missing
+INFO:2026-12-11 08:27:12 1:1 init.cpp:119] If you see CUPTI_ERROR_INSUFFICIENT_PRIVILEGES, refer to https://developer.nvidia.com/nvidia-development-tools-solutions-err-nvgpuctrperm-cupti
+profile DINOv2 tower 1.01896950357957 CUDA kernels 0
+profile DiT step 1.0185853226595025 CUDA kernels 0
+profile field decoder chunk 1.0925975574028004 CUDA kernels 0
+pair graph b=1 round=0 warming baseline
+baseline b= 1 round= 0   1421.3 ms 0.704 assets/s torch_peak=4084 device_peak=5575
+pair graph b=1 round=0 warming graph
+graph    b= 1 round= 0   1405.7 ms 0.711 assets/s torch_peak=4033 device_peak=5781
+pair graph b=1 round=1 warming graph
+graph    b= 1 round= 1   1397.9 ms 0.715 assets/s torch_peak=4042 device_peak=5803
+pair graph b=1 round=1 warming baseline
+baseline b= 1 round= 1   1431.4 ms 0.699 assets/s torch_peak=4103 device_peak=5643
+pair graph b=1 round=2 warming baseline
+baseline b= 1 round= 2   1424.7 ms 0.702 assets/s torch_peak=4103 device_peak=5643
+pair graph b=1 round=2 warming graph
+graph    b= 1 round= 2   1399.8 ms 0.714 assets/s torch_peak=4051 device_peak=5825
+pair trtfull b=1 round=0 warming baseline
+baseline b= 1 round= 0   1423.4 ms 0.703 assets/s torch_peak=4112 device_peak=5665
+pair trtfull b=1 round=0 warming trtfull
+[encoder-trt] 引擎就绪 输入 (1, 3, 518, 518) 输出 (1, 1370, 1536)
+[12/11/2026-08:28:01] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[trt] 引擎就绪，输入 [(2, 512, 64), (2,), (2, 1370, 1536)]
+[12/11/2026-08:28:07] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[volume-trt] 引擎就绪 输入 [(1, 4096, 3), (1, 512, 1024)]
+trtfull  b= 1 round= 0    808.6 ms 1.237 assets/s torch_peak=744 device_peak=6215
+pair trtfull b=1 round=1 warming trtfull
+[encoder-trt] 引擎就绪 输入 (1, 3, 518, 518) 输出 (1, 1370, 1536)
+[12/11/2026-08:28:22] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[trt] 引擎就绪，输入 [(2, 512, 64), (2,), (2, 1370, 1536)]
+[12/11/2026-08:28:28] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[volume-trt] 引擎就绪 输入 [(1, 4096, 3), (1, 512, 1024)]
+trtfull  b= 1 round= 1    795.2 ms 1.258 assets/s torch_peak=744 device_peak=6213
+pair trtfull b=1 round=1 warming baseline
+baseline b= 1 round= 1   1419.2 ms 0.705 assets/s torch_peak=4112 device_peak=5705
+pair trtfull b=1 round=2 warming baseline
+baseline b= 1 round= 2   1431.1 ms 0.699 assets/s torch_peak=4112 device_peak=5705
+pair trtfull b=1 round=2 warming trtfull
+[encoder-trt] 引擎就绪 输入 (1, 3, 518, 518) 输出 (1, 1370, 1536)
+[12/11/2026-08:28:48] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[trt] 引擎就绪，输入 [(2, 512, 64), (2,), (2, 1370, 1536)]
+[12/11/2026-08:28:54] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[volume-trt] 引擎就绪 输入 [(1, 4096, 3), (1, 512, 1024)]
+trtfull  b= 1 round= 2    787.9 ms 1.269 assets/s torch_peak=744 device_peak=6213
+baseline b=1 qualification
+baseline b= 1 round=-1   1439.4 ms 0.695 assets/s torch_peak=4112 device_peak=5705
+baseline b=2 qualification
+baseline b= 2 round=-1   2959.0 ms 0.676 assets/s torch_peak=4279 device_peak=5983
+baseline b=4 qualification
+baseline b= 4 round=-1   6100.6 ms 0.656 assets/s torch_peak=4619 device_peak=6689
+baseline b=8 qualification
+baseline b= 8 round=-1  17483.4 ms 0.458 assets/s torch_peak=5289 device_peak=7497
+baseline b= 1 round= 0   1468.0 ms 0.681 assets/s torch_peak=4112 device_peak=5333
+baseline b= 2 round= 0   2969.1 ms 0.674 assets/s torch_peak=4279 device_peak=5611
+baseline b= 4 round= 0   6072.9 ms 0.659 assets/s torch_peak=4619 device_peak=6317
+baseline b= 8 round= 0  17417.8 ms 0.459 assets/s torch_peak=5289 device_peak=7467
+baseline b= 8 round= 1  17476.3 ms 0.458 assets/s torch_peak=5289 device_peak=7467
+baseline b= 4 round= 1   5927.2 ms 0.675 assets/s torch_peak=4619 device_peak=6613
+baseline b= 2 round= 1   2416.7 ms 0.828 assets/s torch_peak=4279 device_peak=5903
+baseline b= 1 round= 1   1374.0 ms 0.728 assets/s torch_peak=4112 device_peak=5425
+baseline b= 1 round= 2   1439.3 ms 0.695 assets/s torch_peak=4112 device_peak=5419
+baseline b= 2 round= 2   2954.5 ms 0.677 assets/s torch_peak=4279 device_peak=5686
+baseline b= 4 round= 2   6108.3 ms 0.655 assets/s torch_peak=4619 device_peak=6392
+baseline b= 8 round= 2  56290.3 ms 0.142 assets/s torch_peak=5289 device_peak=7405
+pair trtband b=1 round=0 warming baseline
+baseline b= 1 round= 0   6953.2 ms 0.144 assets/s torch_peak=4111 device_peak=7396
+pair trtband b=1 round=0 warming trtband
+[encoder-trt] 引擎就绪 输入 (1, 3, 518, 518) 输出 (1, 1370, 1536)
+[12/11/2026-08:32:02] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[trt] 引擎就绪，输入 [(2, 512, 64), (2,), (2, 1370, 1536)]
+[12/11/2026-08:32:07] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[volume-trt] 引擎就绪 输入 [(1, 4096, 3), (1, 512, 1024)]
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 76,630 点 (27.9%) 19 块
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 76,630 点 (27.9%) 19 块
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 76,630 点 (27.9%) 19 块
+trtband  b= 1 round= 0    694.7 ms 1.440 assets/s torch_peak=801 device_peak=5925
+pair trtband b=1 round=1 warming trtband
+[encoder-trt] 引擎就绪 输入 (1, 3, 518, 518) 输出 (1, 1370, 1536)
+[12/11/2026-08:32:22] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[trt] 引擎就绪，输入 [(2, 512, 64), (2,), (2, 1370, 1536)]
+[12/11/2026-08:32:27] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[volume-trt] 引擎就绪 输入 [(1, 4096, 3), (1, 512, 1024)]
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 76,630 点 (27.9%) 19 块
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 76,630 点 (27.9%) 19 块
+trtband  b= 1 round= 1    692.7 ms 1.444 assets/s torch_peak=801 device_peak=5921
+pair trtband b=1 round=1 warming baseline
+baseline b= 1 round= 1   1458.1 ms 0.686 assets/s torch_peak=4112 device_peak=5367
+pair trtband b=1 round=2 warming baseline
+baseline b= 1 round= 2   1434.3 ms 0.697 assets/s torch_peak=4112 device_peak=5367
+pair trtband b=1 round=2 warming trtband
+[encoder-trt] 引擎就绪 输入 (1, 3, 518, 518) 输出 (1, 1370, 1536)
+[12/11/2026-08:32:47] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[trt] 引擎就绪，输入 [(2, 512, 64), (2,), (2, 1370, 1536)]
+[12/11/2026-08:32:53] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[volume-trt] 引擎就绪 输入 [(1, 4096, 3), (1, 512, 1024)]
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 76,630 点 (27.9%) 19 块
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 76,630 点 (27.9%) 19 块
+trtband  b= 1 round= 2    702.5 ms 1.424 assets/s torch_peak=801 device_peak=5921
+pair trtband b=2 round=0 warming baseline
+baseline b= 2 round= 0   2920.4 ms 0.685 assets/s torch_peak=4279 device_peak=5645
+pair trtband b=2 round=0 warming trtband
+/home/app/.local/lib/python3.12/site-packages/transformers/models/dinov2/modeling_dinov2.py:143: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if num_channels != self.num_channels:
+[encoder-trt] 导出 ONNX encoder-c3-h518-w518-b2-float16.onnx 0.8 MiB 34611 ms
+[encoder-trt] 构建引擎 47796.51 ms 2173.3 MiB
+[encoder-trt] 引擎就绪 输入 (2, 3, 518, 518) 输出 (2, 1370, 1536)
+/project/.assets/upstream/hy3dgen/shapegen/models/denoisers/hunyuan3ddit.py:196: TracerWarning: Iterating over a tensor might cause the trace to be incorrect. Passing a tensor of different shape won't change the number of iterations executed (and might lead to errors or silently give incorrect results).
+  img_q, img_k, img_v = rearrange(img_qkv, "B L (K H D) -> K B H L D", K=3, H=self.num_heads)
+/project/.assets/upstream/hy3dgen/shapegen/models/denoisers/hunyuan3ddit.py:202: TracerWarning: Iterating over a tensor might cause the trace to be incorrect. Passing a tensor of different shape won't change the number of iterations executed (and might lead to errors or silently give incorrect results).
+  txt_q, txt_k, txt_v = rearrange(txt_qkv, "B L (K H D) -> K B H L D", K=3, H=self.num_heads)
+/project/.assets/upstream/hy3dgen/shapegen/models/denoisers/hunyuan3ddit.py:260: TracerWarning: Iterating over a tensor might cause the trace to be incorrect. Passing a tensor of different shape won't change the number of iterations executed (and might lead to errors or silently give incorrect results).
+  q, k, v = rearrange(qkv, "B L (K H D) -> K B H L D", K=3, H=self.num_heads)
+[trt] 导出 ONNX dit-4x512x64_4_4x1370x1536-float16.onnx 1067 MiB 12709.28 ms
+[12/11/2026-08:34:51] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[trt] 构建引擎 42216.2 ms 1072 MiB
+[12/11/2026-08:35:33] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[trt] 引擎就绪，输入 [(4, 512, 64), (4,), (4, 1370, 1536)]
+[volume-trt] 导出 ONNX volume-q4096_b2.onnx 24.1 MiB 296 ms
+[12/11/2026-08:35:39] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[volume-trt] 构建引擎 20295.01 ms 24.7 MiB
+[12/11/2026-08:36:00] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[volume-trt] 引擎就绪 输入 [(2, 4096, 3), (2, 512, 1024)]
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 82,790 点 (30.1%) 21 块
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 82,790 点 (30.1%) 21 块
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 82,790 点 (30.1%) 21 块
+trtband  b= 2 round= 0   1400.6 ms 1.428 assets/s torch_peak=893 device_peak=6642
+pair trtband b=2 round=1 warming trtband
+[encoder-trt] 引擎就绪 输入 (2, 3, 518, 518) 输出 (2, 1370, 1536)
+[12/11/2026-08:36:29] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[trt] 引擎就绪，输入 [(4, 512, 64), (4,), (4, 1370, 1536)]
+[12/11/2026-08:36:35] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[volume-trt] 引擎就绪 输入 [(2, 4096, 3), (2, 512, 1024)]
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 82,790 点 (30.1%) 21 块
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 82,790 点 (30.1%) 21 块
+trtband  b= 2 round= 1   1538.7 ms 1.300 assets/s torch_peak=894 device_peak=6410
+pair trtband b=2 round=1 warming baseline
+baseline b= 2 round= 1   2951.2 ms 0.678 assets/s torch_peak=4279 device_peak=5892
+pair trtband b=2 round=2 warming baseline
+baseline b= 2 round= 2   2930.0 ms 0.683 assets/s torch_peak=4279 device_peak=5892
+pair trtband b=2 round=2 warming trtband
+[encoder-trt] 引擎就绪 输入 (2, 3, 518, 518) 输出 (2, 1370, 1536)
+[12/11/2026-08:37:04] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[trt] 引擎就绪，输入 [(4, 512, 64), (4,), (4, 1370, 1536)]
+[12/11/2026-08:37:10] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[volume-trt] 引擎就绪 输入 [(2, 4096, 3), (2, 512, 1024)]
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 82,790 点 (30.1%) 21 块
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 82,790 点 (30.1%) 21 块
+trtband  b= 2 round= 2   1433.3 ms 1.395 assets/s torch_peak=894 device_peak=6410
+pair trtband b=4 round=0 warming baseline
+baseline b= 4 round= 0   6094.6 ms 0.656 assets/s torch_peak=4619 device_peak=6598
+pair trtband b=4 round=0 warming trtband
+[encoder-trt] 导出 ONNX encoder-c3-h518-w518-b4-float16.onnx 0.8 MiB 30961 ms
+[encoder-trt] 构建引擎 72076.57 ms 2179.5 MiB
+[encoder-trt] 引擎就绪 输入 (4, 3, 518, 518) 输出 (4, 1370, 1536)
+[trt] 导出 ONNX dit-8x512x64_8_8x1370x1536-float16.onnx 1067 MiB 23107.89 ms
+[12/11/2026-08:39:49] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[trt] 构建引擎 60833.94 ms 1072 MiB
+[12/11/2026-08:40:50] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[trt] 引擎就绪，输入 [(8, 512, 64), (8,), (8, 1370, 1536)]
+[12/11/2026-08:40:57] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[volume-trt] 导出 ONNX volume-q4096_b4.onnx 24.1 MiB 287 ms
+[volume-trt] 构建引擎 24450.51 ms 24.8 MiB
+[12/11/2026-08:41:22] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[volume-trt] 引擎就绪 输入 [(4, 4096, 3), (4, 512, 1024)]
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 91,104 点 (33.2%) 23 块
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 91,104 点 (33.2%) 23 块
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 91,104 点 (33.2%) 23 块
+trtband  b= 4 round= 0   2875.6 ms 1.391 assets/s torch_peak=1077 device_peak=7181
+pair trtband b=4 round=1 warming trtband
+[encoder-trt] 引擎就绪 输入 (4, 3, 518, 518) 输出 (4, 1370, 1536)
+[12/11/2026-08:41:59] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[trt] 引擎就绪，输入 [(8, 512, 64), (8,), (8, 1370, 1536)]
+[12/11/2026-08:42:06] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[volume-trt] 引擎就绪 输入 [(4, 4096, 3), (4, 512, 1024)]
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 91,104 点 (33.2%) 23 块
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 91,104 点 (33.2%) 23 块
+trtband  b= 4 round= 1   3138.5 ms 1.274 assets/s torch_peak=1078 device_peak=7105
+pair trtband b=4 round=1 warming baseline
+baseline b= 4 round= 1   6067.0 ms 0.659 assets/s torch_peak=4619 device_peak=6487
+pair trtband b=4 round=2 warming baseline
+baseline b= 4 round= 2   6082.3 ms 0.658 assets/s torch_peak=4619 device_peak=6487
+pair trtband b=4 round=2 warming trtband
+[encoder-trt] 引擎就绪 输入 (4, 3, 518, 518) 输出 (4, 1370, 1536)
+[12/11/2026-08:42:51] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[trt] 引擎就绪，输入 [(8, 512, 64), (8,), (8, 1370, 1536)]
+[12/11/2026-08:42:58] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[volume-trt] 引擎就绪 输入 [(4, 4096, 3), (4, 512, 1024)]
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 91,104 点 (33.2%) 23 块
+[banded] 65^3: 全量 77 块 -> 粗 9 块 + 壳 91,104 点 (33.2%) 23 块
+trtband  b= 4 round= 2   2895.0 ms 1.382 assets/s torch_peak=1078 device_peak=7354

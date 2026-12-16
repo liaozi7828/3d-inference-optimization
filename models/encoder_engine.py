@@ -108,25 +108,35 @@ class ImageEncoderEngine(torch.nn.Module):
     def _bootstrap(self, pixel_values):
         trt = _load_trt()
         self.trt = trt
-        self.workdir.mkdir(parents=True, exist_ok=True)
-        c, h, w = pixel_values.shape[1:]
-        self.onnx_path = self.workdir / f"encoder-c{c}-h{h}-w{w}.onnx"
-        self.engine_path = self.workdir / f"encoder-c{c}-h{h}-w{w}.fp16.engine"
-        if self.rebuild or not self.onnx_path.is_file():
+        batch, c, h, w = pixel_values.shape
+        bucket = self.workdir
+        if batch != 1 or pixel_values.dtype != torch.float16:
+            # ONNX external data names are independent of the model filename.
+            # Keep each static shape in its own directory during export.
+            dtype = str(pixel_values.dtype).split(".")[-1]
+            bucket = bucket / f"b{batch}-{dtype}-c{c}-h{h}-w{w}"
+        bucket.mkdir(parents=True, exist_ok=True)
+        self.onnx_path = bucket / f"encoder-c{c}-h{h}-w{w}.onnx"
+        self.engine_path = bucket / f"encoder-c{c}-h{h}-w{w}.fp16.engine"
+        build = self.rebuild or not self.engine_path.is_file()
+        if build:
             started = time.perf_counter()
             export_onnx(self.conditioner.main_image_encoder.model, pixel_values, self.onnx_path)
             print(f"[encoder-trt] 导出 ONNX {self.onnx_path.name} "
                   f"{self.onnx_path.stat().st_size / 2**20:.1f} MiB "
                   f"{(time.perf_counter() - started) * 1000:.0f} ms", file=sys.stderr)
-        if self.rebuild or not self.engine_path.is_file():
+        if not self.keep_torch_on_gpu:
+            self._park_conditioner()
+        if build:
             started = time.perf_counter()
             self._build()
             self.build_ms = round((time.perf_counter() - started) * 1000, 2)
             print(f"[encoder-trt] 构建引擎 {self.build_ms} ms "
                   f"{self.engine_path.stat().st_size / 2**20:.1f} MiB", file=sys.stderr)
         self._load()
-        if not self.keep_torch_on_gpu:
-            self._park_conditioner()
+        cached = self.tensors["pixel_values"]
+        if cached.shape != pixel_values.shape or cached.dtype != pixel_values.dtype:
+            raise RuntimeError(f"TensorRT encoder cache {self.engine_path} has incompatible input")
         self.key = self._key(pixel_values)
         print(f"[encoder-trt] 引擎就绪 输入 {tuple(self.tensors['pixel_values'].shape)} "
               f"输出 {tuple(self.tensors['last_hidden_state'].shape)}", file=sys.stderr)
@@ -151,7 +161,7 @@ class ImageEncoderEngine(torch.nn.Module):
         serialized = builder.build_serialized_network(network, config)
         if serialized is None:
             raise RuntimeError("TensorRT 构建失败，见上方日志")
-        self.engine_path.write_bytes(bytes(serialized))
+        self.engine_path.write_bytes(serialized)
 
     def _load(self):
         trt = self.trt

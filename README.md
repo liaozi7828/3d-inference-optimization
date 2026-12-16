@@ -79,6 +79,8 @@ DiT 之外的第二大头是场解码（`field_and_marching_cubes`，占 31%，�
 ```bash
 # 终端一
 bash run.sh serve
+# 或启动预热后的 TensorRT 三段引擎服务（单请求派发）
+bash run.sh serve-trt
 
 # 终端二
 python3 -m serving.client --output runs/service.glb
@@ -89,7 +91,34 @@ bash run.sh benchmarks.soak --seconds 3600 --concurrency 2 --delete-service-asse
 
 本机 API 绑定 `127.0.0.1:18200`。`POST /generate` 接收 base64 图片以及步数、分辨率、seed、业务优先级、排队预算。`GET /assets/{id}.glb` 下载。FastAPI 将任务交给 asyncio 有界队列。调度器以步数和分辨率做同类合批，在线优先，批处理等待两秒后提升调度等级。单线程单 GPU worker 持有模型和 CUDA 状态。队列满返回 429，队列超时返回 504。已派发的 GPU 执行会继续完成。Batch OOM 后拆成单请求各重试一次，单请求 OOM 返回 503。Prometheus 统计队列时长、响应、拒绝、实际 Batch 和峰值显存。
 
+根据本机 Batch 实验，服务默认 `MAX_BATCH_SIZE=1`。满批或接近排队截止时间时立即派发，部分批次最多等待 `BATCH_WAIT_MS`（默认 15）。GLB 序列化和写盘由 CPU 线程执行，可与下一批推理重叠，最多保留一个待完成的导出批次和一个推理批次。`export_ms` 单独记录每个资产的写出耗时。
+
+`serve-trt` 默认执行 `trtfull`，启动时完成引擎加载与真实模型预热，随后才开始接收请求。该服务固定 Batch 1，避免其他 Batch 触发不同静态引擎或模型回退；可用 `MODEL_VARIANT=trtband bash run.sh serve-trt` 显式启用带薄壳采样的实验变体。原生 FP16 服务仍可通过环境变量提高 Batch 上限。
+
+同一服务进程内的配对 HTTP 压测结果与复现实验见 [服务侧优化报告](reports/service_optimization_2026-12-11.md)。
+
 ## 性能分析工具
+
+TensorRT 的逐层算子时间、Engine Inspector tactic、同 shape GEMM 对照和分析限制见 [TensorRT 算子 Profiling 报告](reports/trt_operator_profiling_2026-12-11.md)。
+
+容量实验在一个 Python 进程内测量固定图片、种子序列和模型设置。单独预热各优化路径，按轮次交替执行基线与优化路径。报告同时记录 Batch 吞吐、PyTorch 峰值和整卡显存采样，TensorRT 构建时间单独留在启动日志中。
+
+```bash
+bash run.sh trt profiling.capacity_check --output runs/capacity --trt-sizes 1 2 4
+```
+
+如果 CUPTI 无法采集 CUDA activity，可在 WSL 编译主机 launch API 探针并加入同一次容量实验。探针统计测试线程经动态符号调用的 CPU API 耗时。
+
+```bash
+mkdir -p runs
+gcc -O2 -fPIC -shared profiling/launch_probe.c -o runs/mesh-launch-probe.so -ldl
+PROFILE_LD_PRELOAD=/project/runs/mesh-launch-probe.so \
+  bash run.sh trt profiling.capacity_check --output runs/capacity --trt-sizes 1 2 4
+```
+
+需要接近显存极限时，可以加上 `--pressure-batch 12 --pressure-timeout 90`。压力档在所有对比写入后运行。超时会保存设备采样并结束实验进程。
+
+服务可通过 `MAX_BATCH_SIZE` 设置调度上限。达到该上限还需要足够的 `GPU_BUDGET_MIB`、`QUEUE_LIMIT` 和同形状排队请求。例如在网格分辨率 64 下，`MAX_BATCH_SIZE=4 GPU_BUDGET_MIB=5800 QUEUE_LIMIT=16 bash run.sh serve` 允许调度器按当前预算规则派发四个请求。
 
 ```bash
 bash profiling/nsight_scripts/capture.sh systems

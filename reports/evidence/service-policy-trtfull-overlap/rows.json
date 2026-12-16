@@ -1,0 +1,3362 @@
+[
+  {
+    "policy": "legacy",
+    "concurrency": 1,
+    "round": 0,
+    "seconds": 0.9002612649999975,
+    "goodput": 1.1107886553355184,
+    "statuses": {
+      "200": 1
+    },
+    "batches": {
+      "1": 1
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 900.1426399999986,
+        "index": 0,
+        "id": "38c0b4be-c0ac-40be-9d9f-30ff68d10f0c",
+        "asset": "/assets/38c0b4be-c0ac-40be-9d9f-30ff68d10f0c.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 30.61,
+        "gpu_ms": 847.68,
+        "peak_mib": 671.45,
+        "queue_ms": 15.22
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 1,
+    "round": 0,
+    "seconds": 0.8797574929999996,
+    "goodput": 1.1366768773858007,
+    "statuses": {
+      "200": 1
+    },
+    "batches": {
+      "1": 1
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 879.6286789999925,
+        "index": 0,
+        "id": "e88b9623-6959-4d52-95ae-6ca649e8b2e4",
+        "asset": "/assets/e88b9623-6959-4d52-95ae-6ca649e8b2e4.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.35,
+        "gpu_ms": 842.54,
+        "peak_mib": 671.45,
+        "queue_ms": 0.11
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 1,
+    "round": 1,
+    "seconds": 0.8622092199999969,
+    "goodput": 1.1598113042678941,
+    "statuses": {
+      "200": 1
+    },
+    "batches": {
+      "1": 1
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 862.0895239999982,
+        "index": 0,
+        "id": "390e542f-1428-4a79-b05d-8f29da6b0308",
+        "asset": "/assets/390e542f-1428-4a79-b05d-8f29da6b0308.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.16,
+        "gpu_ms": 825.88,
+        "peak_mib": 671.45,
+        "queue_ms": 0.08
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 1,
+    "round": 1,
+    "seconds": 0.8805088539999986,
+    "goodput": 1.135706921579691,
+    "statuses": {
+      "200": 1
+    },
+    "batches": {
+      "1": 1
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 880.3846189999973,
+        "index": 0,
+        "id": "eb58a376-1e11-4fc3-8531-fe43d75370a9",
+        "asset": "/assets/eb58a376-1e11-4fc3-8531-fe43d75370a9.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 29.42,
+        "gpu_ms": 828.45,
+        "peak_mib": 671.45,
+        "queue_ms": 15.33
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 1,
+    "round": 2,
+    "seconds": 0.8923783070000013,
+    "goodput": 1.1206009739992464,
+    "statuses": {
+      "200": 1
+    },
+    "batches": {
+      "1": 1
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 892.2576679999992,
+        "index": 0,
+        "id": "088480c0-4418-4d42-ae97-1d69b633b5e1",
+        "asset": "/assets/088480c0-4418-4d42-ae97-1d69b633b5e1.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.09,
+        "gpu_ms": 842.31,
+        "peak_mib": 671.45,
+        "queue_ms": 15.27
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 1,
+    "round": 2,
+    "seconds": 0.8678896139999921,
+    "goodput": 1.1522202638088133,
+    "statuses": {
+      "200": 1
+    },
+    "batches": {
+      "1": 1
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 867.7818510000037,
+        "index": 0,
+        "id": "13b0d952-909b-4981-a9e9-96807b348c23",
+        "asset": "/assets/13b0d952-909b-4981-a9e9-96807b348c23.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.78,
+        "gpu_ms": 830.87,
+        "peak_mib": 671.45,
+        "queue_ms": 0.11
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 1,
+    "round": 3,
+    "seconds": 0.8750457659999995,
+    "goodput": 1.142797369983504,
+    "statuses": {
+      "200": 1
+    },
+    "batches": {
+      "1": 1
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 874.8952910000014,
+        "index": 0,
+        "id": "d3757197-2c4a-41ad-9f87-e66041c2b8a3",
+        "asset": "/assets/d3757197-2c4a-41ad-9f87-e66041c2b8a3.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 25.22,
+        "gpu_ms": 841.59,
+        "peak_mib": 671.45,
+        "queue_ms": 0.05
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 1,
+    "round": 3,
+    "seconds": 0.8876336710000032,
+    "goodput": 1.1265908816566248,
+    "statuses": {
+      "200": 1
+    },
+    "batches": {
+      "1": 1
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 887.4967619999978,
+        "index": 0,
+        "id": "3c0dcf76-3f51-4c52-aa39-6968337edb58",
+        "asset": "/assets/3c0dcf76-3f51-4c52-aa39-6968337edb58.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 26.58,
+        "gpu_ms": 838.57,
+        "peak_mib": 671.45,
+        "queue_ms": 15.28
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 2,
+    "round": 0,
+    "seconds": 1.7947357820000036,
+    "goodput": 1.1143701596962956,
+    "statuses": {
+      "200": 2
+    },
+    "batches": {
+      "1": 2
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 890.2681959999938,
+        "index": 0,
+        "id": "671f9e01-dc2e-4708-86f5-f3c99b3e4b07",
+        "asset": "/assets/671f9e01-dc2e-4708-86f5-f3c99b3e4b07.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.74,
+        "gpu_ms": 835.24,
+        "peak_mib": 671.45,
+        "queue_ms": 17.14
+      },
+      {
+        "status": 200,
+        "latency_ms": 1794.1289640000093,
+        "index": 1,
+        "id": "7ef73f50-9f51-43dc-9bc6-f3235e1e7474",
+        "asset": "/assets/7ef73f50-9f51-43dc-9bc6-f3235e1e7474.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.16,
+        "gpu_ms": 859.99,
+        "peak_mib": 671.45,
+        "queue_ms": 894.93
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 2,
+    "round": 0,
+    "seconds": 1.740805727999998,
+    "goodput": 1.1488932784577799,
+    "statuses": {
+      "200": 2
+    },
+    "batches": {
+      "1": 2
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 877.7033960000011,
+        "index": 0,
+        "id": "095cbdce-08dc-4c43-99aa-9ac24a55b58c",
+        "asset": "/assets/095cbdce-08dc-4c43-99aa-9ac24a55b58c.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 38.02,
+        "gpu_ms": 830.62,
+        "peak_mib": 671.45,
+        "queue_ms": 0.1
+      },
+      {
+        "status": 200,
+        "latency_ms": 1740.1051909999978,
+        "index": 1,
+        "id": "e74054bc-5370-4638-adfa-690c001f0f35",
+        "asset": "/assets/e74054bc-5370-4638-adfa-690c001f0f35.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 32.22,
+        "gpu_ms": 868.2,
+        "peak_mib": 671.45,
+        "queue_ms": 830.87
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 2,
+    "round": 1,
+    "seconds": 1.7432118910000014,
+    "goodput": 1.147307456038916,
+    "statuses": {
+      "200": 2
+    },
+    "batches": {
+      "1": 2
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 1743.0831269999912,
+        "index": 0,
+        "id": "6a73ec11-ea2f-48f4-a047-7f643f9e160f",
+        "asset": "/assets/6a73ec11-ea2f-48f4-a047-7f643f9e160f.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 30.96,
+        "gpu_ms": 868.31,
+        "peak_mib": 671.45,
+        "queue_ms": 835.01
+      },
+      {
+        "status": 200,
+        "latency_ms": 876.6928320000034,
+        "index": 1,
+        "id": "fe076669-ac14-4234-9277-070b53bfcd8d",
+        "asset": "/assets/fe076669-ac14-4234-9277-070b53bfcd8d.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 33.77,
+        "gpu_ms": 834.62,
+        "peak_mib": 671.45,
+        "queue_ms": 0.09
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 2,
+    "round": 1,
+    "seconds": 1.7691912100000025,
+    "goodput": 1.1304600592041134,
+    "statuses": {
+      "200": 2
+    },
+    "batches": {
+      "1": 2
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 887.1394049999992,
+        "index": 0,
+        "id": "9270e98c-458d-46ef-b312-d997791f6501",
+        "asset": "/assets/9270e98c-458d-46ef-b312-d997791f6501.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 30.95,
+        "gpu_ms": 832.91,
+        "peak_mib": 671.45,
+        "queue_ms": 15.5
+      },
+      {
+        "status": 200,
+        "latency_ms": 1768.5793920000065,
+        "index": 1,
+        "id": "b403cceb-4997-4795-8d14-a87cc6818bce",
+        "asset": "/assets/b403cceb-4997-4795-8d14-a87cc6818bce.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 26.39,
+        "gpu_ms": 839.54,
+        "peak_mib": 671.45,
+        "queue_ms": 894.55
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 2,
+    "round": 2,
+    "seconds": 1.7680956159999965,
+    "goodput": 1.1311605446568813,
+    "statuses": {
+      "200": 2
+    },
+    "batches": {
+      "1": 2
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 872.2880170000025,
+        "index": 0,
+        "id": "6cbf8d13-1128-44fd-8c65-e22b84518a0c",
+        "asset": "/assets/6cbf8d13-1128-44fd-8c65-e22b84518a0c.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.77,
+        "gpu_ms": 821.54,
+        "peak_mib": 671.45,
+        "queue_ms": 15.72
+      },
+      {
+        "status": 200,
+        "latency_ms": 1767.5472180000042,
+        "index": 1,
+        "id": "5f2d539d-4436-4bcf-a20c-ff83425c17dd",
+        "asset": "/assets/5f2d539d-4436-4bcf-a20c-ff83425c17dd.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 26.8,
+        "gpu_ms": 851.27,
+        "peak_mib": 671.45,
+        "queue_ms": 880.67
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 2,
+    "round": 2,
+    "seconds": 1.7359997029999903,
+    "goodput": 1.1520739298191063,
+    "statuses": {
+      "200": 2
+    },
+    "batches": {
+      "1": 2
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 1735.8933719999925,
+        "index": 0,
+        "id": "eb45461b-209e-4a4f-86e5-4c9c2f583ea6",
+        "asset": "/assets/eb45461b-209e-4a4f-86e5-4c9c2f583ea6.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 25.54,
+        "gpu_ms": 866.47,
+        "peak_mib": 671.45,
+        "queue_ms": 833.51
+      },
+      {
+        "status": 200,
+        "latency_ms": 874.6959319999945,
+        "index": 1,
+        "id": "c07a004f-cc36-45b3-8565-8a3cba0607ab",
+        "asset": "/assets/c07a004f-cc36-45b3-8565-8a3cba0607ab.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 32.02,
+        "gpu_ms": 833.52,
+        "peak_mib": 671.45,
+        "queue_ms": 0.15
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 2,
+    "round": 3,
+    "seconds": 1.753853460000002,
+    "goodput": 1.14034612675109,
+    "statuses": {
+      "200": 2
+    },
+    "batches": {
+      "1": 2
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 1753.723745000002,
+        "index": 0,
+        "id": "38473f2e-4fdb-44a7-8f1d-692524305205",
+        "asset": "/assets/38473f2e-4fdb-44a7-8f1d-692524305205.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 26.88,
+        "gpu_ms": 871.62,
+        "peak_mib": 671.45,
+        "queue_ms": 845.37
+      },
+      {
+        "status": 200,
+        "latency_ms": 883.8845140000018,
+        "index": 1,
+        "id": "a1bea97b-f6b8-435e-8f21-7a1454133b29",
+        "asset": "/assets/a1bea97b-f6b8-435e-8f21-7a1454133b29.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 30.01,
+        "gpu_ms": 846.16,
+        "peak_mib": 671.45,
+        "queue_ms": 0.07
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 2,
+    "round": 3,
+    "seconds": 1.8000004940000025,
+    "goodput": 1.1111108061729216,
+    "statuses": {
+      "200": 2
+    },
+    "batches": {
+      "1": 2
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 887.2332890000081,
+        "index": 0,
+        "id": "0c768ef7-4d81-43af-86e2-fde4218c5d26",
+        "asset": "/assets/0c768ef7-4d81-43af-86e2-fde4218c5d26.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.41,
+        "gpu_ms": 836.75,
+        "peak_mib": 671.45,
+        "queue_ms": 15.87
+      },
+      {
+        "status": 200,
+        "latency_ms": 1799.4657320000015,
+        "index": 1,
+        "id": "6f076d26-2123-41f0-b122-79410b04d43b",
+        "asset": "/assets/6f076d26-2123-41f0-b122-79410b04d43b.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.6,
+        "gpu_ms": 866.85,
+        "peak_mib": 671.45,
+        "queue_ms": 896.52
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 4,
+    "round": 0,
+    "seconds": 3.5871876559999833,
+    "goodput": 1.1150796622834995,
+    "statuses": {
+      "200": 4
+    },
+    "batches": {
+      "1": 4
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 910.749354999993,
+        "index": 0,
+        "id": "1570ec15-bd67-46bc-93aa-09026e27c623",
+        "asset": "/assets/1570ec15-bd67-46bc-93aa-09026e27c623.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 29.17,
+        "gpu_ms": 854.9,
+        "peak_mib": 671.45,
+        "queue_ms": 16.62
+      },
+      {
+        "status": 200,
+        "latency_ms": 2696.9612710000065,
+        "index": 1,
+        "id": "6778e03f-266c-4804-afb2-84df7d27cd38",
+        "asset": "/assets/6778e03f-266c-4804-afb2-84df7d27cd38.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 30.44,
+        "gpu_ms": 849.22,
+        "peak_mib": 671.45,
+        "queue_ms": 1806.68
+      },
+      {
+        "status": 200,
+        "latency_ms": 1800.6155369999988,
+        "index": 2,
+        "id": "ddbd46e6-1170-4e4e-95e8-ef173f47befd",
+        "asset": "/assets/ddbd46e6-1170-4e4e-95e8-ef173f47befd.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.6,
+        "gpu_ms": 845.59,
+        "peak_mib": 671.45,
+        "queue_ms": 916.42
+      },
+      {
+        "status": 200,
+        "latency_ms": 3586.143689999986,
+        "index": 3,
+        "id": "ec91257d-70f4-4fe2-8de4-97108e7d3884",
+        "asset": "/assets/ec91257d-70f4-4fe2-8de4-97108e7d3884.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 26.66,
+        "gpu_ms": 846.38,
+        "peak_mib": 671.45,
+        "queue_ms": 2701.08
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 4,
+    "round": 0,
+    "seconds": 3.474104409000006,
+    "goodput": 1.1513758739195086,
+    "statuses": {
+      "200": 4
+    },
+    "batches": {
+      "1": 4
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 1754.6257179999998,
+        "index": 0,
+        "id": "2074dbc2-ace7-4e00-868d-c36b9929a261",
+        "asset": "/assets/2074dbc2-ace7-4e00-868d-c36b9929a261.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 35.01,
+        "gpu_ms": 869.54,
+        "peak_mib": 671.45,
+        "queue_ms": 838.07
+      },
+      {
+        "status": 200,
+        "latency_ms": 3473.531484999995,
+        "index": 1,
+        "id": "9aa3c047-da22-4cac-913c-a84abdf223f9",
+        "asset": "/assets/9aa3c047-da22-4cac-913c-a84abdf223f9.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.34,
+        "gpu_ms": 859.53,
+        "peak_mib": 671.45,
+        "queue_ms": 2577.14
+      },
+      {
+        "status": 200,
+        "latency_ms": 2620.903249000008,
+        "index": 2,
+        "id": "5a349e66-4cb8-4acc-a754-87c30c9dd185",
+        "asset": "/assets/5a349e66-4cb8-4acc-a754-87c30c9dd185.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 35.66,
+        "gpu_ms": 865.04,
+        "peak_mib": 671.45,
+        "queue_ms": 1708.96
+      },
+      {
+        "status": 200,
+        "latency_ms": 879.2099309999912,
+        "index": 3,
+        "id": "9d8fbbf6-564e-400c-8bea-561a85a00fc5",
+        "asset": "/assets/9d8fbbf6-564e-400c-8bea-561a85a00fc5.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 31.18,
+        "gpu_ms": 838.59,
+        "peak_mib": 671.45,
+        "queue_ms": 0.09
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 4,
+    "round": 1,
+    "seconds": 3.469130072999974,
+    "goodput": 1.1530268153194239,
+    "statuses": {
+      "200": 4
+    },
+    "batches": {
+      "1": 4
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 881.5990069999771,
+        "index": 0,
+        "id": "2f88707d-b9be-45ad-9c84-1a12d630c646",
+        "asset": "/assets/2f88707d-b9be-45ad-9c84-1a12d630c646.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 29.4,
+        "gpu_ms": 843.99,
+        "peak_mib": 671.45,
+        "queue_ms": 0.05
+      },
+      {
+        "status": 200,
+        "latency_ms": 2619.1058290000055,
+        "index": 1,
+        "id": "fbf42267-53bc-4833-ab0b-c98e739f0cc6",
+        "asset": "/assets/fbf42267-53bc-4833-ab0b-c98e739f0cc6.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 32.5,
+        "gpu_ms": 867.33,
+        "peak_mib": 671.45,
+        "queue_ms": 1710.88
+      },
+      {
+        "status": 200,
+        "latency_ms": 1750.42310500001,
+        "index": 2,
+        "id": "42363f9c-30aa-42fd-8a1f-4b50d4d63d26",
+        "asset": "/assets/42363f9c-30aa-42fd-8a1f-4b50d4d63d26.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 31.86,
+        "gpu_ms": 865.33,
+        "peak_mib": 671.45,
+        "queue_ms": 842.84
+      },
+      {
+        "status": 200,
+        "latency_ms": 3468.125372000003,
+        "index": 3,
+        "id": "c129541d-8367-4bd1-a968-304ffa73fd08",
+        "asset": "/assets/c129541d-8367-4bd1-a968-304ffa73fd08.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 25.32,
+        "gpu_ms": 855.87,
+        "peak_mib": 671.45,
+        "queue_ms": 2577.73
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 4,
+    "round": 1,
+    "seconds": 3.5645538250000186,
+    "goodput": 1.1221600784776982,
+    "statuses": {
+      "200": 4
+    },
+    "batches": {
+      "1": 4
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 873.1743980000033,
+        "index": 0,
+        "id": "5d9400ff-43c6-4c87-a958-95c67d90bccb",
+        "asset": "/assets/5d9400ff-43c6-4c87-a958-95c67d90bccb.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 29.04,
+        "gpu_ms": 820.13,
+        "peak_mib": 671.45,
+        "queue_ms": 15.43
+      },
+      {
+        "status": 200,
+        "latency_ms": 2663.1204699999953,
+        "index": 1,
+        "id": "78e89a20-9843-45ed-b64a-a4d9d8b4facb",
+        "asset": "/assets/78e89a20-9843-45ed-b64a-a4d9d8b4facb.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.51,
+        "gpu_ms": 858.57,
+        "peak_mib": 671.45,
+        "queue_ms": 1767.73
+      },
+      {
+        "status": 200,
+        "latency_ms": 1758.8121819999856,
+        "index": 2,
+        "id": "5f00fcf1-3f12-4ab9-be84-e4bd2f677b83",
+        "asset": "/assets/5f00fcf1-3f12-4ab9-be84-e4bd2f677b83.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.35,
+        "gpu_ms": 842.16,
+        "peak_mib": 671.45,
+        "queue_ms": 880.44
+      },
+      {
+        "status": 200,
+        "latency_ms": 3563.356909999982,
+        "index": 3,
+        "id": "1e80c329-5b58-401b-b410-64bf6533cf03",
+        "asset": "/assets/1e80c329-5b58-401b-b410-64bf6533cf03.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.15,
+        "gpu_ms": 855.98,
+        "peak_mib": 671.45,
+        "queue_ms": 2671.38
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 4,
+    "round": 2,
+    "seconds": 3.5922629469999947,
+    "goodput": 1.113504233686601,
+    "statuses": {
+      "200": 4
+    },
+    "batches": {
+      "1": 4
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 902.0429679999893,
+        "index": 0,
+        "id": "8bc77431-af3a-4d9c-bc4b-10c6d03df0da",
+        "asset": "/assets/8bc77431-af3a-4d9c-bc4b-10c6d03df0da.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 29.51,
+        "gpu_ms": 848.42,
+        "peak_mib": 671.45,
+        "queue_ms": 16.06
+      },
+      {
+        "status": 200,
+        "latency_ms": 2688.7757060000013,
+        "index": 1,
+        "id": "41fb91e9-873d-4feb-be62-d2cf3e674595",
+        "asset": "/assets/41fb91e9-873d-4feb-be62-d2cf3e674595.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.0,
+        "gpu_ms": 854.35,
+        "peak_mib": 671.45,
+        "queue_ms": 1797.98
+      },
+      {
+        "status": 200,
+        "latency_ms": 1788.8148060000049,
+        "index": 2,
+        "id": "541d0726-8844-41d9-af2c-c0ddd8e6360c",
+        "asset": "/assets/541d0726-8844-41d9-af2c-c0ddd8e6360c.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.92,
+        "gpu_ms": 840.34,
+        "peak_mib": 671.45,
+        "queue_ms": 911.63
+      },
+      {
+        "status": 200,
+        "latency_ms": 3591.1061270000173,
+        "index": 3,
+        "id": "d434541e-b008-4899-9cd0-0127266a06a0",
+        "asset": "/assets/d434541e-b008-4899-9cd0-0127266a06a0.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.05,
+        "gpu_ms": 857.88,
+        "peak_mib": 671.45,
+        "queue_ms": 2697.36
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 4,
+    "round": 2,
+    "seconds": 3.484796894999988,
+    "goodput": 1.1478430796753833,
+    "statuses": {
+      "200": 4
+    },
+    "batches": {
+      "1": 4
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 877.1480839999981,
+        "index": 0,
+        "id": "f45374ab-5282-4364-abb1-aad4a325f908",
+        "asset": "/assets/f45374ab-5282-4364-abb1-aad4a325f908.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.89,
+        "gpu_ms": 839.1,
+        "peak_mib": 671.45,
+        "queue_ms": 0.35
+      },
+      {
+        "status": 200,
+        "latency_ms": 2624.1508459999923,
+        "index": 1,
+        "id": "5226e4fa-298e-4ea7-8747-91b9a9b042f5",
+        "asset": "/assets/5226e4fa-298e-4ea7-8747-91b9a9b042f5.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 34.57,
+        "gpu_ms": 866.59,
+        "peak_mib": 671.45,
+        "queue_ms": 1713.56
+      },
+      {
+        "status": 200,
+        "latency_ms": 1750.2921950000143,
+        "index": 2,
+        "id": "a344db87-d19e-468e-9048-7919b5fdbca6",
+        "asset": "/assets/a344db87-d19e-468e-9048-7919b5fdbca6.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.56,
+        "gpu_ms": 871.85,
+        "peak_mib": 671.45,
+        "queue_ms": 839.55
+      },
+      {
+        "status": 200,
+        "latency_ms": 3483.630608999988,
+        "index": 3,
+        "id": "26ba0b43-53a5-4580-94dc-b5be1a6b7003",
+        "asset": "/assets/26ba0b43-53a5-4580-94dc-b5be1a6b7003.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.22,
+        "gpu_ms": 866.16,
+        "peak_mib": 671.45,
+        "queue_ms": 2580.84
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 4,
+    "round": 3,
+    "seconds": 3.471822082000017,
+    "goodput": 1.1521327722230843,
+    "statuses": {
+      "200": 4
+    },
+    "batches": {
+      "1": 4
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 870.9243270000115,
+        "index": 0,
+        "id": "a3b78212-0d90-4340-a612-67e423946ea2",
+        "asset": "/assets/a3b78212-0d90-4340-a612-67e423946ea2.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 31.17,
+        "gpu_ms": 829.63,
+        "peak_mib": 671.45,
+        "queue_ms": 0.08
+      },
+      {
+        "status": 200,
+        "latency_ms": 3471.141674000023,
+        "index": 1,
+        "id": "7fbb70ef-3bb7-4596-b5ed-ce645eb6654f",
+        "asset": "/assets/7fbb70ef-3bb7-4596-b5ed-ce645eb6654f.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.74,
+        "gpu_ms": 865.2,
+        "peak_mib": 671.45,
+        "queue_ms": 2566.62
+      },
+      {
+        "status": 200,
+        "latency_ms": 1741.1049290000165,
+        "index": 2,
+        "id": "83b1431f-c829-4cae-9492-3e224d16706a",
+        "asset": "/assets/83b1431f-c829-4cae-9492-3e224d16706a.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 31.44,
+        "gpu_ms": 869.5,
+        "peak_mib": 671.45,
+        "queue_ms": 829.08
+      },
+      {
+        "status": 200,
+        "latency_ms": 2610.7856839999786,
+        "index": 3,
+        "id": "4032cb90-79ee-4964-a462-fc1d7c2ba530",
+        "asset": "/assets/4032cb90-79ee-4964-a462-fc1d7c2ba530.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 34.32,
+        "gpu_ms": 866.3,
+        "peak_mib": 671.45,
+        "queue_ms": 1699.35
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 4,
+    "round": 3,
+    "seconds": 3.590102360000003,
+    "goodput": 1.1141743601984642,
+    "statuses": {
+      "200": 4
+    },
+    "batches": {
+      "1": 4
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 896.9308030000036,
+        "index": 0,
+        "id": "569f74e5-9710-4679-b5e0-97c4693a951a",
+        "asset": "/assets/569f74e5-9710-4679-b5e0-97c4693a951a.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.02,
+        "gpu_ms": 845.07,
+        "peak_mib": 671.45,
+        "queue_ms": 16.04
+      },
+      {
+        "status": 200,
+        "latency_ms": 3589.5571689999883,
+        "index": 1,
+        "id": "cbac2216-05f5-47db-a2b4-2e868528091c",
+        "asset": "/assets/cbac2216-05f5-47db-a2b4-2e868528091c.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.35,
+        "gpu_ms": 853.86,
+        "peak_mib": 671.45,
+        "queue_ms": 2697.3
+      },
+      {
+        "status": 200,
+        "latency_ms": 1795.8949119999943,
+        "index": 2,
+        "id": "6b8e1c8b-3ff8-4539-beae-32ef2d00a979",
+        "asset": "/assets/6b8e1c8b-3ff8-4539-beae-32ef2d00a979.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 29.69,
+        "gpu_ms": 853.65,
+        "peak_mib": 671.45,
+        "queue_ms": 903.85
+      },
+      {
+        "status": 200,
+        "latency_ms": 2688.500898000001,
+        "index": 3,
+        "id": "0212f998-aa8e-4afb-9eef-fe5cd935be87",
+        "asset": "/assets/0212f998-aa8e-4afb-9eef-fe5cd935be87.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.91,
+        "gpu_ms": 848.75,
+        "peak_mib": 671.45,
+        "queue_ms": 1804.01
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 8,
+    "round": 0,
+    "seconds": 7.17744222799999,
+    "goodput": 1.1146031895305437,
+    "statuses": {
+      "200": 8
+    },
+    "batches": {
+      "1": 8
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 890.4351859999906,
+        "index": 0,
+        "id": "4f423e3e-199a-47fe-8c31-259914873784",
+        "asset": "/assets/4f423e3e-199a-47fe-8c31-259914873784.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.81,
+        "gpu_ms": 835.77,
+        "peak_mib": 671.45,
+        "queue_ms": 15.83
+      },
+      {
+        "status": 200,
+        "latency_ms": 3581.0891099999935,
+        "index": 1,
+        "id": "4611c73b-ec28-4d18-ae65-e36c5bf63531",
+        "asset": "/assets/4611c73b-ec28-4d18-ae65-e36c5bf63531.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.07,
+        "gpu_ms": 849.23,
+        "peak_mib": 671.45,
+        "queue_ms": 2693.75
+      },
+      {
+        "status": 200,
+        "latency_ms": 1788.9157369999964,
+        "index": 2,
+        "id": "847e8b73-8fad-4596-aadf-b16b9ae1fd76",
+        "asset": "/assets/847e8b73-8fad-4596-aadf-b16b9ae1fd76.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 26.77,
+        "gpu_ms": 855.51,
+        "peak_mib": 671.45,
+        "queue_ms": 894.0
+      },
+      {
+        "status": 200,
+        "latency_ms": 4479.197932999995,
+        "index": 3,
+        "id": "039a64b8-2417-4425-bec5-3cef2c3f4860",
+        "asset": "/assets/039a64b8-2417-4425-bec5-3cef2c3f4860.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.81,
+        "gpu_ms": 853.84,
+        "peak_mib": 671.45,
+        "queue_ms": 3582.92
+      },
+      {
+        "status": 200,
+        "latency_ms": 2687.063154000015,
+        "index": 4,
+        "id": "8f1837c7-67f0-4839-872a-ffc547a3edd8",
+        "asset": "/assets/8f1837c7-67f0-4839-872a-ffc547a3edd8.glb",
+        "mesh": {
+          "vertices": 12676,
+          "faces": 25352,
+          "watertight": true,
+          "extent": [
+            1.709370732307434,
+            1.957967221736908,
+            1.2368667125701904
+          ],
+          "bytes": 457148
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.41,
+        "gpu_ms": 853.99,
+        "peak_mib": 671.45,
+        "queue_ms": 1789.78
+      },
+      {
+        "status": 200,
+        "latency_ms": 5369.9868820000065,
+        "index": 5,
+        "id": "186edbcf-930d-472c-9cfd-725e522f8113",
+        "asset": "/assets/186edbcf-930d-472c-9cfd-725e522f8113.glb",
+        "mesh": {
+          "vertices": 11444,
+          "faces": 22888,
+          "watertight": true,
+          "extent": [
+            1.6470959186553955,
+            1.95823073387146,
+            1.0848811864852905
+          ],
+          "bytes": 412796
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 25.72,
+        "gpu_ms": 848.41,
+        "peak_mib": 671.45,
+        "queue_ms": 4480.73
+      },
+      {
+        "status": 200,
+        "latency_ms": 6270.66900699998,
+        "index": 6,
+        "id": "da55771e-9753-4d70-852a-1c0a0dffbe81",
+        "asset": "/assets/da55771e-9753-4d70-852a-1c0a0dffbe81.glb",
+        "mesh": {
+          "vertices": 12044,
+          "faces": 24088,
+          "watertight": true,
+          "extent": [
+            1.6898649334907532,
+            1.959262192249298,
+            1.2109907865524292
+          ],
+          "bytes": 434392
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.6,
+        "gpu_ms": 856.16,
+        "peak_mib": 671.45,
+        "queue_ms": 5370.62
+      },
+      {
+        "status": 200,
+        "latency_ms": 7175.343355000024,
+        "index": 7,
+        "id": "41689f6e-587d-47e0-b481-be402f61b48e",
+        "asset": "/assets/41689f6e-587d-47e0-b481-be402f61b48e.glb",
+        "mesh": {
+          "vertices": 12708,
+          "faces": 25416,
+          "watertight": true,
+          "extent": [
+            1.6787854433059692,
+            1.9580294489860535,
+            1.2681811451911926
+          ],
+          "bytes": 458300
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 26.64,
+        "gpu_ms": 860.89,
+        "peak_mib": 671.45,
+        "queue_ms": 6269.92
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 8,
+    "round": 0,
+    "seconds": 6.952063449999997,
+    "goodput": 1.1507374835596478,
+    "statuses": {
+      "200": 8
+    },
+    "batches": {
+      "1": 8
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 886.279897999998,
+        "index": 0,
+        "id": "5decbfe7-d830-4fa3-83b1-200e029c724d",
+        "asset": "/assets/5decbfe7-d830-4fa3-83b1-200e029c724d.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 31.65,
+        "gpu_ms": 839.1,
+        "peak_mib": 671.45,
+        "queue_ms": 0.17
+      },
+      {
+        "status": 200,
+        "latency_ms": 3495.1732579999943,
+        "index": 1,
+        "id": "63a597d1-21d5-4cee-8834-981722391f85",
+        "asset": "/assets/63a597d1-21d5-4cee-8834-981722391f85.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.99,
+        "gpu_ms": 866.83,
+        "peak_mib": 671.45,
+        "queue_ms": 2585.13
+      },
+      {
+        "status": 200,
+        "latency_ms": 1761.7893059999972,
+        "index": 2,
+        "id": "b523b531-803c-4951-bcc6-bd52bc3d6fde",
+        "asset": "/assets/b523b531-803c-4951-bcc6-bd52bc3d6fde.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 30.83,
+        "gpu_ms": 875.2,
+        "peak_mib": 671.45,
+        "queue_ms": 841.67
+      },
+      {
+        "status": 200,
+        "latency_ms": 4364.486315000022,
+        "index": 3,
+        "id": "631a2298-d973-46f5-8270-f0f003cd29ac",
+        "asset": "/assets/631a2298-d973-46f5-8270-f0f003cd29ac.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 32.01,
+        "gpu_ms": 865.46,
+        "peak_mib": 671.45,
+        "queue_ms": 3453.76
+      },
+      {
+        "status": 200,
+        "latency_ms": 2625.6266270000024,
+        "index": 4,
+        "id": "d7076287-ebb6-408f-a8f9-fd278c0f4f25",
+        "asset": "/assets/d7076287-ebb6-408f-a8f9-fd278c0f4f25.glb",
+        "mesh": {
+          "vertices": 12676,
+          "faces": 25352,
+          "watertight": true,
+          "extent": [
+            1.709370732307434,
+            1.957967221736908,
+            1.2368667125701904
+          ],
+          "bytes": 457148
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.76,
+        "gpu_ms": 865.55,
+        "peak_mib": 671.45,
+        "queue_ms": 1714.81
+      },
+      {
+        "status": 200,
+        "latency_ms": 5227.092346000007,
+        "index": 5,
+        "id": "6193d0bc-8b38-406c-b6cd-8baa92460f2d",
+        "asset": "/assets/6193d0bc-8b38-406c-b6cd-8baa92460f2d.glb",
+        "mesh": {
+          "vertices": 11444,
+          "faces": 22888,
+          "watertight": true,
+          "extent": [
+            1.6470959186553955,
+            1.95823073387146,
+            1.0848811864852905
+          ],
+          "bytes": 412796
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 32.39,
+        "gpu_ms": 861.06,
+        "peak_mib": 671.45,
+        "queue_ms": 4316.28
+      },
+      {
+        "status": 200,
+        "latency_ms": 6949.788605000009,
+        "index": 6,
+        "id": "115c0295-532c-4ec8-a3df-8b89ee81f7f7",
+        "asset": "/assets/115c0295-532c-4ec8-a3df-8b89ee81f7f7.glb",
+        "mesh": {
+          "vertices": 12044,
+          "faces": 24088,
+          "watertight": true,
+          "extent": [
+            1.6898649334907532,
+            1.959262192249298,
+            1.2109907865524292
+          ],
+          "bytes": 434392
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.48,
+        "gpu_ms": 858.4,
+        "peak_mib": 671.45,
+        "queue_ms": 6047.05
+      },
+      {
+        "status": 200,
+        "latency_ms": 6093.525299999982,
+        "index": 7,
+        "id": "c8ba05b7-e16b-46d0-a434-c04e4c0b1c62",
+        "asset": "/assets/c8ba05b7-e16b-46d0-a434-c04e4c0b1c62.glb",
+        "mesh": {
+          "vertices": 12708,
+          "faces": 25416,
+          "watertight": true,
+          "extent": [
+            1.6787854433059692,
+            1.9580294489860535,
+            1.2681811451911926
+          ],
+          "bytes": 458300
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 31.53,
+        "gpu_ms": 867.59,
+        "peak_mib": 671.45,
+        "queue_ms": 5178.7
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 8,
+    "round": 1,
+    "seconds": 6.957560093000012,
+    "goodput": 1.149828372743598,
+    "statuses": {
+      "200": 8
+    },
+    "batches": {
+      "1": 8
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 1765.658338999998,
+        "index": 0,
+        "id": "559febde-fb00-440c-9a52-c93a33ee4667",
+        "asset": "/assets/559febde-fb00-440c-9a52-c93a33ee4667.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 32.16,
+        "gpu_ms": 864.14,
+        "peak_mib": 671.45,
+        "queue_ms": 856.94
+      },
+      {
+        "status": 200,
+        "latency_ms": 3502.1261279999862,
+        "index": 1,
+        "id": "dbf49a99-11fa-452e-a16c-5f3b423235af",
+        "asset": "/assets/dbf49a99-11fa-452e-a16c-5f3b423235af.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 32.09,
+        "gpu_ms": 866.4,
+        "peak_mib": 671.45,
+        "queue_ms": 2588.75
+      },
+      {
+        "status": 200,
+        "latency_ms": 2629.5924300000024,
+        "index": 2,
+        "id": "199b79d5-9d00-463c-a005-5659313f8409",
+        "asset": "/assets/199b79d5-9d00-463c-a005-5659313f8409.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.09,
+        "gpu_ms": 868.24,
+        "peak_mib": 671.45,
+        "queue_ms": 1720.33
+      },
+      {
+        "status": 200,
+        "latency_ms": 5234.389794999998,
+        "index": 3,
+        "id": "012bc82e-25ea-4cd9-a75d-f9c5ba6b1415",
+        "asset": "/assets/012bc82e-25ea-4cd9-a75d-f9c5ba6b1415.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 32.81,
+        "gpu_ms": 865.25,
+        "peak_mib": 671.45,
+        "queue_ms": 4322.38
+      },
+      {
+        "status": 200,
+        "latency_ms": 896.4829820000091,
+        "index": 4,
+        "id": "c2e4c87a-42ff-47cd-bd18-f258a8d76d7f",
+        "asset": "/assets/c2e4c87a-42ff-47cd-bd18-f258a8d76d7f.glb",
+        "mesh": {
+          "vertices": 12676,
+          "faces": 25352,
+          "watertight": true,
+          "extent": [
+            1.709370732307434,
+            1.957967221736908,
+            1.2368667125701904
+          ],
+          "bytes": 457148
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 29.88,
+        "gpu_ms": 854.16,
+        "peak_mib": 671.45,
+        "queue_ms": 0.28
+      },
+      {
+        "status": 200,
+        "latency_ms": 4365.852848999993,
+        "index": 5,
+        "id": "5564a0a0-ab08-41b5-80b9-6efff98b3cbf",
+        "asset": "/assets/5564a0a0-ab08-41b5-80b9-6efff98b3cbf.glb",
+        "mesh": {
+          "vertices": 11444,
+          "faces": 22888,
+          "watertight": true,
+          "extent": [
+            1.6470959186553955,
+            1.95823073387146,
+            1.0848811864852905
+          ],
+          "bytes": 412796
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 30.84,
+        "gpu_ms": 864.86,
+        "peak_mib": 671.45,
+        "queue_ms": 3456.38
+      },
+      {
+        "status": 200,
+        "latency_ms": 6096.814884999986,
+        "index": 6,
+        "id": "9fa2c5bc-b30a-4f87-b1e9-35e16a956437",
+        "asset": "/assets/9fa2c5bc-b30a-4f87-b1e9-35e16a956437.glb",
+        "mesh": {
+          "vertices": 12044,
+          "faces": 24088,
+          "watertight": true,
+          "extent": [
+            1.6898649334907532,
+            1.959262192249298,
+            1.2109907865524292
+          ],
+          "bytes": 434392
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 29.77,
+        "gpu_ms": 864.55,
+        "peak_mib": 671.45,
+        "queue_ms": 5186.42
+      },
+      {
+        "status": 200,
+        "latency_ms": 6955.176521999988,
+        "index": 7,
+        "id": "1ded996c-09fa-485f-b564-4c21c396fb1a",
+        "asset": "/assets/1ded996c-09fa-485f-b564-4c21c396fb1a.glb",
+        "mesh": {
+          "vertices": 12708,
+          "faces": 25416,
+          "watertight": true,
+          "extent": [
+            1.6787854433059692,
+            1.9580294489860535,
+            1.2681811451911926
+          ],
+          "bytes": 458300
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.95,
+        "gpu_ms": 858.72,
+        "peak_mib": 671.45,
+        "queue_ms": 6051.99
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 8,
+    "round": 1,
+    "seconds": 7.209220557000009,
+    "goodput": 1.1096900055626902,
+    "statuses": {
+      "200": 8
+    },
+    "batches": {
+      "1": 8
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 891.3474759999929,
+        "index": 0,
+        "id": "20946133-2740-4736-b14c-5a47f7aa5a20",
+        "asset": "/assets/20946133-2740-4736-b14c-5a47f7aa5a20.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.71,
+        "gpu_ms": 835.3,
+        "peak_mib": 671.45,
+        "queue_ms": 15.44
+      },
+      {
+        "status": 200,
+        "latency_ms": 5401.027913000007,
+        "index": 1,
+        "id": "c9f2129c-e4e9-4913-ba76-aeca008e2fff",
+        "asset": "/assets/c9f2129c-e4e9-4913-ba76-aeca008e2fff.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.31,
+        "gpu_ms": 862.74,
+        "peak_mib": 671.45,
+        "queue_ms": 4494.72
+      },
+      {
+        "status": 200,
+        "latency_ms": 1798.4311990000208,
+        "index": 2,
+        "id": "744a0e58-104b-4ed2-80e8-fce09cca4c4d",
+        "asset": "/assets/744a0e58-104b-4ed2-80e8-fce09cca4c4d.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.97,
+        "gpu_ms": 862.41,
+        "peak_mib": 671.45,
+        "queue_ms": 893.64
+      },
+      {
+        "status": 200,
+        "latency_ms": 4492.463141999991,
+        "index": 3,
+        "id": "33a59a35-52b7-4731-9b83-268542cef832",
+        "asset": "/assets/33a59a35-52b7-4731-9b83-268542cef832.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 22.82,
+        "gpu_ms": 857.11,
+        "peak_mib": 671.45,
+        "queue_ms": 3598.52
+      },
+      {
+        "status": 200,
+        "latency_ms": 2701.7032020000042,
+        "index": 4,
+        "id": "d1b5374a-2b6f-409c-a623-b3d258ace559",
+        "asset": "/assets/d1b5374a-2b6f-409c-a623-b3d258ace559.glb",
+        "mesh": {
+          "vertices": 12676,
+          "faces": 25352,
+          "watertight": true,
+          "extent": [
+            1.709370732307434,
+            1.957967221736908,
+            1.2368667125701904
+          ],
+          "bytes": 457148
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.31,
+        "gpu_ms": 859.08,
+        "peak_mib": 671.45,
+        "queue_ms": 1800.44
+      },
+      {
+        "status": 200,
+        "latency_ms": 3595.213751999978,
+        "index": 5,
+        "id": "1a64a62a-8ff3-47d0-8fd5-785181b41197",
+        "asset": "/assets/1a64a62a-8ff3-47d0-8fd5-785181b41197.glb",
+        "mesh": {
+          "vertices": 11444,
+          "faces": 22888,
+          "watertight": true,
+          "extent": [
+            1.6470959186553955,
+            1.95823073387146,
+            1.0848811864852905
+          ],
+          "bytes": 412796
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 22.71,
+        "gpu_ms": 853.65,
+        "peak_mib": 671.45,
+        "queue_ms": 2708.03
+      },
+      {
+        "status": 200,
+        "latency_ms": 6302.38700000001,
+        "index": 6,
+        "id": "e42bbf70-2d42-4195-9285-c868866b300c",
+        "asset": "/assets/e42bbf70-2d42-4195-9285-c868866b300c.glb",
+        "mesh": {
+          "vertices": 12044,
+          "faces": 24088,
+          "watertight": true,
+          "extent": [
+            1.6898649334907532,
+            1.959262192249298,
+            1.2109907865524292
+          ],
+          "bytes": 434392
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.0,
+        "gpu_ms": 857.2,
+        "peak_mib": 671.45,
+        "queue_ms": 5402.19
+      },
+      {
+        "status": 200,
+        "latency_ms": 7207.068604,
+        "index": 7,
+        "id": "78ddb0db-1e8d-44fa-8d5a-0b388255ab24",
+        "asset": "/assets/78ddb0db-1e8d-44fa-8d5a-0b388255ab24.glb",
+        "mesh": {
+          "vertices": 12708,
+          "faces": 25416,
+          "watertight": true,
+          "extent": [
+            1.6787854433059692,
+            1.9580294489860535,
+            1.2681811451911926
+          ],
+          "bytes": 458300
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 26.91,
+        "gpu_ms": 860.87,
+        "peak_mib": 671.45,
+        "queue_ms": 6302.96
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 8,
+    "round": 2,
+    "seconds": 7.17573059099999,
+    "goodput": 1.114869057379862,
+    "statuses": {
+      "200": 8
+    },
+    "batches": {
+      "1": 8
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 1794.8483779999833,
+        "index": 0,
+        "id": "07457139-f5f2-4be3-8f4f-93a329587ead",
+        "asset": "/assets/07457139-f5f2-4be3-8f4f-93a329587ead.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 25.99,
+        "gpu_ms": 854.53,
+        "peak_mib": 671.45,
+        "queue_ms": 899.34
+      },
+      {
+        "status": 200,
+        "latency_ms": 3587.9247700000005,
+        "index": 1,
+        "id": "81ca12fa-5556-495f-9fa0-8d8c5a97a727",
+        "asset": "/assets/81ca12fa-5556-495f-9fa0-8d8c5a97a727.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 29.51,
+        "gpu_ms": 846.69,
+        "peak_mib": 671.45,
+        "queue_ms": 2697.19
+      },
+      {
+        "status": 200,
+        "latency_ms": 897.281052000011,
+        "index": 2,
+        "id": "5ae0f4b3-9103-45c8-a4eb-8e6270591f36",
+        "asset": "/assets/5ae0f4b3-9103-45c8-a4eb-8e6270591f36.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 30.77,
+        "gpu_ms": 836.64,
+        "peak_mib": 671.45,
+        "queue_ms": 16.39
+      },
+      {
+        "status": 200,
+        "latency_ms": 4482.267882000002,
+        "index": 3,
+        "id": "3b02ef16-efbd-46c0-a9c0-c0c6ce68e89b",
+        "asset": "/assets/3b02ef16-efbd-46c0-a9c0-c0c6ce68e89b.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.26,
+        "gpu_ms": 849.54,
+        "peak_mib": 671.45,
+        "queue_ms": 3590.38
+      },
+      {
+        "status": 200,
+        "latency_ms": 2693.889121000012,
+        "index": 4,
+        "id": "c8aedc50-c3f1-42c5-88fd-bd4a096eef86",
+        "asset": "/assets/c8aedc50-c3f1-42c5-88fd-bd4a096eef86.glb",
+        "mesh": {
+          "vertices": 12676,
+          "faces": 25352,
+          "watertight": true,
+          "extent": [
+            1.709370732307434,
+            1.957967221736908,
+            1.2368667125701904
+          ],
+          "bytes": 457148
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 29.42,
+        "gpu_ms": 853.59,
+        "peak_mib": 671.45,
+        "queue_ms": 1796.76
+      },
+      {
+        "status": 200,
+        "latency_ms": 5380.522296999999,
+        "index": 5,
+        "id": "96e2b9ae-3938-4f08-a272-a3895aa95d7b",
+        "asset": "/assets/96e2b9ae-3938-4f08-a272-a3895aa95d7b.glb",
+        "mesh": {
+          "vertices": 11444,
+          "faces": 22888,
+          "watertight": true,
+          "extent": [
+            1.6470959186553955,
+            1.95823073387146,
+            1.0848811864852905
+          ],
+          "bytes": 412796
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.22,
+        "gpu_ms": 853.28,
+        "peak_mib": 671.45,
+        "queue_ms": 4483.79
+      },
+      {
+        "status": 200,
+        "latency_ms": 6280.428571000016,
+        "index": 6,
+        "id": "21793813-1d29-49a1-b9fc-04130a4c368a",
+        "asset": "/assets/21793813-1d29-49a1-b9fc-04130a4c368a.glb",
+        "mesh": {
+          "vertices": 12044,
+          "faces": 24088,
+          "watertight": true,
+          "extent": [
+            1.6898649334907532,
+            1.959262192249298,
+            1.2109907865524292
+          ],
+          "bytes": 434392
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.55,
+        "gpu_ms": 854.75,
+        "peak_mib": 671.45,
+        "queue_ms": 5381.03
+      },
+      {
+        "status": 200,
+        "latency_ms": 7172.935271,
+        "index": 7,
+        "id": "36525915-1e5f-4228-89de-5286e4d709f0",
+        "asset": "/assets/36525915-1e5f-4228-89de-5286e4d709f0.glb",
+        "mesh": {
+          "vertices": 12708,
+          "faces": 25416,
+          "watertight": true,
+          "extent": [
+            1.6787854433059692,
+            1.9580294489860535,
+            1.2681811451911926
+          ],
+          "bytes": 458300
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.31,
+        "gpu_ms": 847.6,
+        "peak_mib": 671.45,
+        "queue_ms": 6281.24
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 8,
+    "round": 2,
+    "seconds": 6.995751483999982,
+    "goodput": 1.1435511993667642,
+    "statuses": {
+      "200": 8
+    },
+    "batches": {
+      "1": 8
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 908.9627849999999,
+        "index": 0,
+        "id": "7d574389-0a8b-48f0-8102-fbde3690f430",
+        "asset": "/assets/7d574389-0a8b-48f0-8102-fbde3690f430.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 35.77,
+        "gpu_ms": 856.99,
+        "peak_mib": 671.45,
+        "queue_ms": 0.34
+      },
+      {
+        "status": 200,
+        "latency_ms": 4405.747168999995,
+        "index": 1,
+        "id": "4dc95a3a-4f4d-495e-98aa-92d1a6fe2b39",
+        "asset": "/assets/4dc95a3a-4f4d-495e-98aa-92d1a6fe2b39.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 35.36,
+        "gpu_ms": 869.73,
+        "peak_mib": 671.45,
+        "queue_ms": 3485.36
+      },
+      {
+        "status": 200,
+        "latency_ms": 2653.421241000018,
+        "index": 2,
+        "id": "7c154c33-3200-4063-96f9-ab660885510a",
+        "asset": "/assets/7c154c33-3200-4063-96f9-ab660885510a.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 31.3,
+        "gpu_ms": 875.03,
+        "peak_mib": 671.45,
+        "queue_ms": 1728.32
+      },
+      {
+        "status": 200,
+        "latency_ms": 3532.1326689999923,
+        "index": 3,
+        "id": "719e88fd-8af1-4d5a-ad7b-b246f4c3ef75",
+        "asset": "/assets/719e88fd-8af1-4d5a-ad7b-b246f4c3ef75.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 33.13,
+        "gpu_ms": 875.91,
+        "peak_mib": 671.45,
+        "queue_ms": 2608.12
+      },
+      {
+        "status": 200,
+        "latency_ms": 1774.8386700000083,
+        "index": 4,
+        "id": "b6f4cd74-2903-4062-8456-2e8e86077051",
+        "asset": "/assets/b6f4cd74-2903-4062-8456-2e8e86077051.glb",
+        "mesh": {
+          "vertices": 12676,
+          "faces": 25352,
+          "watertight": true,
+          "extent": [
+            1.709370732307434,
+            1.957967221736908,
+            1.2368667125701904
+          ],
+          "bytes": 457148
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 30.07,
+        "gpu_ms": 872.18,
+        "peak_mib": 671.45,
+        "queue_ms": 855.94
+      },
+      {
+        "status": 200,
+        "latency_ms": 5261.285864999991,
+        "index": 5,
+        "id": "9d896ee9-8ede-4d36-b128-783a3e600e0d",
+        "asset": "/assets/9d896ee9-8ede-4d36-b128-783a3e600e0d.glb",
+        "mesh": {
+          "vertices": 11444,
+          "faces": 22888,
+          "watertight": true,
+          "extent": [
+            1.6470959186553955,
+            1.95823073387146,
+            1.0848811864852905
+          ],
+          "bytes": 412796
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.0,
+        "gpu_ms": 863.98,
+        "peak_mib": 671.45,
+        "queue_ms": 4353.89
+      },
+      {
+        "status": 200,
+        "latency_ms": 6132.790725999996,
+        "index": 6,
+        "id": "1fdda4cf-3453-43aa-ace0-ed5b7458cdee",
+        "asset": "/assets/1fdda4cf-3453-43aa-ace0-ed5b7458cdee.glb",
+        "mesh": {
+          "vertices": 12044,
+          "faces": 24088,
+          "watertight": true,
+          "extent": [
+            1.6898649334907532,
+            1.959262192249298,
+            1.2109907865524292
+          ],
+          "bytes": 434392
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.18,
+        "gpu_ms": 870.12,
+        "peak_mib": 671.45,
+        "queue_ms": 5216.44
+      },
+      {
+        "status": 200,
+        "latency_ms": 6992.133507999995,
+        "index": 7,
+        "id": "1f994c1c-180e-427b-86b1-7695f0f6c437",
+        "asset": "/assets/1f994c1c-180e-427b-86b1-7695f0f6c437.glb",
+        "mesh": {
+          "vertices": 12708,
+          "faces": 25416,
+          "watertight": true,
+          "extent": [
+            1.6787854433059692,
+            1.9580294489860535,
+            1.2681811451911926
+          ],
+          "bytes": 458300
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 25.78,
+        "gpu_ms": 860.49,
+        "peak_mib": 671.45,
+        "queue_ms": 6087.55
+      }
+    ]
+  },
+  {
+    "policy": "immediate",
+    "concurrency": 8,
+    "round": 3,
+    "seconds": 6.969155329000017,
+    "goodput": 1.147915295661504,
+    "statuses": {
+      "200": 8
+    },
+    "batches": {
+      "1": 8
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 1760.1232580000215,
+        "index": 0,
+        "id": "f477bcf3-cdbe-421f-8a31-b097b2652163",
+        "asset": "/assets/f477bcf3-cdbe-421f-8a31-b097b2652163.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 31.27,
+        "gpu_ms": 871.9,
+        "peak_mib": 671.45,
+        "queue_ms": 842.39
+      },
+      {
+        "status": 200,
+        "latency_ms": 4374.790063999995,
+        "index": 1,
+        "id": "c686a93c-8e88-42e4-a915-bd95c25b9aca",
+        "asset": "/assets/c686a93c-8e88-42e4-a915-bd95c25b9aca.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 31.83,
+        "gpu_ms": 872.32,
+        "peak_mib": 671.45,
+        "queue_ms": 3455.97
+      },
+      {
+        "status": 200,
+        "latency_ms": 2630.8895690000045,
+        "index": 2,
+        "id": "f303bc6b-440b-4135-ad64-5db7bb73cee6",
+        "asset": "/assets/f303bc6b-440b-4135-ad64-5db7bb73cee6.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 32.88,
+        "gpu_ms": 868.94,
+        "peak_mib": 671.45,
+        "queue_ms": 1712.15
+      },
+      {
+        "status": 200,
+        "latency_ms": 892.7318529999866,
+        "index": 3,
+        "id": "52dae5cb-b126-48f3-a5cc-af55443abf33",
+        "asset": "/assets/52dae5cb-b126-48f3-a5cc-af55443abf33.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 38.48,
+        "gpu_ms": 840.92,
+        "peak_mib": 671.45,
+        "queue_ms": 1.34
+      },
+      {
+        "status": 200,
+        "latency_ms": 5240.826689000016,
+        "index": 4,
+        "id": "59e936ab-aa36-4b7b-950b-b296e87de940",
+        "asset": "/assets/59e936ab-aa36-4b7b-950b-b296e87de940.glb",
+        "mesh": {
+          "vertices": 12676,
+          "faces": 25352,
+          "watertight": true,
+          "extent": [
+            1.709370732307434,
+            1.957967221736908,
+            1.2368667125701904
+          ],
+          "bytes": 457148
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 32.77,
+        "gpu_ms": 863.98,
+        "peak_mib": 671.45,
+        "queue_ms": 4327.01
+      },
+      {
+        "status": 200,
+        "latency_ms": 3497.041295999992,
+        "index": 5,
+        "id": "40730060-4469-4dd6-8d7c-d1961662830e",
+        "asset": "/assets/40730060-4469-4dd6-8d7c-d1961662830e.glb",
+        "mesh": {
+          "vertices": 11444,
+          "faces": 22888,
+          "watertight": true,
+          "extent": [
+            1.6470959186553955,
+            1.95823073387146,
+            1.0848811864852905
+          ],
+          "bytes": 412796
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.48,
+        "gpu_ms": 869.56,
+        "peak_mib": 671.45,
+        "queue_ms": 2584.98
+      },
+      {
+        "status": 200,
+        "latency_ms": 6967.144474000008,
+        "index": 6,
+        "id": "ef5b2aa2-5d9a-4443-a106-eb5e47e2ecc7",
+        "asset": "/assets/ef5b2aa2-5d9a-4443-a106-eb5e47e2ecc7.glb",
+        "mesh": {
+          "vertices": 12044,
+          "faces": 24088,
+          "watertight": true,
+          "extent": [
+            1.6898649334907532,
+            1.959262192249298,
+            1.2109907865524292
+          ],
+          "bytes": 434392
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 25.51,
+        "gpu_ms": 869.59,
+        "peak_mib": 671.45,
+        "queue_ms": 6054.79
+      },
+      {
+        "status": 200,
+        "latency_ms": 6103.267056999983,
+        "index": 7,
+        "id": "721c25a2-5cc7-44a4-9aaf-259c8bb12ec7",
+        "asset": "/assets/721c25a2-5cc7-44a4-9aaf-259c8bb12ec7.glb",
+        "mesh": {
+          "vertices": 12708,
+          "faces": 25416,
+          "watertight": true,
+          "extent": [
+            1.6787854433059692,
+            1.9580294489860535,
+            1.2681811451911926
+          ],
+          "bytes": 458300
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 32.0,
+        "gpu_ms": 862.87,
+        "peak_mib": 671.45,
+        "queue_ms": 5190.88
+      }
+    ]
+  },
+  {
+    "policy": "legacy",
+    "concurrency": 8,
+    "round": 3,
+    "seconds": 7.205495343999985,
+    "goodput": 1.1102637109691007,
+    "statuses": {
+      "200": 8
+    },
+    "batches": {
+      "1": 8
+    },
+    "rows": [
+      {
+        "status": 200,
+        "latency_ms": 1813.7827109999876,
+        "index": 0,
+        "id": "1aac78aa-0821-4884-ac21-1012dbb45e8b",
+        "asset": "/assets/1aac78aa-0821-4884-ac21-1012dbb45e8b.glb",
+        "mesh": {
+          "vertices": 12463,
+          "faces": 24926,
+          "watertight": true,
+          "extent": [
+            1.6992805004119873,
+            1.9581542611122131,
+            1.1627439856529236
+          ],
+          "bytes": 449480
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 26.53,
+        "gpu_ms": 868.87,
+        "peak_mib": 671.45,
+        "queue_ms": 903.67
+      },
+      {
+        "status": 200,
+        "latency_ms": 3615.3026069999896,
+        "index": 1,
+        "id": "147deda9-b1be-42cd-97b7-9947153182f5",
+        "asset": "/assets/147deda9-b1be-42cd-97b7-9947153182f5.glb",
+        "mesh": {
+          "vertices": 12427,
+          "faces": 24854,
+          "watertight": true,
+          "extent": [
+            1.668142855167389,
+            1.9582070708274841,
+            1.2154719829559326
+          ],
+          "bytes": 448184
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.81,
+        "gpu_ms": 853.03,
+        "peak_mib": 671.45,
+        "queue_ms": 2721.87
+      },
+      {
+        "status": 200,
+        "latency_ms": 901.425243999995,
+        "index": 2,
+        "id": "6535433c-8f7b-4619-b11d-bec1dabaa8c4",
+        "asset": "/assets/6535433c-8f7b-4619-b11d-bec1dabaa8c4.glb",
+        "mesh": {
+          "vertices": 12596,
+          "faces": 25192,
+          "watertight": true,
+          "extent": [
+            1.6473848819732666,
+            1.958338439464569,
+            1.3319433331489563
+          ],
+          "bytes": 454268
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 25.92,
+        "gpu_ms": 847.43,
+        "peak_mib": 671.45,
+        "queue_ms": 15.46
+      },
+      {
+        "status": 200,
+        "latency_ms": 5413.716408999989,
+        "index": 3,
+        "id": "cbcd851b-6a50-4658-8b81-76ff595a8de1",
+        "asset": "/assets/cbcd851b-6a50-4658-8b81-76ff595a8de1.glb",
+        "mesh": {
+          "vertices": 12382,
+          "faces": 24764,
+          "watertight": true,
+          "extent": [
+            1.7097105979919434,
+            1.9604637622833252,
+            1.1499565243721008
+          ],
+          "bytes": 446564
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 26.4,
+        "gpu_ms": 854.73,
+        "peak_mib": 671.45,
+        "queue_ms": 4517.03
+      },
+      {
+        "status": 200,
+        "latency_ms": 2716.5617119999865,
+        "index": 4,
+        "id": "1e91d57a-7d16-4e7a-80c2-9169d4566fad",
+        "asset": "/assets/1e91d57a-7d16-4e7a-80c2-9169d4566fad.glb",
+        "mesh": {
+          "vertices": 12676,
+          "faces": 25352,
+          "watertight": true,
+          "extent": [
+            1.709370732307434,
+            1.957967221736908,
+            1.2368667125701904
+          ],
+          "bytes": 457148
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 27.54,
+        "gpu_ms": 859.64,
+        "peak_mib": 671.45,
+        "queue_ms": 1813.92
+      },
+      {
+        "status": 200,
+        "latency_ms": 4514.134022999997,
+        "index": 5,
+        "id": "ae3705e3-10a4-41b0-bb6e-8a9e6f2cd801",
+        "asset": "/assets/ae3705e3-10a4-41b0-bb6e-8a9e6f2cd801.glb",
+        "mesh": {
+          "vertices": 11444,
+          "faces": 22888,
+          "watertight": true,
+          "extent": [
+            1.6470959186553955,
+            1.95823073387146,
+            1.0848811864852905
+          ],
+          "bytes": 412796
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.51,
+        "gpu_ms": 854.27,
+        "peak_mib": 671.45,
+        "queue_ms": 3618.35
+      },
+      {
+        "status": 200,
+        "latency_ms": 7203.209396999995,
+        "index": 6,
+        "id": "8a936198-0c3d-4ea2-871a-ea74a9d4bbe4",
+        "asset": "/assets/8a936198-0c3d-4ea2-871a-ea74a9d4bbe4.glb",
+        "mesh": {
+          "vertices": 12044,
+          "faces": 24088,
+          "watertight": true,
+          "extent": [
+            1.6898649334907532,
+            1.959262192249298,
+            1.2109907865524292
+          ],
+          "bytes": 434392
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 26.48,
+        "gpu_ms": 851.41,
+        "peak_mib": 671.45,
+        "queue_ms": 6308.93
+      },
+      {
+        "status": 200,
+        "latency_ms": 6308.611239000015,
+        "index": 7,
+        "id": "65172f85-416e-4ea3-b7ac-f16aa03c7064",
+        "asset": "/assets/65172f85-416e-4ea3-b7ac-f16aa03c7064.glb",
+        "mesh": {
+          "vertices": 12708,
+          "faces": 25416,
+          "watertight": true,
+          "extent": [
+            1.6787854433059692,
+            1.9580294489860535,
+            1.2681811451911926
+          ],
+          "bytes": 458300
+        },
+        "batch": 1,
+        "retried": false,
+        "export_ms": 28.07,
+        "gpu_ms": 851.65,
+        "peak_mib": 671.45,
+        "queue_ms": 5413.76
+      }
+    ]
+  }
+]

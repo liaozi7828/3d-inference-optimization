@@ -178,15 +178,30 @@ class TensorRTDenoiser:
         self.key = None
         self.export_ms = None
         self.build_ms = None
+        self.engine_calls = 0
 
     def _bootstrap(self, sample, timestep, context):
         workdir = self.workdir
         workdir.mkdir(parents=True, exist_ok=True)
-        self.onnx_path = workdir / "dit.onnx"
-        self.engine_path = workdir / "dit.fp16.engine"
+        # Batch 1 uses the original cache. Other input shapes must not bind
+        # their tensors to an engine built for the original shape.
+        actual_shapes = tuple(tuple(item.shape) for item in (sample, timestep, context))
+        legacy_shapes = ((2, 512, 64), (2,), (2, 1370, 1536))
+        suffix = "" if actual_shapes == legacy_shapes and sample.dtype == torch.float16 else (
+            "-" + "_".join("x".join(map(str, shape)) for shape in actual_shapes)
+            + "-" + str(sample.dtype).split(".")[-1]
+        )
+        self.onnx_path = workdir / f"dit{suffix}.onnx"
+        self.engine_path = workdir / f"dit{suffix}.fp16.engine"
         if self.rebuild or not self.onnx_path.is_file():
             started = time.perf_counter()
-            export_onnx(self.model, sample, timestep, context, self.onnx_path)
+            model_device = next(self.model.parameters()).device
+            try:
+                self.model.to(sample.device)
+                export_onnx(self.model, sample, timestep, context, self.onnx_path)
+            finally:
+                self.model.to(model_device)
+                torch.cuda.empty_cache()
             self.export_ms = round((time.perf_counter() - started) * 1000, 2)
             print(f"[trt] 导出 ONNX {self.onnx_path.name} "
                   f"{self.onnx_path.stat().st_size / 2**20:.0f} MiB {self.export_ms} ms", file=sys.stderr)
@@ -198,6 +213,9 @@ class TensorRTDenoiser:
                   f"{self.engine_path.stat().st_size / 2**20:.0f} MiB", file=sys.stderr)
         self._load_engine()
         self._allocate()
+        for name, value in zip(("sample", "timestep", "context"), (sample, timestep, context)):
+            if self.tensors[name].shape != value.shape or self.tensors[name].dtype != value.dtype:
+                raise RuntimeError(f"TensorRT DiT cache {self.engine_path} has incompatible {name}")
         # context 进到这里已经是张量（__call__ 里取了 condition["main"]），
         # 再下标一次会报 IndexError: too many indices for tensor of dimension 3。
         self.key = self._key(sample, timestep, context)
@@ -228,7 +246,7 @@ class TensorRTDenoiser:
         serialized = builder.build_serialized_network(network, config)
         if serialized is None:
             raise RuntimeError("TensorRT 构建失败，见上方日志")
-        engine_path.write_bytes(bytes(serialized))
+        engine_path.write_bytes(serialized)
 
     def _load_engine(self):
         trt = self.trt
@@ -275,6 +293,10 @@ class TensorRTDenoiser:
         self.tensors["context"].copy_(condition["main"])
         for name, tensor in self.tensors.items():
             context.set_tensor_address(name, tensor.data_ptr())
-        context.execute_async_v3(self.stream.cuda_stream)
+        current = torch.cuda.current_stream()
+        self.stream.wait_stream(current)
+        if not context.execute_async_v3(self.stream.cuda_stream):
+            raise RuntimeError("TensorRT DiT enqueue failed")
         self.stream.synchronize()
+        self.engine_calls += 1
         return self.tensors["out"]

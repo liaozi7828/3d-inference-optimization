@@ -1,0 +1,516 @@
+{
+  "results": [
+    {
+      "concurrency": 1,
+      "scheduled": 2,
+      "goodput_per_s": 1.145,
+      "statuses": {
+        "200": 2
+      },
+      "p50_ms": 873.46,
+      "p95_ms": 875.37,
+      "actual_batches": {
+        "1": 2
+      },
+      "peak_allocated_mib": 671.45,
+      "rows": [
+        {
+          "status": 200,
+          "priority": "online",
+          "ms": 871.33,
+          "id": "6553b747-0057-41d6-b22d-82f12f75eafc",
+          "asset": "/assets/6553b747-0057-41d6-b22d-82f12f75eafc.glb",
+          "mesh": {
+            "vertices": 12463,
+            "faces": 24926,
+            "watertight": true,
+            "extent": [
+              1.6992805004119873,
+              1.9581542611122131,
+              1.1627439856529236
+            ],
+            "bytes": 449480
+          },
+          "batch": 1,
+          "retried": false,
+          "export_ms": 24.87,
+          "gpu_ms": 838.7,
+          "peak_mib": 671.45,
+          "queue_ms": 0.0
+        },
+        {
+          "status": 200,
+          "priority": "online",
+          "ms": 875.58,
+          "id": "06f55bb3-dad2-4362-bef4-5ca1f089a07f",
+          "asset": "/assets/06f55bb3-dad2-4362-bef4-5ca1f089a07f.glb",
+          "mesh": {
+            "vertices": 12463,
+            "faces": 24926,
+            "watertight": true,
+            "extent": [
+              1.6992805004119873,
+              1.9581542611122131,
+              1.1627439856529236
+            ],
+            "bytes": 449480
+          },
+          "batch": 1,
+          "retried": false,
+          "export_ms": 25.1,
+          "gpu_ms": 843.35,
+          "peak_mib": 671.45,
+          "queue_ms": 0.0
+        }
+      ]
+    },
+    {
+      "concurrency": 2,
+      "scheduled": 4,
+      "goodput_per_s": 1.161,
+      "statuses": {
+        "200": 4
+      },
+      "p50_ms": 1296.28,
+      "p95_ms": 1732.31,
+      "actual_batches": {
+        "1": 4
+      },
+      "peak_allocated_mib": 671.45,
+      "rows": [
+        {
+          "status": 200,
+          "priority": "online",
+          "ms": 884.08,
+          "id": "d2f4e942-8861-4c53-aaac-203800cf985e",
+          "asset": "/assets/d2f4e942-8861-4c53-aaac-203800cf985e.glb",
+          "mesh": {
+            "vertices": 12463,
+            "faces": 24926,
+            "watertight": true,
+            "extent": [
+              1.6992805004119873,
+              1.9581542611122131,
+              1.1627439856529236
+            ],
+            "bytes": 449480
+          },
+          "batch": 1,
+          "retried": false,
+          "export_ms": 24.92,
+          "gpu_ms": 850.73,
+          "peak_mib": 671.45,
+          "queue_ms": 0.0
+        },
+        {
+          "status": 200,
+          "priority": "bulk",
+          "ms": 1736.51,
+          "id": "153c4ef4-ba82-4e9f-a1d9-35258ecf72fc",
+          "asset": "/assets/153c4ef4-ba82-4e9f-a1d9-35258ecf72fc.glb",
+          "mesh": {
+            "vertices": 12463,
+            "faces": 24926,
+            "watertight": true,
+            "extent": [
+              1.6992805004119873,
+              1.9581542611122131,
+              1.1627439856529236
+            ],
+            "bytes": 449480
+          },
+          "batch": 1,
+          "retried": false,
+          "export_ms": 28.95,
+          "gpu_ms": 847.27,
+          "peak_mib": 671.45,
+          "queue_ms": 849.0
+        },
+        {
+          "status": 200,
+          "priority": "online",
+          "ms": 868.41,
+          "id": "b844d790-9d87-44a2-8bf4-95452efb64c2",
+          "asset": "/assets/b844d790-9d87-44a2-8bf4-95452efb64c2.glb",
+          "mesh": {
+            "vertices": 12463,
+            "faces": 24926,
+            "watertight": true,
+            "extent": [
+              1.6992805004119873,
+              1.9581542611122131,
+              1.1627439856529236
+            ],
+            "bytes": 449480
+          },
+          "batch": 1,
+          "retried": false,
+          "export_ms": 30.04,
+          "gpu_ms": 831.24,
+          "peak_mib": 671.45,
+          "queue_ms": 0.0
+        },
+        {
+          "status": 200,
+          "priority": "bulk",
+          "ms": 1708.48,
+          "id": "d7ea542b-cdc0-4c1b-9b3e-b919f002555e",
+          "asset": "/assets/d7ea542b-cdc0-4c1b-9b3e-b919f002555e.glb",
+          "mesh": {
+            "vertices": 12463,
+            "faces": 24926,
+            "watertight": true,
+            "extent": [
+              1.6992805004119873,
+              1.9581542611122131,
+              1.1627439856529236
+            ],
+            "bytes": 449480
+          },
+          "batch": 1,
+          "retried": false,
+          "export_ms": 22.99,
+          "gpu_ms": 846.21,
+          "peak_mib": 671.45,
+          "queue_ms": 832.0
+        }
+      ]
+    },
+    {
+      "concurrency": 4,
+      "scheduled": 8,
+      "goodput_per_s": 1.164,
+      "statuses": {
+        "200": 8
+      },
+      "p50_ms": 2160.8,
+      "p95_ms": 3436.59,
+      "actual_batches": {
+        "1": 8
+      },
+      "peak_allocated_mib": 671.45,
+      "rows": [
+        {
+          "status": 200,
+          "priority": "online",
+          "ms": 874.43,
+          "id": "cb9b3c17-c930-416a-a951-a2387c647f55",
+          "asset": "/assets/cb9b3c17-c930-416a-a951-a2387c647f55.glb",
+          "mesh": {
+            "vertices": 12463,
+            "faces": 24926,
+            "watertight": true,
+            "extent": [
+              1.6992805004119873,
+              1.9581542611122131,
+              1.1627439856529236
+            ],
+            "bytes": 449480
+          },
+          "batch": 1,
+          "retried": false,
+          "export_ms": 26.01,
+          "gpu_ms": 838.53,
+          "peak_mib": 671.45,
+          "queue_ms": 0.0
+        },
+        {
+          "status": 200,
+          "priority": "bulk",
+          "ms": 2584.55,
+          "id": "c1fe65ad-724d-4e48-8e5e-e5f66683e43f",
+          "asset": "/assets/c1fe65ad-724d-4e48-8e5e-e5f66683e43f.glb",
+          "mesh": {
+            "vertices": 12463,
+            "faces": 24926,
+            "watertight": true,
+            "extent": [
+              1.6992805004119873,
+              1.9581542611122131,
+              1.1627439856529236
+            ],
+            "bytes": 449480
+          },
+          "batch": 1,
+          "retried": false,
+          "export_ms": 31.88,
+          "gpu_ms": 848.42,
+          "peak_mib": 671.45,
+          "queue_ms": 1694.0
+        },
+        {
+          "status": 200,
+          "priority": "online",
+          "ms": 1737.04,
+          "id": "a4839a87-7b05-49c3-b412-0d964e9ca27f",
+          "asset": "/assets/a4839a87-7b05-49c3-b412-0d964e9ca27f.glb",
+          "mesh": {
+            "vertices": 12463,
+            "faces": 24926,
+            "watertight": true,
+            "extent": [
+              1.6992805004119873,
+              1.9581542611122131,
+              1.1627439856529236
+            ],
+            "bytes": 449480
+          },
+          "batch": 1,
+          "retried": false,
+          "export_ms": 34.44,
+          "gpu_ms": 853.51,
+          "peak_mib": 671.45,
+          "queue_ms": 837.0
+        },
+        {
+          "status": 200,
+          "priority": "bulk",
+          "ms": 3436.97,
+          "id": "d5d06607-4c22-4b71-8d67-6e6b1b3132e9",
+          "asset": "/assets/d5d06607-4c22-4b71-8d67-6e6b1b3132e9.glb",
+          "mesh": {
+            "vertices": 12463,
+            "faces": 24926,
+            "watertight": true,
+            "extent": [
+              1.6992805004119873,
+              1.9581542611122131,
+              1.1627439856529236
+            ],
+            "bytes": 449480
+          },
+          "batch": 1,
+          "retried": false,
+          "export_ms": 27.68,
+          "gpu_ms": 856.91,
+          "peak_mib": 671.45,
+          "queue_ms": 2541.0
+        },
+        {
+          "status": 200,
+          "priority": "online",
+          "ms": 1734.85,
+          "id": "79187de2-9326-484e-8e89-cccc6c37ee44",
+          "asset": "/assets/79187de2-9326-484e-8e89-cccc6c37ee44.glb",
+          "mesh": {
+            "vertices": 12463,
+            "faces": 24926,
+            "watertight": true,
+            "extent": [
+              1.6992805004119873,
+              1.9581542611122131,
+              1.1627439856529236
+            ],
+            "bytes": 449480
+          },
+          "batch": 1,
+          "retried": false,
+          "export_ms": 27.87,
+          "gpu_ms": 850.45,
+          "peak_mib": 671.45,
+          "queue_ms": 847.0
+        },
+        {
+          "status": 200,
+          "priority": "bulk",
+          "ms": 879.08,
+          "id": "d464757e-453c-4cc9-814b-c3db3afe2346",
+          "asset": "/assets/d464757e-453c-4cc9-814b-c3db3afe2346.glb",
+          "mesh": {
+            "vertices": 12463,
+            "faces": 24926,
+            "watertight": true,
+            "extent": [
+              1.6992805004119873,
+              1.9581542611122131,
+              1.1627439856529236
+            ],
+            "bytes": 449480
+          },
+          "batch": 1,
+          "retried": false,
+          "export_ms": 24.76,
+          "gpu_ms": 846.38,
+          "peak_mib": 671.45,
+          "queue_ms": 0.0
+        },
+        {
+          "status": 200,
+          "priority": "online",
+          "ms": 2591.04,
+          "id": "9edee725-f331-4c47-b259-2b1669bee1d6",
+          "asset": "/assets/9edee725-f331-4c47-b259-2b1669bee1d6.glb",
+          "mesh": {
+            "vertices": 12463,
+            "faces": 24926,
+            "watertight": true,
+            "extent": [
+              1.6992805004119873,
+              1.9581542611122131,
+              1.1627439856529236
+            ],
+            "bytes": 449480
+          },
+          "batch": 1,
+          "retried": false,
+          "export_ms": 28.2,
+          "gpu_ms": 855.55,
+          "peak_mib": 671.45,
+          "queue_ms": 1697.0
+        },
+        {
+          "status": 200,
+          "priority": "bulk",
+          "ms": 3435.87,
+          "id": "820f204d-441b-405e-a550-b3bb6e50a71d",
+          "asset": "/assets/820f204d-441b-405e-a550-b3bb6e50a71d.glb",
+          "mesh": {
+            "vertices": 12463,
+            "faces": 24926,
+            "watertight": true,
+            "extent": [
+              1.6992805004119873,
+              1.9581542611122131,
+              1.1627439856529236
+            ],
+            "bytes": 449480
+          },
+          "batch": 1,
+          "retried": false,
+          "export_ms": 21.95,
+          "gpu_ms": 850.71,
+          "peak_mib": 671.45,
+          "queue_ms": 2554.0
+        }
+      ]
+    }
+  ],
+  "overload": [
+    {
+      "status": 200,
+      "priority": "bulk",
+      "ms": 895.12,
+      "id": "4bbba6fc-0ca9-4a43-91df-65e03fee18a1",
+      "asset": "/assets/4bbba6fc-0ca9-4a43-91df-65e03fee18a1.glb",
+      "mesh": {
+        "vertices": 12463,
+        "faces": 24926,
+        "watertight": true,
+        "extent": [
+          1.6992805004119873,
+          1.9581542611122131,
+          1.1627439856529236
+        ],
+        "bytes": 449480
+      },
+      "batch": 1,
+      "retried": false,
+      "export_ms": 28.44,
+      "gpu_ms": 851.31,
+      "peak_mib": 671.45,
+      "queue_ms": 1.0
+    },
+    {
+      "status": 504,
+      "priority": "bulk",
+      "ms": 112.33,
+      "detail": "Queue deadline exceeded"
+    },
+    {
+      "status": 504,
+      "priority": "bulk",
+      "ms": 111.86,
+      "detail": "Queue deadline exceeded"
+    },
+    {
+      "status": 504,
+      "priority": "bulk",
+      "ms": 111.75,
+      "detail": "Queue deadline exceeded"
+    },
+    {
+      "status": 504,
+      "priority": "bulk",
+      "ms": 117.06,
+      "detail": "Queue deadline exceeded"
+    },
+    {
+      "status": 504,
+      "priority": "bulk",
+      "ms": 117.2,
+      "detail": "Queue deadline exceeded"
+    },
+    {
+      "status": 504,
+      "priority": "bulk",
+      "ms": 116.79,
+      "detail": "Queue deadline exceeded"
+    },
+    {
+      "status": 504,
+      "priority": "bulk",
+      "ms": 120.19,
+      "detail": "Queue deadline exceeded"
+    },
+    {
+      "status": 429,
+      "priority": "bulk",
+      "ms": 20.78,
+      "detail": "Queue is full"
+    },
+    {
+      "status": 504,
+      "priority": "bulk",
+      "ms": 119.81,
+      "detail": "Queue deadline exceeded"
+    },
+    {
+      "status": 429,
+      "priority": "bulk",
+      "ms": 20.6,
+      "detail": "Queue is full"
+    },
+    {
+      "status": 429,
+      "priority": "bulk",
+      "ms": 23.33,
+      "detail": "Queue is full"
+    },
+    {
+      "status": 429,
+      "priority": "bulk",
+      "ms": 20.26,
+      "detail": "Queue is full"
+    },
+    {
+      "status": 429,
+      "priority": "bulk",
+      "ms": 24.31,
+      "detail": "Queue is full"
+    }
+  ],
+  "recovery": {
+    "status": 200,
+    "priority": "online",
+    "ms": 876.77,
+    "id": "a293d307-abcf-493a-959f-8094113dcbbd",
+    "asset": "/assets/a293d307-abcf-493a-959f-8094113dcbbd.glb",
+    "mesh": {
+      "vertices": 12463,
+      "faces": 24926,
+      "watertight": true,
+      "extent": [
+        1.6992805004119873,
+        1.9581542611122131,
+        1.1627439856529236
+      ],
+      "bytes": 449480
+    },
+    "batch": 1,
+    "retried": false,
+    "export_ms": 24.01,
+    "gpu_ms": 846.41,
+    "peak_mib": 671.45,
+    "queue_ms": 0.0
+  }
+}

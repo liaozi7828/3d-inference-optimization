@@ -1,0 +1,12 @@
+profiling dit-b1: 1071.2 MiB
+dit-b1: RuntimeError: GPU was shared during profile by process(es): {1}
+profiling encoder-b1: 2172.8 MiB
+encoder-b1: RuntimeError: GPU already used by other process(es): [1]
+profiling field-b1: 24.6 MiB
+field-b1: RuntimeError: GPU already used by other process(es): [1]
+profiling dit-b4: 1072.3 MiB
+dit-b4: RuntimeError: GPU already used by other process(es): [1]
+profiling encoder-b4: 2179.5 MiB
+encoder-b4: RuntimeError: GPU already used by other process(es): [1]
+profiling field-b4: 24.8 MiB
+field-b4: RuntimeError: GPU already used by other process(es): [1]
